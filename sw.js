@@ -1,5 +1,5 @@
 // เปลี่ยนเวอร์ชันเมื่อแก้รายการ ASSETS หรือ logic ของ service worker
-const CACHE_NAME = 'vortaro-v3';
+const CACHE_NAME = 'vortaro-v4';
 
 // ไฟล์ทั้งหมดที่หน้า index.html และ pri.html ต้องใช้ในการทำงานแบบออฟไลน์
 const ASSETS = [

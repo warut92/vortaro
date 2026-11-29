@@ -82,3 +82,12 @@ const fakindeksoj_ARR = fakindeksoj.split("\n").map(line => line.split('-').map(
 
 const fakindeksoj_ARR_2 = fakindeksoj_ARR.map(item => [item[0], item[1], item[2]]);
 // console.log(fakindeksoj_ARR_2);
+
+// Anstataŭigi ĉiujn fakindeksojn ({ZOO} ktp.) per emoĝioj per UNU regex
+// (anstataŭ krei ~84 regex-ojn por ĉiu serĉo)
+const fakindeksoj_MAPO = new Map(
+  fakindeksoj_ARR_2.map(([name, emoji, signifo]) => [name, "<abbr title=\"" + signifo + "\">" + emoji + "</abbr>"])
+);
+function anstatauxigiFakindeksojn(teksto) {
+  return teksto.replace(/\{[^{}\s]{1,10}\}/g, m => fakindeksoj_MAPO.get(m) || m);
+}

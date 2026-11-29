@@ -60,7 +60,13 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\@rimarko:(.+?)\@/g, '<o><abbr ti
 //por redakt-dato
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\@(.+?)\@/g, '<o><abbr title="$1">⏰</abbr></o>')
 //la etikedo por bildoj
-cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/IMG:\[(.*?)\]/gm, '<img src="$1">')
+//loading="lazy": la retumilo elŝutas bildon nur kiam ĝi estas videbla
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/IMG:\[(.*?)\]/gm, (m, url) => {
+  const img = '<img src="' + url + '" loading="lazy">'
+  //ligilo por bildo el Vikipedio (antaŭe farita per DOM post ĉiu serĉo)
+  const dosiero = url.match(/100px-(.+)$/)
+  return dosiero ? '<a href="https://eo.wikipedia.org/wiki/Dosiero:' + dosiero[1] + '" target="_blank">' + img + '</a>' : img
+})
 //la atikedoj por vikipedia paĝo
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/WIKI:\[(.*?)\]/g, ' <a href="$1" target="_blank"><img src="https://en.wikipedia.org/favicon.ico" alt="wikipdia" style="width:20px;height:auto;"></a>')
 //solvi cimon ĉe IMG
@@ -70,195 +76,184 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/https:<\/i>upload/gm, 'https://up
 //konverti la fakideksojn kun speciala etikedo
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(\{.{3,4}\})/g, '<fak>$1</fak>')
 
+
 //konverti al ARRAY
 let disigitaj_vortoj = cxiuj_vortoj_HTML.split(/\n/g);
 
-//24-4-11 Mi solvis la cimon (https://github.com/warut92/vortaro/blob/eca6a32ffcac8ddc8717620cbcbedd3a3877b5a1/log.txt#L9) per aldoni (\n \n) inter ĉiuj ĉenoj (array)
-let disigitaj_vortoj_join = disigitaj_vortoj.join("\n \n")
-const disigitaj_vortoj_array = disigitaj_vortoj_join.split(/\n/g)
-
-//por tuta vortaro
+//por tuta vortaro (uzata ankaŭ de hazardilo.js)
 const tuta_vortaro_senspaceto = disigitaj_vortoj.filter(vorto => vorto !== "")
 
+//Esperanta ordo: krei la Collator UNUFOJE (localeCompare(..., 'eo') kreas ĝin ĉe ĉiu komparo)
+const eoKolacio = new Intl.Collator('eo')
+const forigiEtikedojn = s => s.replace(/<[^>]*>/g, '')
 //por ignori la signon -
-const lauxafabelta_arangxo = (a, b) => {
-const normiga_A = a.replace(/-/g, '').replace(/<h>/g, '').toLowerCase();
-const normiga_B = b.replace(/-/g, '').replace(/<h>/g, '').toLowerCase();
-return normiga_A.localeCompare(normiga_B, 'eo');
-};
-//aranĝi laŭ esperanta ordo.
-let tuta_vortaro = tuta_vortaro_senspaceto.sort(lauxafabelta_arangxo)
-document.getElementById('tuto').innerHTML = tuta_vortaro.toString().replace(/,(?!\s)/g, "<br>");
+const ordigaSxlosilo = s => forigiEtikedojn(s).replace(/-/g, '').toLowerCase()
+const lauxafabelta_arangxo = (a, b) => eoKolacio.compare(ordigaSxlosilo(a), ordigaSxlosilo(b))
+
+//Prepari ĉiujn artikolojn UNUFOJE kaj ordigi ilin laŭ Esperanta ordo.
+//Tiel la serĉo nur filtras jam ordigitan liston — neniu ordigo dum tajpado.
+const ARTIKOLOJ = tuta_vortaro_senspaceto.map(linio => {
+  const kap = linio.match(/^<h>(.*?)<\/h>/)
+  return {
+    linio,
+    teksto: forigiEtikedojn(linio),                       //por serĉi (sen HTML-etikedoj)
+    kap: kap ? forigiEtikedojn(kap[1]).toLowerCase() : '', //kapvorto
+    sxlosilo: ordigaSxlosilo(linio),                       //por ordigi
+    html: null                                             //HTML por montri, kreita nur kiam bezonata
+  }
+}).sort((a, b) => eoKolacio.compare(a.sxlosilo, b.sxlosilo))
+
+//La tuta vortaro (etc/tuto.html). En index.html #tuto estas kaŝita, do ne plenigu ĝin:
+//tio kreis grandegan DOM kaj elŝutis ĉiujn bildojn ĉe malfermo de la paĝo.
+const tutoEl = document.getElementById('tuto')
+if (tutoEl && tutoEl.style.display !== 'none') {
+  tutoEl.innerHTML = ARTIKOLOJ.map(a => a.linio).join('<br>')
+}
 
 let disigitaj_vortoj_al_kunmetitaj_vortoj = cxiuj_vortoj_HTML.split(/\n|;/g);
 disigitaj_vortoj_al_kunmetitaj_vortoj = disigitaj_vortoj_al_kunmetitaj_vortoj.filter(vorto => vorto !== "")
 
 //serĉi kvanton da vortoj
-let statistiko_disigitaj_vortoj = disigitaj_vortoj.filter(disigitaj_vortoj => disigitaj_vortoj !== "")
-document.getElementById("statistiko").innerHTML = statistiko_disigitaj_vortoj.length.toLocaleString("en-US") + " คำหลัก " + (disigitaj_vortoj_al_kunmetitaj_vortoj.length - statistiko_disigitaj_vortoj.length).toLocaleString("en-US") + " คำรอง " + rearangxita_dato + " 🏠";
+const statistikoEl = document.getElementById("statistiko")
+if (statistikoEl) {
+  statistikoEl.innerHTML = tuta_vortaro_senspaceto.length.toLocaleString("en-US") + " คำหลัก " + (disigitaj_vortoj_al_kunmetitaj_vortoj.length - tuta_vortaro_senspaceto.length).toLocaleString("en-US") + " คำรอง " + (typeof rearangxita_dato !== 'undefined' ? rearangxita_dato : '') + " 🏠";
+}
+
+//sekurigi specialajn signojn ( ) [ ] . * ktp. por RegExp
+const eskapiRegex = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+const eskapiHTML = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
+//HTML por montri unu artikolon (kreita unufoje, poste reuzata)
+function preparuHTML(artikolo) {
+  if (artikolo.html === null) {
+    let h = artikolo.linio.replace(/; /g, ";<br>&nbsp;")
+    //vinjetoj
+    if (typeof anstatauxigiFakindeksojn === 'function') h = anstatauxigiFakindeksojn(h)
+    //pliaj informoj ĉe revo: 1. purigi la string, 2. ŝanĝi al ligilo
+    h = h.replace(/(\[revo:)<[^>]+>(.*?)<\/[^>]+>(\])/g, "$1$2$3")
+    h = h.replace(/\[revo:([^\]]+)\]/g, "<a href=\"https://www.reta-vortaro.de/revo/dlg/index-2l.html?q=$1\" target=\"_blank\">⇒ReVo</a>")
+    artikolo.html = h
+  }
+  return artikolo.html
+}
+
+//hilight คำที่ค้นหา — nur en teksto, ne ene de HTML-etikedoj (alie ekz. "img" rompus la bildojn)
+function emfazi(html, regex) {
+  return html.split(/(<[^>]*>|&[a-z]+;)/i)
+    .map((parto, n) => n % 2 ? parto : parto.replace(regex, '<b>$&</b>'))
+    .join('')
+}
+
+//montri nur PAGXO rezultojn samtempe; la ceteraj per butono "แสดงเพิ่ม"
+const PAGXO = 100
+let lastaRezulto = []
+let lastaEmfazo = null
+let montritaj = 0
+
+function montriPliajn() {
+  const eligo = document.getElementById("eligo")
+  const butono = document.getElementById("montri-pliajn")
+  if (butono) butono.remove()
+  const peco = lastaRezulto.slice(montritaj, montritaj + PAGXO)
+  const html = peco.map(a => emfazi(preparuHTML(a), lastaEmfazo)).join("<br><hr>")
+  eligo.insertAdjacentHTML('beforeend', (montritaj === 0 ? "<hr>" : "") + html)
+  montritaj += peco.length
+  const restas = lastaRezulto.length - montritaj
+  if (restas > 0) {
+    eligo.insertAdjacentHTML('beforeend', "<br><hr><button id=\"montri-pliajn\" onclick=\"montriPliajn()\">montri pliajn · แสดงเพิ่ม (เหลืออีก " + restas.toLocaleString("en-US") + ")</button>")
+  }
+}
+
+//ใส่ hash ที่ url — replaceState ne kreas novan historian eron ĉe ĉiu klavpremo
+function aktualigiHash(vorto) {
+  const nova = vorto ? '#' + encodeURIComponent(vorto) : location.pathname + location.search
+  try { history.replaceState(null, '', nova) } catch (e) { location.hash = vorto }
+}
 
 function sercxi() {
-  let vortoj_Arr, i;
-  for (i = 0; i < disigitaj_vortoj.length; i++) {
-    vortoj_Arr = disigitaj_vortoj[i];
-  }
-  let serĉa_komenclitero = ""
-  //สำหรับการค้นหาด้วยภาษาไทย
-  let porTajaSercxo = ""
-  //สำหรับการค้นหาด้วยอักษรละติน
-  let precizaSercxo = 0
+  const eligo = document.getElementById("eligo")
   //เรียกข้อความที่จะค้นหา
-  let str_sxablono = document.getElementById("enigo").value;
-  //ใส่ hash ที่ url
-  location.hash = str_sxablono
-  const str_sxablono_len = str_sxablono.length
-  //การค้นหาด้วยภาษาไทยแบบตรงตัว
-  if (str_sxablono.charCodeAt(0) > 500) {
-    // console.log("อักษรไทย")
-    document.getElementById('sercxoLingvo').innerHTML = "ค้นหาตรงตัว"
-    document.getElementById('titolo').innerHTML = " พจนานุกรมเอสเปรันโต-ไทย (beta)"
-    if (document.getElementById('checkbox').checked) {
-      serĉa_komenclitero = " "
-      porTajaSercxo = "(,||;|| ||$)"
+  const str_sxablono = document.getElementById("enigo").value
+  aktualigiHash(str_sxablono)
+  const markobutono = document.getElementById('checkbox')
+  const preciza = !!(markobutono && markobutono.checked)
+  const unua = str_sxablono.charCodeAt(0)
+  const lingvoEl = document.getElementById('sercxoLingvo')
+  const titoloEl = document.getElementById('titolo')
+  let filtrilo = null
+
+  if (unua > 500) {
+    //การค้นหาด้วยภาษาไทย — ตรงตัว: คำที่ขึ้นต้นหลังช่องว่าง
+    if (lingvoEl) lingvoEl.innerHTML = "ค้นหาตรงตัว"
+    if (titoloEl) titoloEl.innerHTML = " พจนานุกรมเอสเปรันโต-ไทย (beta)"
+    if (preciza) {
+      const re = new RegExp(" " + eskapiRegex(str_sxablono), "i")
+      filtrilo = a => re.test(a.teksto)
     }
-  } else if (str_sxablono.charCodeAt(0) < 500) {
-    // console.log("อักษรละติน")
-    document.getElementById('sercxoLingvo').innerHTML = "kapvorto"
-    document.getElementById('titolo').innerHTML = "  Reta Esperanto-Taja Vortaro (beta)"
-    if (document.getElementById('checkbox').checked) {
-      serĉa_komenclitero = "<h>"
-      precizaSercxo = 1
+  } else if (unua < 500) {
+    //การค้นหาด้วยอักษรละติน — ตรงตัว: คำหลักที่ขึ้นต้นด้วยคำค้นหา
+    if (lingvoEl) lingvoEl.innerHTML = "kapvorto"
+    if (titoloEl) titoloEl.innerHTML = "  Reta Esperanto-Taja Vortaro (beta)"
+    if (preciza) {
+      const re = new RegExp("^" + eskapiRegex(str_sxablono), "i")
+      filtrilo = a => re.test(a.kap)
     }
   }
-  str_sxablono = serĉa_komenclitero + str_sxablono + porTajaSercxo
-  //ถ้าตัวอักษรในช่องค้นหามากกว่า 1 ให้ดำเนินการต่อ
-  if (str_sxablono.length > 1) {
-    let sxablono_regex = new RegExp(`(${(str_sxablono)})`, "gmi");
-    let rezulto = disigitaj_vortoj_array.filter(function(str) {
-      //test() ส่งค่าเป็น boolean สำหรับการตรวจสอบการค้นหา
-      return sxablono_regex.test(str);
-    });
-    // console.log('REZULTO', rezulto)
-    //การแสดงผลการค้นหาแบบตรงตัว
 
-    //[3] เตรียมแสดงผล
-    //สร้างข้อความ หากข้อความค้นหาว่างเปล่า
-    if (str_sxablono === "") {
-      rezulto = "ไม่พบคำค้นหา";
-      return document.getElementById("eligo").innerHTML = "<hr>" + rezulto;
-    }
-    //จัดลำดับตามตัวอักษรภาษาเอสเปรันโต
-    rezulto.sort(lauxafabelta_arangxo)
-
-    //สร้าง custom compare ให้แสดงอักษรที่มาก่อนแสดงก่อน
-    rezulto.sort((a, b) => {
-      // Eltiru la enhavon ene de <h>-etikedoj por komparo
-      const pattern = /<h>(.*?)<\/h>/;
-      const aMatch = a.match(pattern);
-      const bMatch = b.match(pattern);
-
-      // Propra ordiga logiko
-      if (aMatch && aMatch[1] === str_sxablono) {
-        return -1; // "a" venas unue
-      } else if (bMatch && bMatch[1] === str_sxablono) {
-        return 1; // "b" venas unue
-      } else {
-        // Defaŭlta alfabeta ordigo por aliaj kazoj
-        return a.localeCompare(b);
-      }
-    });
-
-    //แปลงวัตถุ (rezulto) เป็นสตริง แล้วเปลี่ยนเครื่องหมายลูกน้ำที่ไม่มีอะไรตามหลังด้วย <br><hr>
-    // let sercxitaj_vortoj = rezulto.toString().replace(/,(?!\s)/g, "<br><hr>");
-    let sercxitaj_vortoj = rezulto.toString().replace(/; /g, ";<br>&nbsp;").replace(/,(?!\s)/g, "<br><hr>");
-
-    //[4]ไฮไลท์คำใน sercxitaj_vortoj
-    //hilight คำที่ค้นหา
-    // อักษรไทย
-    if (str_sxablono.charCodeAt(0) > 500) { //ลบ ^ ที่จะออกมาแสดงผล ในการค้นหาด้วยอักษรละติน
-      console.log("อักษรไทย");
-      str_sxablono = str_sxablono.substr(0)
-      // อักษรไทยแบบตรงตัว// ผ่าน
-    } else if (document.getElementById('checkbox').checked) {
-      console.log("แบบตรงตัว");
-      str_sxablono = str_sxablono.substr(precizaSercxo, str_sxablono_len + 1)
-      console.log('STR_SXABLONO', str_sxablono)
-      //อักษรไทยแบบไม่ตรงตัว
-    }
-      console.log("แบบไม่ตรงตัว");
-      str_sxablono = str_sxablono.substr(0)
-
-      sercxitaj_vortoj = sercxitaj_vortoj.replace(sxablono_regex, "<b>$1</b>")
-      
-      //vinjetoj
-      // console.log(fakindeksoj_ARR_2);
-      fakindeksoj_ARR_2.forEach(([name, emoji, signifo]) => {
-        const regex = new RegExp(`${name}`, 'gm');
-        sercxitaj_vortoj = sercxitaj_vortoj.replace(regex,"<abbr title=\"" + signifo + "\">" + emoji + "</abbr>");
-      });
-    //นำออกแสดงผล
-    //if ถ้า sercxitaj_vortoj ไม่เท่ากับ "" ให้แสดงข้อความ ไม่พบคำค้นหา
-    if (sercxitaj_vortoj !== "") {
-
-      //pliaj informoj ĉe revo
-      //1. purigi la string
-      sercxitaj_vortoj = sercxitaj_vortoj.replace(
-        /(\[revo:)<[^>]+>(.*?)<\/[^>]+>(\])/g,
-        "$1$2$3"
-      );
-      //ŝanĝi al ligilo
-      sercxitaj_vortoj = sercxitaj_vortoj.replace(/\[revo:([^\]]+)\]/g,"<a href=\"https:\/\/www.reta-vortaro.de/revo/dlg/index-2l.html?q=$1\" target=\"_blank\">⇒ReVo<\/a>");
-
-      // GRAVA ELIGIO!!
-      document.getElementById("eligo").innerHTML = "<hr>" + sercxitaj_vortoj;
-      
-      //ligilo por bildo el Vikipedio
-      document.querySelectorAll('img').forEach(img => {
-        const src = img.src;
-    
-        // Elprenu la dosiernomon post "100px-"
-        const match = src.match(/100px-(.+)$/);
-        if (match) {
-          const fileName = match[1];
-    
-          // Nova href al eo.wikipedia.org
-          const href = "https://eo.wikipedia.org/wiki/Dosiero:" + fileName;
-    
-          // Envolvu la bildon per <a> uzante replace kun outerHTML
-          const wrapped = `<a href="${href}" target="_blank">${img.outerHTML}</a>`;
-          img.outerHTML = wrapped;
-        }
-      });  
-    } else document.getElementById("eligo").innerHTML = "<hr>" + "ไม่พบคำค้นหา" + "<br> โปรดค้นหา :<i>“" + str_sxablono + "”</i> ที่ <a href=\"https://www.reta-vortaro.de/revo/dlg/index-2l.html?q=" + str_sxablono + "\" target=\"_blank\">ReVo</a>, <a href=\"https://vortaro.net/#" + str_sxablono + "\" target=\"_blank\">PIV</a>, " + "<a href=\"https://eo.wikipedia.org/wiki/" + str_sxablono + "\" target=\"_blank\">Vikipedio</a>" + ", <a class=\"blanko\" href=\"https://dict.longdo.com/mobile.php?search=" + str_sxablono + "\" target=\"_blank\">LongdoDict</a>" + ", <a class=\"blanko\" href=\"https://th.wikipedia.org/wiki/" + str_sxablono + "\" target=\"_blank\">สารานุกรมเสรี</a>";
-  } else {
-    document.getElementById("eligo").innerHTML = "";
+  //ค้นหาเมื่อมีอย่างน้อย 2 ตัวอักษร (หรือ 1 ตัวอักษรในโหมดตรงตัว)
+  if (str_sxablono.length < (preciza ? 1 : 2)) {
+    lastaRezulto = []
+    eligo.innerHTML = ""
+    return
   }
-  let statistiko_pri = document.getElementById("statistiko").innerHTML
+  if (!filtrilo) {
+    const re = new RegExp(eskapiRegex(str_sxablono), "i")
+    filtrilo = a => re.test(a.teksto)
+  }
+
+  //ARTIKOLOJ jam estas ordigitaj; la ĝusta kapvorto venas unue
+  const sercxata = str_sxablono.toLowerCase()
+  const gxustaj = [], aliaj = []
+  for (const a of ARTIKOLOJ) {
+    if (filtrilo(a)) (a.kap === sercxata ? gxustaj : aliaj).push(a)
+  }
+  lastaRezulto = gxustaj.concat(aliaj)
+  lastaEmfazo = new RegExp(eskapiRegex(str_sxablono), "gi")
+  montritaj = 0
+
+  if (lastaRezulto.length === 0) {
+    const q = eskapiHTML(str_sxablono)
+    const u = encodeURIComponent(str_sxablono)
+    eligo.innerHTML = "<hr>" + "ไม่พบคำค้นหา" + "<br> โปรดค้นหา :<i>“" + q + "”</i> ที่ <a href=\"https://www.reta-vortaro.de/revo/dlg/index-2l.html?q=" + u + "\" target=\"_blank\">ReVo</a>, <a href=\"https://vortaro.net/#" + u + "\" target=\"_blank\">PIV</a>, " + "<a href=\"https://eo.wikipedia.org/wiki/" + u + "\" target=\"_blank\">Vikipedio</a>" + ", <a class=\"blanko\" href=\"https://dict.longdo.com/mobile.php?search=" + u + "\" target=\"_blank\">LongdoDict</a>" + ", <a class=\"blanko\" href=\"https://th.wikipedia.org/wiki/" + u + "\" target=\"_blank\">สารานุกรมเสรี</a>"
+    return
+  }
+  // GRAVA ELIGIO!!
+  eligo.innerHTML = ""
+  montriPliajn()
+}
+
+//atendi 150 ms post la lasta klavpremo antaŭ ol serĉi (ne serĉi ĉe ĉiu litero)
+let sercxTempilo = null
+function sercxiPoste() {
+  clearTimeout(sercxTempilo)
+  sercxTempilo = setTimeout(() => {
+    sercxi()
+    if (typeof PIVtujsercxi === 'function') PIVtujsercxi()
+  }, 150)
 }
 
 //premi la butonon 'Escape' por aktivigi la serĉujon.
 document.addEventListener('keydown', function(event) {
   if (event.key === 'Escape') {
-    // event.preventDefault();
     document.getElementById("enigo").focus();
-    // enigo.focus()
-      }})
-
-
-// Register service worker to control making site work offline
-//prenitaj de https://github.com/mdn/pwa-examples/blob/main/a2hs/index.js
-// if ('serviceWorker' in navigator) {
-//   navigator.serviceWorker
-//     .register('/sw.js')
-//     .then(() => {
-//       console.log('Service Worker Registered');
-//     });
-// }
+  }
+})
 
 //โหลดคำจาก hash และดำเนินการรัน sercxi()
-if (location.hash) {
-        let vorto_hash = location.hash
-        let vorto_hash_slice = vorto_hash.slice(1)
-        document.getElementById('enigo').value = decodeURI(vorto_hash_slice)
-        sercxi()
-      }
+if (location.hash && document.getElementById('enigo')) {
+  const vorto_hash = location.hash.slice(1)
+  let malkodita
+  try { malkodita = decodeURIComponent(vorto_hash) } catch (e) { malkodita = vorto_hash }
+  document.getElementById('enigo').value = malkodita
+  sercxi()
+}
