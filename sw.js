@@ -1,5 +1,5 @@
 // เปลี่ยนเวอร์ชันเมื่อแก้รายการ ASSETS หรือ logic ของ service worker
-const CACHE_NAME = 'vortaro-v4';
+const CACHE_NAME = 'vortaro-v5';
 
 // ไฟล์ทั้งหมดที่หน้า index.html และ pri.html ต้องใช้ในการทำงานแบบออฟไลน์
 const ASSETS = [
@@ -18,6 +18,7 @@ const ASSETS = [
   './skriptoj/skripto.js',
   './skriptoj/aliaj-fontoj.js',
   './skriptoj/hazardilo.js',
+  './skriptoj/temo.js',
   './ikono/android/android-launchericon-48-48.png',
   './ikono/android/android-launchericon-192-192.png',
   './ikono/android/android-launchericon-512-512.png',

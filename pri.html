@@ -10,6 +10,7 @@
   <link rel="icon" href="./ikono/android/android-launchericon-48-48.png">
   <title>พจนานุกรมเอสเปรันโต-ไทย</title>
   <link rel="stylesheet" href="./stilo.css">
+  <script src="./skriptoj/temo.js"></script>
 </head>
 <body>
   
@@ -22,6 +23,109 @@
   <br>
 <hr>
 
+<details>
+  <summary>🎨Agordoj/ตั้งค่าธีมและฟอนต์</summary>
+  <div id="agordoj"></div>
+  <div id="agordo-ekzemplo">
+    <h>statistiko</h> ① วิชาสถิติ, สถิติศาสตร์, ② สถิติ;<br>&nbsp;<span class="subvorto">statistika</span> เกี่ยวกับสถิติ;<br>&nbsp;<span class="subvorto">statistikisto</span> นักสถิติ
+  </div>
+  <button id="agordoj-defauxltaj">↺ ค่าเริ่มต้น</button>
+</details>
+<script>
+  //krei la elektilojn por temo kaj tiparoj (datumoj el skriptoj/temo.js)
+  (function () {
+    const ujo = document.getElementById('agordoj')
+    const agordoj = legiAgordojn()
+    const elektiloj = {}
+
+    function aldoni(sxlosilo, etikedo, opcioj) {
+      const l = document.createElement('label')
+      l.htmlFor = 'agordo-' + sxlosilo
+      l.textContent = etikedo
+      const s = document.createElement('select')
+      s.id = 'agordo-' + sxlosilo
+      for (const grupo of opcioj) {
+        const celo = grupo.nomo ? document.createElement('optgroup') : s
+        if (grupo.nomo) { celo.label = grupo.nomo; s.appendChild(celo) }
+        for (const [valoro, teksto] of grupo.eroj) {
+          const o = document.createElement('option')
+          o.value = valoro
+          o.textContent = teksto
+          if (valoro) o.style.fontFamily = '"' + valoro + '"'
+          celo.appendChild(o)
+        }
+      }
+      s.value = agordoj[sxlosilo]
+      s.addEventListener('change', () => {
+        agordoj[sxlosilo] = s.value
+        konserviAgordojn(agordoj)
+        aplikiAgordojn(agordoj)
+      })
+      elektiloj[sxlosilo] = s
+      ujo.append(l, s)
+    }
+
+    aldoni('temo', 'ธีม', [{ eroj: Object.entries(TEMOJ) }])
+
+    const nomoj = obj => Object.keys(obj).map(n => [n, n])
+    const defauxlta = { eroj: [['', 'ค่าเริ่มต้น']] }
+    const latinaj = { nomo: 'อักษรลาติน', eroj: nomoj(LATINAJ_TIPAROJ) }
+    const tajaj = { nomo: 'อักษรไทย', eroj: nomoj(TAJAJ_TIPAROJ) }
+    for (const celo in TIPARAJ_CELOJ) {
+      const grupoj = celo === 'latina' ? [defauxlta, latinaj]
+                   : celo === 'taja'   ? [defauxlta, tajaj]
+                   : [defauxlta, latinaj, tajaj]
+      aldoni(celo, 'ฟอนต์' + TIPARAJ_CELOJ[celo], grupoj)
+    }
+
+    //ขนาด ตัวหนา ตัวเอียง ของคำหลักและคำรอง
+    const marko = {}
+    function sxangxi(sxlosilo, valoro) {
+      agordoj[sxlosilo] = valoro
+      konserviAgordojn(agordoj)
+      aplikiAgordojn(agordoj)
+    }
+    for (const celo in STILAJ_CELOJ) {
+      const l = document.createElement('label')
+      l.htmlFor = 'agordo-' + celo + '_grandeco'
+      l.textContent = 'ขนาด/รูปแบบ' + STILAJ_CELOJ[celo]
+      const vico = document.createElement('div')
+      vico.className = 'agordo-stilo'
+
+      const s = document.createElement('select')
+      s.id = 'agordo-' + celo + '_grandeco'
+      s.add(new Option('ขนาดเริ่มต้น', ''))
+      for (const g of GRANDECOJ) s.add(new Option(g + ' px', String(g)))
+      s.value = agordoj[celo + '_grandeco']
+      s.addEventListener('change', () => sxangxi(celo + '_grandeco', s.value))
+      elektiloj[celo + '_grandeco'] = s
+      vico.appendChild(s)
+
+      for (const [eco, teksto] of [['grasa', '<b style="color:inherit">ตัวหนา</b>'], ['kursiva', '<i>ตัวเอียง</i>']]) {
+        const k = celo + '_' + eco
+        const etikedo = document.createElement('label')
+        const c = document.createElement('input')
+        c.type = 'checkbox'
+        c.checked = !!agordoj[k]
+        c.addEventListener('change', () => sxangxi(k, c.checked))
+        marko[k] = c
+        etikedo.append(c)
+        etikedo.insertAdjacentHTML('beforeend', ' ' + teksto)
+        vico.appendChild(etikedo)
+      }
+      ujo.append(l, vico)
+    }
+
+    document.getElementById('agordoj-defauxltaj').addEventListener('click', () => {
+      Object.assign(agordoj, DEFAULTAJ)
+      for (const k in elektiloj) elektiloj[k].value = agordoj[k]
+      for (const k in marko) marko[k].checked = agordoj[k]
+      konserviAgordojn(agordoj)
+      aplikiAgordojn(agordoj)
+    })
+  })()
+</script>
+<hr>
 <a href="./index.html">🔎Serĉi vortojn/ค้นหาคำศัพท์</a><p></p>
 <!-- <a href="./iloj/simpla.html">Simpla paĝo./หน้าเรียบง่าย</a><p></p> -->
 <a href="./etc/vortlisto.html">🏫Baza vortlisto kun la taja traduko/รายการคำศัพท์พื้นฐาน</a><p></p>

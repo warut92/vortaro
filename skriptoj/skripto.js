@@ -127,6 +127,8 @@ const eskapiHTML = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/
 function preparuHTML(artikolo) {
   if (artikolo.html === null) {
     let h = artikolo.linio.replace(/; /g, ";<br>&nbsp;")
+    //คำรอง (subvorto): la Esperanta vorto komence de ĉiu parto post "; "
+    h = h.replace(/(;<br>&nbsp;)([A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ'-]+)/g, '$1<span class="subvorto">$2</span>')
     //vinjetoj
     if (typeof anstatauxigiFakindeksojn === 'function') h = anstatauxigiFakindeksojn(h)
     //pliaj informoj ĉe revo: 1. purigi la string, 2. ŝanĝi al ligilo
