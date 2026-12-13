@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../ikono/android/android-launchericon-48-48.png">
+    <title>คำ Fundamento ในพจนานุกรมเอสเปรันโต-ไทย</title>
+    <link rel="stylesheet" href="../stilo.css">
+    <style>
+      #fv-listo p { margin: 6px 0; line-height: 1.6; }
+      #fv-listo h4 { margin: 18px 0 4px; }
+      .fv-revo { font-size: 11px; text-decoration: none; margin-left: 2px; }
+      .fv-sen { color: var(--noto, #888); }
+      .fv-navo a { margin-right: 6px; }
+      #fv-sercxo { font-size: 16px; width: 100%; max-width: 360px; padding: 4px; }
+      fak { font-size: 11px; }
+    </style>
+  </head>
+  <body>
+    <h3>พจนานุกรมเอสเปรันโต-ไทย</h3>
+    <a href="../pri.html">🏠 หน้าหลัก</a> <a href="../index.html" target="_blank">🔎 ค้นหา</a> <a href="fundamento.html">📋 คำที่ยังขาด</a>
+    <h3><fu></fu>คำ Fundamento</h3>
+    <p>
+      ดึงคำแบบ live จาก <code>eoth-vortaro.js</code> เฉพาะคำหลักที่มีเครื่องหมาย <code>*</code> หรืออยู่ในรายการ
+      <code>notoj/fundamenta.txt</code> และตัดคำรองที่ไม่ใช่คำ Fundamento ออก
+      คำในรายการที่ยังไม่มีคำแปลจะแสดงไว้ท้ายหน้า · <small>⇒ReVo</small> = ตรวจกับ Reta Vortaro
+    </p>
+    <p id="fv-stato">กำลังโหลด…</p>
+    <input id="fv-sercxo" type="search" placeholder="กรองคำ เช่น hund" autocomplete="off">
+    <p class="fv-navo" id="fv-navo"></p>
+    <div id="fv-listo"></div>
+
+    <script src="../eoth-vortaro.js"></script>
+    <script>
+    (async function () {
+      const stato = document.getElementById('fv-stato')
+      const listo = document.getElementById('fv-listo')
+      const ALFABETO = 'abcĉdefgĝhĥijĵklmnoprsŝtuŭvz'
+      const EO = "A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ'"
+
+      //normigi vorton por kompari: minuskle, sen - kaj !
+      const normo = v => v.trim().toLowerCase().replace(/^[-!]+|[-!]+$/g, '')
+      const eskapi = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      const revoLigilo = v => '<a class="fv-revo" href="https://www.reta-vortaro.de/revo/dlg/index-2l.html?q=' +
+        encodeURIComponent(v.replace(/^-+|-+$/g, '')) + '" target="_blank" title="ตรวจที่ Reta Vortaro">⇒ReVo</a>'
+      const ordo = (a, b) => {
+        const k = s => normo(s).split('').map(c => { const i = ALFABETO.indexOf(c); return String.fromCharCode(200 + (i < 0 ? 99 : i)) }).join('')
+        return k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : 0
+      }
+
+      //[1] la listo de vortoj el la Fundamento
+      let fundamento
+      try {
+        const r = await fetch('../notoj/fundamenta.txt', { cache: 'no-cache' })
+        if (!r.ok) throw new Error(r.status)
+        fundamento = (await r.text()).split(/\r?\n/).map(s => s.trim()).filter(Boolean)
+      } catch (e) {
+        stato.textContent = 'โหลด notoj/fundamenta.txt ไม่ได้ (' + e.message + ') · ถ้าเปิดไฟล์จากเครื่องโดยตรง (file://) ให้เปิดผ่านเว็บเซิร์ฟเวอร์แทน'
+        return
+      }
+      const F = new Set(fundamento.map(normo))
+
+      //[2] formati unu parton de linio (sen la vorto mem)
+      const formati = s => eskapi(s)
+        .replace(/\{UL\}\s*/g, '')
+        .replace(/\/\/\((.*?)\)\/\//g, '<i>($1)</i>')
+        .replace(/\/\/(.+?)\/\//g, '<i>$1</i>')
+        .replace(/\{(.{2,4}?)\}/g, '<fak>{$1}</fak>')
+        .replace(/\s*\[w\]/g, '')
+
+      //apartigi la vorton de la klarigo: la vorto finiĝas antaŭ [ { // aŭ ne-Esperanta signo
+      const reVorto = new RegExp('^\\s*([-' + EO + '][-' + EO + '/ ]*?)(?=\\s*(?:\\[|\\{|//|[^-' + EO + '/ ]|$))')
+      const disigi = parto => {
+        const m = parto.match(reVorto)
+        return m ? [m[1].trim(), parto.slice(m[0].length)] : ['', parto]
+      }
+      const vortoHTML = (v, kap) => v.split('/').map(x =>
+        (kap ? '<b>' + eskapi(x) + '</b>' : eskapi(x)) + revoLigilo(x)).join('/')
+
+      //[3] trairi la vortaron
+      const enVortaro = new Set()
+      const artikoloj = []
+      for (let linio of vortaro.split(/\r?\n/)) {
+        linio = linio.replace(/<!--.*?-->/g, '').trim()
+        if (!linio || linio === '`') continue
+        linio = linio.replace(/@[^@\n]*@/g, '').replace(/(IMG|WIKI):\[[^\]]*\]/g, '').trim()
+        const unua = linio.split(' ')[0]
+        const stelo = unua.endsWith('*')
+        const kap = unua.replace(/\*$/, '')
+        if (!stelo && !kap.split('/').some(v => F.has(normo(v)))) continue
+
+        const partoj = linio.slice(unua.length).split(';')
+        let html = '<fu title="Fundamento"></fu>' + vortoHTML(kap, true) + formati(partoj[0])
+        kap.split('/').forEach(v => enVortaro.add(normo(v)))
+        for (const parto of partoj.slice(1)) {
+          const [v, resto] = disigi(parto)
+          const variantoj = v.split('/').map(normo).filter(Boolean)
+          if (!variantoj.some(x => F.has(x))) continue          //ne el la Fundamento: forigi
+          variantoj.forEach(x => enVortaro.add(x))
+          html += '; ' + vortoHTML(v, false) + formati(resto)
+        }
+        artikoloj.push({ kap, html })
+      }
+
+      //[4] vortoj el la listo sen traduko en la vortaro
+      const senTraduko = fundamento.filter(v => !enVortaro.has(normo(v)))
+        .map(v => ({ kap: v, html: '<span class="fv-sen">' + eskapi(v) + revoLigilo(v) + ' — ยังไม่มีคำแปล</span>', sen: true }))
+
+      const cxiuj = artikoloj.concat(senTraduko).sort((a, b) => ordo(a.kap, b.kap))
+      const litero = k => { const c = normo(k)[0] || ''; return ALFABETO.includes(c) ? c : '#' }
+
+      function montri (filtrilo) {
+        const f = normo(filtrilo || '')
+        const grupoj = {}
+        for (const a of cxiuj) {
+          if (f && !normo(a.kap).startsWith(f)) continue
+          ;(grupoj[litero(a.kap)] = grupoj[litero(a.kap)] || []).push(a)
+        }
+        const literoj = ALFABETO.split('').concat('#').filter(c => grupoj[c])
+        document.getElementById('fv-navo').innerHTML = literoj.map(c => '<a href="#fv-' + c + '">' + c.toUpperCase() + '</a>').join('')
+        listo.innerHTML = literoj.map(c =>
+          '<h4 id="fv-' + c + '">' + c.toUpperCase() + ' <small>(' + grupoj[c].length + ')</small></h4>' +
+          grupoj[c].map(a => '<p>' + a.html + '</p>').join('')).join('')
+      }
+
+      stato.textContent = 'คำหลัก Fundamento ในพจนานุกรม ' + artikoloj.length.toLocaleString('en-US') +
+        ' บรรทัด · ยังไม่มีคำแปล ' + senTraduko.length.toLocaleString('en-US') +
+        ' คำ · รายการ Fundamento ทั้งหมด ' + fundamento.length.toLocaleString('en-US') + ' คำ'
+      montri('')
+      document.getElementById('fv-sercxo').addEventListener('input', e => montri(e.target.value))
+    })()
+    </script>
+  </body>
+</html>
