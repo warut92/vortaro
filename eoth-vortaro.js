@@ -910,7 +910,7 @@ honesta {UL} [6] 1. ซื่อสัตย์, จริงใจ, ใจจ�
 honoro [6] 1. เกียรติ, เกียรติยศ, ความนับถือ, 2. เครื่องหมายแสดงเกียรติ; per mia honoro! ขอสาบานด้วยเกียรติ; honori [w] //(tr)// 1. ให้เกียรติ, ยกย่อง, 2. = honorigi; honora 1. เป็นเกียรติ, 2. กิตติมศักดิ์; honora profesoro ศาสตราจารย์กิตติมศักดิ์; honora akompanantino เพื่อนเจ้าสาว; honore อย่างมีเกียรติ; honore al เพื่อเป็นเกียรติแก่; honorigi ทำให้มีเกียรติ, เป็นเกียรติแก่; honoriga ที่ทำให้มีเกียรติ, น่านับถือ; honorinda มีเกียรติ, น่ายกย่อง; malhonori/senhonorigi ทำให้เสียเกียรติ; malhonora น่าอับอาย, เสื่อมเสียเกียรติ; malhonoro ความเสื่อมเสีย, ความอัปยศ; senhonora ไร้เกียรติ @13-12-2026 11:43:06@
 honti {UL} [6] //(x)// อาย, อับอาย; honto 1. ความอาย, 2. ความน่าอับอาย; hontema ขี้อาย; hontigi //(tr)// ทำให้อาย, ประจาน; hontinda น่าอาย, น่าอับอาย; hontindaĵo เรื่องน่าอาย; prihonti //(tr)// อายเรื่อง..., อายเพราะ...; sekshontemo/sekshonto ความอายเรื่องเพศ; senhonta ไม่รู้จักอาย, หน้าด้าน; senhontulo คนหน้าด้าน @13-12-2026 11:43:06@
 hordeo [9] {AGR} {BOT} ข้าวบาร์เลย์; sablohordeo หญ้าชายหาด (Leymus arenarius) @13-12-2026 11:43:06@
-horizontalo [9] 1. {FIZ} แนวนอน, เส้นแนวนอน, 2. {TIP} {KOMP} {SPO} แถว (ในข้อความ ตาราง หรือกระดานหมากรุก), 3. {MAT} เส้นตรงแนวนอน, แถวของเมทริกซ์; horizontala 1. {FIZ} {TEK} ตามแนวนอน, แนวราบ, 2. {TIP} ตามแนวนอน (ในข้อความ), 3. {EKON} แนวราบ (ธุรกิจที่ขายสินค้าชนิดเดียวกันให้หลายสาขา); horizontaleco ความเป็นแนวนอน @13-12-2026 11:52:56@
+horizontala [9] 1. {FIZ} {TEK} ตามแนวนอน, แนวราบ, 2. {TIP} ตามแนวนอน (ในข้อความ), 3. {EKON} แนวราบ (ธุรกิจที่ขายสินค้าชนิดเดียวกันให้หลายสาขา); horizontalo 1. {FIZ} แนวนอน, เส้นแนวนอน, 2. {TIP} {KOMP} {SPO} แถว (ในข้อความ ตาราง หรือกระดานหมากรุก), 3. {MAT} เส้นตรงแนวนอน, แถวของเมทริกซ์; horizontaleco ความเป็นแนวนอน @13-12-2026 11:52:56@
 horizonto [9] 1. {AST} {GEOG} เส้นขอบฟ้า, 2. บริเวณสุดขอบฟ้า, 3. //(f)// ขอบเขตความคิด, โลกทัศน์ @13-12-2026 11:43:06@
 horloĝo {UL} [5] {KAL} นาฬิกา; horloĝejo ร้านนาฬิกา; horloĝisto ช่างนาฬิกา; Horloĝo {AST} กลุ่มดาวนาฬิกาลูกตุ้ม; akvohorloĝo {KAL} นาฬิกาน้ำ = klepsidro; atomhorloĝo/atoma horloĝo {KAL} นาฬิกาอะตอม; brakhorloĝo/bracelethorloĝo {KAL} [w] นาฬิกาข้อมือ; klikhorloĝo/stophorloĝo {KAL} {SPO} นาฬิกาจับเวลา = kronometro; murhorloĝo {KAL} นาฬิกาแขวนผนัง; poŝhorloĝo {KAL} นาฬิกาพก; sablohorloĝo/sabla horloĝo {KAL} นาฬิกาทราย; sunhorloĝo {KAL} นาฬิกาแดด; vekhorloĝo {KAL} นาฬิกาปลุก @13-12-2026 11:43:06@
 horo {UL} [3] 1. {KAL} โมง (เวลาของวัน), 2. //(h)// ชั่วโมง, 3. เวลาที่กำหนด; hore ต่อชั่วโมง, ทุกชั่วโมง; horaro/horlibro [w] ตารางเวลา; lerneja horaro ตารางเรียน; ĉiuhore ทุกชั่วโมง; duonhoro/horduono ครึ่งชั่วโมง; kvaronhoro/horkvarono สิบห้านาที; premhoro {TRA} ชั่วโมงเร่งด่วน @13-12-2026 11:43:06@
@@ -923,7 +923,6 @@ humila {UL} [7] 1. ถ่อมตัว, เจียมตัว, อ่อน
 humoro [7] อารมณ์, 1. อารมณ์, 2. //(malofte)// ความรู้สึก, 3. //(akr)// อารมณ์ขัน = humuro; humora 1. เกี่ยวกับอารมณ์, 2. //(evitinde)// มีอารมณ์ขัน; humori มีอารมณ์; humorigi //(tr)// ทำให้มีอารมณ์; bonhumora มีอารมณ์ดี; malbonhumora/mishumora มีอารมณ์แย่, ไม่สบายใจ, เป็นทุกข์; malbonhumoro อารมณ์เสีย @02-04-2026 09:14:51@
 humuro [x] อารมณ์ขัน; humura ขบขัน, ตลก; humuri //(ntr)// พูดตลก, ล้อเล่น; humuristo นักเขียนเรื่องขบขัน; nigra humuro //(frazaĵo)// ตลกร้าย @13-12-2026 11:43:06@
 hundo {UL} [4] 1. {ZOO} สุนัขสกุล Canis, 2. สุนัข, หมา, 3. (คำด่า) ไอ้หมา; hunda 1. ของสุนัข, 2. //(f)// อนาถา, แบบหมา ๆ; hunda vivo ชีวิตอนาถา; hundaro ฝูงสุนัข; hundido ลูกสุนัข; hundino สุนัขตัวเมีย; virhundo สุนัขตัวผู้; hundejo กรงสุนัข, คอกสุนัข; ĉashundo สุนัขล่าเนื้อ; Ĉashundoj {AST} กลุ่มดาวหมาล่าเนื้อ; ĉenhundo หมาล่ามโซ่เฝ้าบ้าน; domhundo {ZOO} สุนัขบ้าน; gardhundo สุนัขเฝ้าบ้าน; leporhundo สุนัขพันธุ์เกรย์ฮาวนด์; melhundo สุนัขพันธุ์ดัชชุนด์; ŝafhundo สุนัขต้อนแกะ; terhundo สุนัขพันธุ์เทอร์เรียร์; Granda Hundo {AST} กลุ่มดาวหมาใหญ่; Malgranda Hundo {AST} กลุ่มดาวหมาเล็ก @13-12-2026 11:43:06@
-
 <!-- Ĥ -->
 ĥameleono/kameleono [x] กิ้งก่าคามิเลียน; Ĥameleono {AST} กลุ่มดาวกิ้งก่าคะมีเลียน; ĥameleona //(f)// เปลี่ยนแปลงได้รวดเร็วตามธรรมชาติ @10-06-2026 18:22:22@
 ĥaoso/kaoso [x] ความยุ่งเหยิง, ความวุ่นวาย, ความสับสนอลหม่าย, 1. {MIT} ภาวะโกลาหล, 2. //(f)// ความยุ่งเหยิง, ความวุ่นวาย, ความสับสนอลหม่าย; ĥaosa/kaosa ยุ่งเหยิง, วุ่นวาย, สับสนอลหม่าย, ไร้ระเบียบ; ĥaose/kaose ด้วยความยุ่งเหยิง; ĥaosigi ทำให้เกิดความยุ่งเหยิง @19-04-2025 09:31:55@
@@ -1697,70 +1696,70 @@ nur {UL} [1] //(adv)// เท่านั้น, เพียงแต่
 nutri {UL} [7] //(tr)// ให้อาหาร, หล่อเลี้ยง
 <!-- O -->
 -o {UL} [0] //(fin)// ตัวลงท้ายของคำนาม
-obei {UL} [6] //(x)// เชื่อฟัง; obeema [w] ว่านอนสอนง่าย; malobeema [w] ดื้อ
-objekto {UL} [5] วัตถุ, สิ่งของ, {GRA} กรรม; studobjekto [w] วิชา
+obei {UL} [6] //(x)// เชื่อฟัง, ปฏิบัติตาม (คำสั่ง, กฎ); obeado การเชื่อฟัง; obeema [w] ว่านอนสอนง่าย, เชื่อฟัง; obeigi //(tr)// ทำให้เชื่อฟัง, ปราบให้ยอม; malobei ไม่เชื่อฟัง, ฝ่าฝืน; malobeema [w] ดื้อ, ไม่เชื่อฟัง; obee al //(prepoziciaĵo)// ตาม, สอดคล้องกับ = laŭ @13-12-2026 12:11:20@
+objekto {UL} [5] 1. วัตถุ, สิ่งของ, 2. เรื่อง (นามธรรม), 3. หัวข้อ = temo, 4. เป้า (ของความรู้สึกหรือการกระทำ), 5. {FIL} วัตถุ (ที่ถูกคิดถึง), 6. {GRA} กรรม; objekta 1. เป็นรูปธรรม, 2. {GRA} เกี่ยวกับกรรม; celobjekto เป้าหมาย (ของการโจมตี); instruobjekto/lernobjekto วิชาที่เรียน, เนื้อหาการเรียน; studobjekto/objekto de studo {PED} {SCI} [w] วิชา, หัวข้อการศึกษา; ŝercobjekto ของเล่นแกล้งคน, ของตลก; akuzativa objekto/rekta objekto {GRA} กรรมตรง @13-12-2026 12:11:20@
 -obl- {UL} [0] //(suf)// พยางค์เติมท้ายแสดงถึงการเพิ่มทวีคูณ: duobla [w] สองเท่า
-oblikva [9] ลาดเอียง
-observi [8] //(tr)// สังเกต; observanto [w] ผู้สังเกตการณ์; observejo [w] หอสังเกตการณ์; observema [w] ช่างสังเกต @20-04-2024 22:43:47@
-obstaklo [9] อุปสรรค, สิ่งกีดขวาง → baro
-obstina {UL} [9] ดื่อดึง
-oceano [9] มหาสมุทร
-odori {UL} [9] //(ntr)// ส่งกลิ่น, มีกลิ่น; odoro [w] กลิ่น; bonodora [w] หอม; malbonodora [w] เหม็น, senodorigi [w] ดับกลิ่น
-ofendi {UL} [9] //(tr)// เหยียดหยาม, ดูหมิ่น
-oferi {UL} [8] //(tr)// ถวาย, บูชา
-oferti [7] //(tr)// {EKON} เสนอ (ขาย)
-oficiala [8] เป็นทางการ
+oblikva [9] 1. เอียง, ลาดเอียง (จากแนวดิ่ง), 2. เฉียง (จากแนวตั้งฉาก); oblikvi/oblikviri //(ntr)// เบี่ยง, เฉไป; oblikvo {KOMP} เครื่องหมายทับ (/); oblikveco 1. ความเอียง, 2. //(malofte)// ความไม่ตรงไปตรงมา @13-12-2026 12:11:20@
+observi [8] //(tr)// 1. สังเกต, เฝ้าดู, 2. ปฏิบัติตาม (กฎ, ระเบียบ) อย่างเคร่งครัด; observo 1. การสังเกต, 2. ผลการสังเกต; observado 1. การสังเกต, 2. การปฏิบัติตาม; observaĵo ข้อสังเกต, สิ่งที่สังเกตได้; observejo [w] หอสังเกตการณ์, a) {SCI} สถานีสังเกตการณ์ (ทางวิทยาศาสตร์), b) {POL} หน่วยงานเฝ้าติดตาม; ĉasobservejo ห้างนั่งร้านล่าสัตว์; observema [w] ช่างสังเกต; observemo ความช่างสังเกต; observanto [w] 1. ผู้สังเกต, 2. {POL} ผู้สังเกตการณ์, 3. ผู้ปฏิบัติตาม; kaŝobservi //(tr)// แอบดู, สอดแนม; malobservi //(tr)// ฝ่าฝืน, ละเมิด; marobservejo {MAR} สถานีสังเกตการณ์ทางทะเล; stelobservejo/astronomia observejo {AST} หอดูดาว; veterobservejo/meteologia observejo {MET} สถานีอุตุนิยมวิทยา @20-04-2024 22:43:47@ @13-12-2026 12:11:20@
+obstaklo [9] อุปสรรค, สิ่งกีดขวาง → baro; obstakli //(x)// ขัดขวาง, กีดขวาง @13-12-2026 12:11:20@
+obstina {UL} [9] ดื้อดึง, หัวดื้อ, ดึงดัน; obstini //(ntr)// ดื้อดึง, ยืนกราน; obstino/obstineco ความดื้อดึง; obstinigi //(tr)// ทำให้ดื้อดึงยิ่งขึ้น; obstinulo คนหัวดื้อ @13-12-2026 12:11:20@
+oceano [9] 1. {GEOG} มหาสมุทร (ของโลก), 2. มหาสมุทร (แต่ละแห่ง); mondoceano/monda oceano {GEOG} มหาสมุทรโลก; Antarkta Oceano/Suda Oceano {GEOG} มหาสมุทรใต้; Arkta Oceano/Norda Oceano {GEOG} มหาสมุทรอาร์กติก; Atlanta Oceano/Atlantika Oceano มหาสมุทรแอตแลนติก = Atlantiko; Hinda Oceano {GEOG} มหาสมุทรอินเดีย; Silenta Oceano/Pacifika Oceano มหาสมุทรแปซิฟิก = Pacifiko @13-12-2026 12:11:20@
+odori {UL} [9] //(x)// 1. ส่งกลิ่น, มีกลิ่น, 2. //(f)// ส่อให้เห็น, มีท่าที; odoro [w] กลิ่น; odora มีกลิ่น; bonodora [w] หอม; bonodori //(ntr)// ส่งกลิ่นหอม; bonodoro กลิ่นหอม; malbonodora [w] เหม็น; malbonodori/odoraĉi/fiodori //(ntr)// ส่งกลิ่นเหม็น; malbonodoro/odoraĉo กลิ่นเหม็น; senodorigi [w] //(tr)// ดับกลิ่น; senodorigilo ยาดับกลิ่น, เครื่องดับกลิ่น; bonodorfumo/odorfumo //(malofte)// ควันกำยาน; bonodorfumigi //(malofte)// จุดกำยาน = incensi @13-12-2026 12:11:20@
+ofendi {UL} [9] //(tr)// 1. เหยียดหยาม, ดูหมิ่น, ทำให้ขุ่นเคือง, 2. //(f)// //(malofte)// ฝ่าฝืน (หลักวิทยาศาสตร์, ความรู้ทั่วไป); ofenda ที่ดูหมิ่น, ไม่ให้เกียรติ; ofendo การดูหมิ่น, คำสบประมาท; ofendeti //(tr)// ทำให้ไม่พอใจ, กระทบใจ; ofendiĝi //(ntr)// ขุ่นเคือง, โกรธ; ofendiĝema ขี้น้อยใจ, โกรธง่าย; ofendiĝo ความขุ่นเคือง; senofenda ไม่มีพิษภัย, ไม่ตั้งใจดูหมิ่น; forofendi ปฏิเสธอย่างไม่ไยดี @13-12-2026 12:11:20@
+oferi {UL} [8] //(tr)// 1. {REL} ถวาย, บูชา, บูชายัญ, 2. สละ, อุทิศ, 3. บริจาค, 4. {MIL} {SPO} สละ (เพื่อได้อย่างอื่น); ofero 1. การบูชายัญ, 2. ของบูชา; oferado การบูชา, การสละ; oferaĵo ของบูชา, เครื่องเซ่น; oferema เสียสละ, ใจกว้าง; brulofero {REL} การบูชาด้วยการเผา; buĉofero {REL} การฆ่าบูชายัญ; dankofero {REL} การบูชาขอบคุณ; foroferi //(tr)// เสียสละ; oferbuĉi //(tr)// ฆ่าบูชายัญ; sinofero การเสียสละตนเอง; verŝofero {REL} การเทเครื่องดื่มบูชา @13-12-2026 12:11:20@
+oferti [7] //(tr)// 1. {EKON} เสนอ (ขาย), เสนอราคา, 2. //(evitinde)// เสนอ = proponi; oferto {EKON} ข้อเสนอ, ใบเสนอราคา @13-12-2026 12:11:20@
+oficiala [8] {POL} เป็นทางการ; oficiale อย่างเป็นทางการ; oficialigi ทำให้เป็นทางการ; oficialulo เจ้าหน้าที่ทางการ @13-12-2026 12:11:20@
 oficiro [9] 1. {MIL} เจ้าหน้าที่ทางทหารตั้งแต่ยศร้อยโทจนถึงนายพลหรือจอมพล 2. {MAR} ๋ผู้ที่มีตำแหน่งรองจากกัปตัน: //unua oficiro ต้นเรือ, dua oficiro ต้นหน//, 3. ผู้ที่ได้เครื่องราชฯชั้นออฟีซีเย(ฝรั่งเศส)[?]; suboficiro {MIL} เจ้าหน้าที่ทางทหารตั้งแต่สิบเอกถึงร้อยโท @11-04-2025 09:45:40@
-ofico [5] งานออฟฟิศ; oficejo [w] ออฟฟิศ, สำนักงาน; oficisto [w] พนักงานออฟฟิศ
-ofta {UL} [2] บ่อย ๆ, ประจำ; ofteco [w] ความถี่; malofta [w] ไม่บ่อย, หายาก
-ok {UL} [1] แปด; oka [w] ที่แปด
-okazi {UL} [2] //(ntr)// เกิดขึ้น, ปรากฏขึ้น (เหตุการณ์); okazigi [w] ทำให้...เกิดขึ้น, จัด
-okcidento [6] ทิศตะวันตก
-Oktobro [5] เดือนตุลาคม
-okulo {UL} [3] ตา, ดวงตา
-okupi {UL} [3] //(tr)// ยุ่งกับ, สาละวนอยู่กับ; okupiĝi [w] ยุ่ง; ŝatokupo [w] งานอิดเรก
-ol {UL} [1] //(kon)// กว่า (ในการเปรียบเทียบ)
-oleo {UL} [6] น้ำมัน
-olivo [8] ลูกมะกอก; olivarbo [w] ต้นมะกอก; olivoelo [w] น้ำมันมะกอก
-ombrelo {UL} [8] ร่ม
-ombro {UL} [5] เงา, ร่มเงา
+ofico [5] ตำแหน่งงาน, หน้าที่การงาน; ofici //(ntr)// ปฏิบัติหน้าที่, ดำรงตำแหน่ง; oficejo {POL} [w] ออฟฟิศ, สำนักงาน; poŝta oficejo/poŝtoficejo ที่ทำการไปรษณีย์; polica oficejo สถานีตำรวจ; oficisto {POL} [w] พนักงาน, เจ้าหน้าที่, พนักงานออฟฟิศ; enoficigi //(tr)// แต่งตั้ง, มอบตำแหน่ง; enoficiĝi //(ntr)// เข้ารับตำแหน่ง; senoficigi //(tr)// ปลดออกจากตำแหน่ง; honorofico ตำแหน่งกิตติมศักดิ์, งานอาสา; ŝtatoficisto {POL} ข้าราชการ; centra oficejo //(CO)// สำนักงานใหญ่ @13-12-2026 12:11:20@
+ofte {UL} [2] บ่อย ๆ; ofta บ่อย, เกิดขึ้นบ่อย, ประจำ; ofteco [w] ความถี่; ofto {MAT} ความถี่ (ทางสถิติ); oftigi //(tr)// ทำให้บ่อยขึ้น; oftiĝi //(ntr)// บ่อยขึ้น; malofta [w] ไม่บ่อย, หายาก; malofte ไม่ค่อย, นาน ๆ ครั้ง; maloftaĵo ของหายาก; maloftiĝi //(ntr)// หายากขึ้น, น้อยลง; plejofte //(evitinde)// ส่วนใหญ่ = plej ofte; plioftiĝi //(ntr)// บ่อยขึ้นเรื่อย ๆ @13-12-2026 12:11:20@
+ok {UL} [1] แปด (8); oka [w] ที่แปด; oke ประการที่แปด; okuma {MAT} {KOMP} ฐานแปด @13-12-2026 12:11:20@
+okazi {UL} [2] //(ntr)// 1. เกิดขึ้น, ปรากฏขึ้น (เหตุการณ์), 2. เกิดกับ (ใคร), ประสบ; okazo 1. เหตุการณ์, 2. กรณี, a) {JUR} คดี, กรณี, b) {MED} ราย (ผู้ป่วย), 3. โอกาส, 4. {MAT} เหตุการณ์ (ในความน่าจะเป็น); okazo kreas ŝteliston โอกาสทำให้คนเป็นโจร; okaza 1. เป็นครั้งคราว, ตามโอกาส, 2. บังเอิญ; okaze 1. ในโอกาสนั้น, ตามสถานการณ์, 2. //(arkaismo)// โดยบังเอิญ; okazaĵo 1. เหตุการณ์, 2. //(arkaismo)// ความบังเอิญ; okazantaĵo //(arkaismo)// = okazo; okazigi [w] //(tr)// ทำให้...เกิดขึ้น, จัด; okazintaĵo เหตุการณ์ที่เกิดขึ้นแล้ว; okazontaĵo เหตุการณ์ที่จะเกิด; ĉiuokaze/ĉiaokaze 1. อย่างไรก็ตาม, ไม่ว่ากรณีใด, 2. ทุกครั้งที่มีโอกาส; interokazaĵo/flankokazaĵo เหตุการณ์แทรก, เหตุไม่คาดฝัน; kunokazeco ความบังเอิญพร้อมกัน = koincido; kunokazi เกิดขึ้นพร้อมกัน; laŭokaze แล้วแต่โอกาส; neniuokaze/neniaokaze ไม่ว่ากรณีใดก็ไม่; porokaza เฉพาะกิจ; feliĉokaze โชคดีที่; ĝustokaze พอดีเลย, ว่าแต่ว่า; limokazo กรณีก้ำกึ่ง; aparta okazo {SCI} {MAT} กรณีพิเศษ; elementa okazo {MAT} เหตุการณ์มูลฐาน; okazo de bezono/okazo de neceso/okazo de urĝeco กรณีฉุกเฉิน, ยามจำเป็น; okaze de //(prepoziciaĵo)// ในโอกาส, ในกรณีที่มี; en la okazo se/en la okazo ke/okaze ke //(konjunkcio)// ในกรณีที่ @13-12-2026 12:11:20@
+okcidento [6] 1. ทิศตะวันตก, 2. {GEOG} ภาคตะวันตก, ดินแดนทางตะวันตก; Okcidento {POL} โลกตะวันตก, ชาติตะวันตก; okcidenta ทางทิศตะวันตก, ตะวันตก; okcidentano ชาวตะวันตก; okcidente de //(prepoziciaĵo)// 1. ทางตะวันตกของ (อยู่นอกพื้นที่), 2. ในภาคตะวันตกของ @13-12-2026 12:11:20@
+Oktobro [5] {KAL} เดือนตุลาคม = oktobro; oktobra ในเดือนตุลาคม, ของเดือนตุลาคม @13-12-2026 12:11:20@
+okulo {UL} [3] 1. {ANA} ตา, ดวงตา, 2. //(f)// สายตา (ความสนใจ), 3. //(f)// แววตา; okula ของตา, เกี่ยวกับตา; okuli/okulumi //(ntr)// //(komune)// จ้องมอง, ชำเลือง, ส่งสายตา; okulegi //(komune)// จ้องเขม็ง, ถลึงตาดู; okulisto {MED} จักษุแพทย์ = oftalmologo; akrokula/akraokula ตาไว, สายตาดี; proprokule/propraokule ด้วยตาตนเอง; unuokula ตาเดียว; okulglobo {ANA} ลูกตา; okullenso {ANA} เลนส์ตา; kunmetita okulo/faceta okulo/kompleksa okulo {ZOO} ตารวม @13-12-2026 12:11:20@
+okupi {UL} [3] //(tr)// 1. ยึด, เข้าครอบครอง (สถานที่), 2. ครอง, กินที่ (ที่, เวลา), 3. ทำให้ยุ่ง, ดึงความสนใจ; okupo 1. สิ่งที่ทำ, ภารกิจ, 2. อาชีพ, งาน; okupado การยึดครอง, การทำให้ยุ่ง; okupiĝo/okupateco ความไม่ว่าง; okupiĝi [w] ยุ่ง, ทำ, สาละวน (กับ...); ekokupi //(tr)// 1. ยึด, 2. เข้าครอบงำทันที; malokupi //(tr)// ออกจาก, ถอนตัว, อพยพออก; priokupo การยึดครอง, ความกังวล; senokupa ว่างงาน, ไม่มีอะไรทำ; ŝatokupo [w] งานอดิเรก @13-12-2026 12:11:20@
+ol {UL} [1] //(kon)// กว่า (ในการเปรียบเทียบ), 1. นำสิ่งที่นำมาเปรียบเทียบ, 2. นำอนุประโยค (ol kiam, ol kiel, ol kiom, ol se), 3. นำสิ่งที่ชอบน้อยกว่า, แทนที่จะ @13-12-2026 12:11:20@
+oleo {UL} [6] 1. น้ำมัน, 2. {BOT} ต้นไม้สกุลมะกอก (Olea); olea 1. มีน้ำมัน, ใช้น้ำมัน, เป็นมัน, 2. //(f)// ลื่นไหล, ประจบสอพลอ; olei //(tr)// ทาน้ำมัน, หล่อลื่น; fiŝoleo น้ำมันปลา; gasoleo/dizeloleo {KEM} น้ำมันดีเซล; olivoleo {KUI} น้ำมันมะกอก; palmoleo {KUI} น้ำมันปาล์ม; sanktolei {REL} //(tr)// เจิมน้ำมัน; Sanktoleito พระเมสสิยาห์; ŝtonoleo {MIN} น้ำมันดิบ = nafto; enverŝi oleon en la fajron ราดน้ำมันบนกองไฟ @13-12-2026 12:11:20@
+olivo [8] ลูกมะกอก; oliva ของมะกอก; Oliva Monto ภูเขามะกอกเทศ; olivarbo/olivujo {BOT} [w] ต้นมะกอก; olivkolora สีเขียวมะกอก; olivoleo [w] น้ำมันมะกอก @13-12-2026 12:11:20@
+ombrelo {UL} [8] ร่ม; ombrelujo ที่เสียบร่ม; ombrela ทำหน้าที่เหมือนร่ม, (องค์กร) ร่มใหญ่; falombrelo //(evitinde)// ร่มชูชีพ = paraŝuto; pluvombrelo ร่มกันฝน; sunombrelo ร่มกันแดด @13-12-2026 12:11:20@
+ombro {UL} [5] 1. {FOT} ร่มเงา, ที่ร่ม, 2. เงา (ของวัตถุ), 3. วิญญาณ, ภูตผี, 4. //(f)// เงา, a) ภัยคุกคาม, อิทธิพลร้าย, b) เศษเสี้ยว, ร่องรอย; sen ia ombro da dubo โดยไม่มีข้อสงสัยแม้แต่น้อย; ombra/ombroplena/ombroriĉa ร่มรื่น, อยู่ในร่ม; ombri //(tr)// ทอดเงา, บังแดด; ombraĵo/subombro ที่ร่ม; ombriĝi //(ntr)// มืดลง, ถูกเงาบัง; ombrumi //(tr)// 1. {MUZ} ทำให้ทึบ, หรี่, 2. {BELA} แรเงา; ĉinaj ombroj {TEA} //(frazaĵo)// หนังตะลุง, ละครเงา @13-12-2026 12:11:20@
 -on- {UL} [0] //(suf)// พยางค์เติมท้ายแสดงถึงการเป็นเศษส่วน; duono [w] หนึ่งส่วนสอง, ครึ่ง
-ondo {UL} [6] คลื่น
-oni {UL} [1] เรา, คนเรา (คำสรรพนามบุรุษที่สามไม่ชี้เฉพาะเจาะจงอาจมีจำนวนน้อยหรือมากก็ได้)
-onklo {UL} [4] ลุง, อา; onklino [w] ป้า, น้า
+ondo {UL} [6] 1. คลื่น (น้ำ), 2. สิ่งที่ขึ้นลงเหมือนคลื่น, ระลอก, 3. {FIZ} คลื่น (ทางฟิสิกส์); onda เป็นคลื่น, เป็นลอน; ondi/ondadi/ondiĝi //(ntr)// เป็นคลื่น, กระเพื่อม; ondiĝo การกระเพื่อม; ondumi //(tr)// 1. ทำให้เป็นลอน (ดัดผม), 2. เคลื่อนเป็นคลื่น; ĉirkaŭondi โอบล้อมเป็นคลื่น; disondo {MAR} คลื่นท้ายเรือ; mallongondo/kurtondo/dekametra ondo {RAD} คลื่นสั้น; marondego {MAR} {MET} คลื่นยักษ์, สึนามิ; ultramallongondo/ultrakurondo/metra ondo {RAD} คลื่นความถี่สูงมาก (VHF); ondobanejo สระคลื่น; ondobrila เป็นประกายระยิบ, ลายคลื่น (ผ้า); ondolinia เป็นลอนคลื่น @13-12-2026 12:11:20@
+oni {UL} [1] {GRA} เรา, คนเรา (คำสรรพนามบุรุษที่สามไม่ชี้เฉพาะเจาะจงอาจมีจำนวนน้อยหรือมากก็ได้); onia {GRA} ของคนเรา, ของใครก็ตาม @13-12-2026 12:11:20@
+onklo {UL} [4] {GEN} ลุง, อา; onklino {GEN} [w] ป้า, น้า; boonklo {GEN} ลุงหรืออาของคู่สมรส; geonkloj ลุงป้าน้าอา @13-12-2026 12:11:20@
 -ont- {UL} [0] //(suf)// พยางค์ท้ายของคำที่แสดงลักษณะของกริยาที่เกิดขึ้นในอนาคต
 -op- {UL} [9] //(suf)// พยางค์เติมแสดงถึงการจัดหมวดหมู่เกี่ยวกับตัวเลข
-operacii [8] //(tr)// ผ่าตัด; operaciumo {KOMP} ระบบปฏิบัติการ
-opero [9] โอเปร่า
-opinii [9] //(tr)// มีความเห็นต่อ; opinio [w] ความเห็น
-oponi [9] //(x)// ต่อต้าน, ขัดขวาง, คัดค้าน = opozicii, kontraŭstari
-oportuna {UL} [7] สะดวก; oportunaĵo [w] สิ่งอำนวยความสะดวก
-opozicii [9] //(x)// ค้าน; opozicio [w] ฝ่ายค้าน
-oranĝo [7] ส้ม
-oratoro [9] นักพูด
-ordinara {UL} [5] ปกติทั่วไป → ĝenerala, normala
-ordo {UL} [4] เรียง, ลำดับ, กฎ, ระเบียบ; ordigi [w] เรียงลำดับ, จัดระเบียบ
-ordoni {UL} [4] //(tr)// สั่ง; ordono [w] คำสั่ง
-orelo {UL} [4] หู
-orfo [8] เด็กกำพร้า
-organismo [x] สิ่งมีชีวิต; mikroorganismo [w] จุลอินทรีย์
-organizi [6] //(tr)// จัด; organizaĵo/organizo [w] องค์กร, องค์การ
-organo [7] อวัยวะ
-orgeno [x] ออร์แกน (เครื่องดนตรี)
-oriento [6] ทิศตะวันออก; orienti [9] ?; orientiĝi [w] //(f)// ปรับตัว
-originalo [8] ผลงานต้นฉบับ
-origino [7] ต้นกำเนิด, จุดเริ่มต้น
-orkestro [9] วงออร์เคสตรา
-ornami [7] //(tr)// ตกแต่ง
-oro {UL} {KEM} //(ธาตุ)// [6] ทอง (Au) @11-04-2024 21:36:28@
-orto [6] มุมฉาก; ortilo [w] ไม้ฉาก
-ortografio [9] {LIN} อักขรวิธี = literumo
+operacio [8] 1. ปฏิบัติการ, การดำเนินการ, a) {KIR} การผ่าตัด, b) {EKON} ธุรกรรม, c) {MIL} ปฏิบัติการทางทหาร, 2. {MAT} การดำเนินการ (ทางคณิตศาสตร์), 3. {KOMP} การทำงานตามคำสั่ง; operacii 1. a) {KIR} //(tr)// ผ่าตัด, b) {EKON} ดำเนินธุรกรรม, c) {MIL} ปฏิบัติการทางทหาร, 2. {MAT} //(ntr)// กระทำ (เซตหนึ่งบนอีกเซตหนึ่ง), 3. {KOMP} //(ntr)// ทำงาน, ดำเนินการ; operaciato 1. {KIR} ผู้ป่วยบนโต๊ะผ่าตัด, 2. {MAT} //(evitinde)// ตัวถูกดำเนินการ = argumento; operaciejo {KIR} ห้องผ่าตัด; operaciilo 1. {MED} เครื่องมือผ่าตัด, 2. {MAT} {KOMP} ตัวดำเนินการ = operatoro; operaciumo {KOMP} ระบบปฏิบัติการ = mastruma sistemo; operaciesploro {MAT} การวิจัยดำเนินงาน; interna operacio/ena operacio {MAT} การดำเนินการภายใน; ekstera operacio {MAT} การดำเนินการภายนอก; logika operacio {MAT} การดำเนินการทางตรรกศาสตร์ @13-12-2026 12:11:20@
+opero [9] 1. {MUZ} โอเปร่า, อุปรากร, 2. //(arkaismo)// โรงอุปรากร = operejo; operejo {ARKI} {MUZ} โรงอุปรากร; opereto {MUZ} โอเปเรตตา, อุปรากรขนาดสั้น; duonopero/miksopero {MUZ} อุปรากรที่มีบทพูด @13-12-2026 12:11:20@
+opinii [9] //(tr)// มีความเห็นต่อ, คิดเห็น, เห็นว่า; opinio [w] ความเห็น, ความคิดเห็น; opiniema/opiniama ชอบแสดงความเห็น, ชอบโต้แย้ง; disopinii/malsamopinii //(ntr)// เห็นต่าง; miaopinie/laŭ mia opinio ในความเห็นของฉัน; samopinii //(ntr)// เห็นพ้อง; samopinieco ความเห็นพ้อง, ฉันทามติ; aparta opinio {JUR} ความเห็นแย้ง; publika opinio/ĝenerala opinio {POL} มติมหาชน @13-12-2026 12:11:20@
+oponi [9] //(tr)// ต่อต้าน, ขัดขวาง, คัดค้าน = opozicii, kontraŭstari; oponanto/oponulo ฝ่ายตรงข้าม, คู่ต่อสู้ @13-12-2026 12:11:20@
+oportuna {UL} [7] 1. สะดวก, ใช้ง่าย, 2. เหมาะสม, เหมาะแก่โอกาส; oportune อย่างสะดวก, อย่างเหมาะสม; oportuno โอกาสอันเหมาะ; oportunaĵo [w] สิ่งอำนวยความสะดวก; oportuneco ความสะดวก, ความเหมาะสม; oportunismo {POL} ลัทธิฉวยโอกาส; oportunisto {POL} นักฉวยโอกาส; maloportuna 1. ไม่สะดวก, ใช้ยาก, 2. ไม่เหมาะกับเวลา; maloportunaĵo ความไม่สะดวก, เรื่องยุ่งยาก; maloportuni //(x)// ทำให้ไม่สะดวก, รบกวน @13-12-2026 12:11:20@
+opozicii [9] //(x)// 1. {POL} เป็นฝ่ายค้าน, 2. ค้าน, คัดค้าน = oponi; opozicio [w] 1. a) {POL} การคัดค้าน (นโยบาย), b) {POL} ฝ่ายค้าน, 2. {AST} ตำแหน่งตรงข้าม (ของดาว), 3. ความตรงข้าม, a) {FON} คู่เทียบเสียง, b) {LIN} การใช้คำตรงข้ามคู่กัน; opoziciulo สมาชิกฝ่ายค้าน @13-12-2026 12:11:20@
+oranĝo [7] {KUI} ส้ม; oranĝa 1. ของส้ม, 2. สีส้ม; oranĝarbo/oranĝujo {BOT} ต้นส้ม; oranĝkolora สีส้ม; oranĝkoloro สีส้ม @13-12-2026 12:11:20@
+oratoro [9] 1. นักพูด, ผู้ปาฐก, 2. โฆษก, ผู้พูดแทน; oratora เกี่ยวกับการพูด, เชิงวาทศิลป์; oratori //(ntr)// กล่าวสุนทรพจน์; oratoraĵo สุนทรพจน์ @13-12-2026 12:11:20@
+ordinara {UL} [5] 1. ปกติทั่วไป, ธรรมดา, 2. ปานกลาง, ทั่ว ๆ ไป → ĝenerala, normala; ordinare ตามปกติ, โดยทั่วไป; ordinaro สิ่งปกติ, ความเป็นไปตามปกติ; ordinarulo คนธรรมดา; eksterordinara 1. พิเศษ, ผิดปกติ, 2. เป็นพิเศษ, ยิ่งใหญ่; neordinara 1. ไม่ธรรมดา, 2. {MAT} (จุด) เอกฐาน; virina ordinaraĵo //(evitinde)// ประจำเดือน = menstruo @13-12-2026 12:11:20@
+ordo {UL} [4] ระเบียบ, ความเป็นระเบียบ, ลำดับ, 1. ระเบียบ (การจัดวางในที่ว่าง), 2. ลำดับ (ตามเวลาหรือหมวดหมู่), 3. ระเบียบ, กฎเกณฑ์, 4. ความเป็นปกติ (ของร่างกายและจิตใจ), 5. ระเบียบสังคม, 6. {MAT} ความสัมพันธ์อันดับ, 7. {MAT} อันดับ (ของวัตถุทางคณิตศาสตร์), 8. {BOT} {ZOO} อันดับ (ในการจัดหมวดหมู่ทางชีววิทยา), 9. {ARKI} แบบสถาปัตยกรรมคลาสสิก (เช่น ดอริก ไอโอนิก); orda 1. เป็นระเบียบ, 2. (คน) เรียบร้อย, 3. {MAT} (เซต) อันดับ; ordi 1. //(ntr)// อยู่ในระเบียบ, 2. //(tr)// = ordigi, 3. {MAT} //(tr)// กำหนดความสัมพันธ์อันดับ; ordema รักความเป็นระเบียบ; ordigi [w] //(tr)// เรียงลำดับ, จัดระเบียบ, a) {KOMP} เรียงข้อมูล; ordiĝi เข้าระเบียบ, เรียงตัว; alordigi จัดเข้ากลุ่ม, กำหนดให้; bonorda 1. เป็นระเบียบเรียบร้อย, 2. ประพฤติดี, 3. {MAT} (เซต) อันดับดี; kunordigi //(tr)// 1. ประสานงาน, 2. {GRA} เชื่อมประโยคที่ทำหน้าที่เท่ากัน; kunordigilo {GRA} คำสันธานประสาน (เช่น kaj, sed, aŭ); kunordiĝi //(ntr)// ประสานกัน; malordo ความไม่เป็นระเบียบ, ความยุ่งเหยิง; malordaĵo สิ่งที่ผิดระเบียบ; malordigi //(tr)// ทำให้ยุ่งเหยิง; publika ordo {POL} ความสงบเรียบร้อยของประชาชน; reordigi //(tr)// จัดใหม่, จัดให้เข้าที่; senorda/malorda ไม่เป็นระเบียบ, ยุ่งเหยิง; senordo ความไม่เป็นระเบียบ; sociordo/socia ordo {POL} ระเบียบสังคม; subordigi 1. ให้อยู่ใต้อำนาจ, 2. {GRA} ทำให้เป็นอนุประโยค; subordigilo {GRA} คำเชื่อมอนุประโยค (เช่น ke, kvankam, se); tagordo a) วาระการประชุม, ระเบียบวาระ, b) {MIL} คำสั่งประจำวัน; vortordo {GRA} {LIN} ลำดับคำ; bona ordo 1. การจัดเรียงอย่างดี, 2. {MAT} อันดับดี; en ordo! //(frazaĵo)// ตกลง!, โอเค! @13-12-2026 12:11:20@
+ordoni {UL} [4] //(tr)// สั่ง, บัญชา; ordono [w] 1. คำสั่ง, 2. {KOMP} คำสั่ง (ในโปรแกรม); ordona เชิงสั่งการ; ordonema ชอบสั่ง, เจ้ากี้เจ้าการ; pagordono {EKON} คำสั่งจ่ายเงิน @13-12-2026 12:11:20@
+orelo {UL} [4] 1. {ANA} หู, 2. //(f)// การได้ยิน; akrigi la orelojn เงี่ยหูฟัง; tra unu orelo eniras, tra la dua eliras เข้าหูซ้ายทะลุหูขวา; orela ของหู, เกี่ยวกับหู; orelumo ที่ปิดหู; orelbruo {MED} อาการมีเสียงในหู @13-12-2026 12:11:20@
+orfo [8] {GEN} เด็กกำพร้า; orfa กำพร้า; orfe //(f)// อย่างถูกทอดทิ้ง; orfejo สถานเลี้ยงเด็กกำพร้า; orfigi //(tr)// 1. ทำให้กำพร้า, 2. //(f)// ทอดทิ้ง @13-12-2026 12:11:20@
+organismo [x] {BIO} สิ่งมีชีวิต, ร่างกาย (ระบบอวัยวะทั้งหมด); organisma เกี่ยวกับสิ่งมีชีวิต; mikroorganismo [w] จุลอินทรีย์, จุลชีพ @13-12-2026 12:11:20@
+organizi [6] //(tr)// จัด, จัดตั้ง, จัดระเบียบ; organiza ที่จัดงาน, เกี่ยวกับการจัด; organizo 1. การจัด, 2. การจัดระบบ, 3. องค์กร = organizaĵo; organizado การจัดงาน, การจัดการ; organizaĵo {POL} [w] องค์กร, องค์การ; organiziĝi //(ntr)// รวมตัวกันเป็นระบบ; disorganiziĝi/malorganiziĝi //(ntr)// ระส่ำระสาย, แตกกระจาย; reorganizi ปรับโครงสร้างใหม่; neregistara organizaĵo //(NRO)// {POL} องค์กรนอกภาครัฐ, เอ็นจีโอ; Internacia Labor-Organizaĵo //(ILO)// {EKON} องค์การแรงงานระหว่างประเทศ; Organizaĵo por Sekureco kaj Kunlaboro en Eŭropo //(OSKE)// {POL} องค์การเพื่อความมั่นคงและความร่วมมือในยุโรป @13-12-2026 12:11:20@
+organo [7] 1. ส่วนที่ทำหน้าที่เฉพาะ, a) {ANA} {BIO} อวัยวะ, b) {POL} องค์กร, หน่วยงาน, c) {TEK} ชิ้นส่วน (ของเครื่องจักร), 2. กระบอกเสียง, สื่อ (ของกลุ่ม); organa 1. เกี่ยวกับอวัยวะ, 2. {ANA} {BIO} มีอวัยวะ; organaro {ANA} {BIO} ระบบอวัยวะ; organeto {FIZL} ออร์แกเนลล์; senorgana {ANA} {BIO} ไม่มีอวัยวะ; lumorgano {ZOO} อวัยวะเรืองแสง; sensorgano {ANA} อวัยวะรับสัมผัส @13-12-2026 12:11:20@
+orgeno [x] {MUZ} ออร์แกน (เครื่องดนตรี); hamondorgeno {MUZ} ออร์แกนแฮมมอนด์ @13-12-2026 12:11:20@
+oriento [6] 1. ทิศตะวันออก, 2. {GEOG} ภาคตะวันออก, ดินแดนทางตะวันออก, 3. ฝั่งตะวันออกของห้องประชุมฟรีเมสัน (ที่นั่งประธาน); Oriento โลกตะวันออก (เอเชีย); orienta ทางทิศตะวันออก, ตะวันออก; oriente ทางทิศตะวันออก (ตำแหน่ง); orienten ไปทางทิศตะวันออก; oriente de //(prepoziciaĵo)// 1. ในภาคตะวันออกของ, 2. ทางตะวันออกของ (อยู่นอกพื้นที่); orienti [9] //(tr)// 1. หันไปทางทิศ (โดยเฉพาะทิศตะวันออก), 2. กำหนดทิศทางหรือตำแหน่ง, 3. {MAT} กำหนดการวางทิศ; priprofesia orientado การแนะแนวอาชีพ; orientiĝi/sin orienti [w] 1. หาทิศทาง, 2. //(f)// ปรับตัว, เข้าใจสถานการณ์; orientiĝo 1. การหาทิศทาง, การวางตัว, 2. {MAT} การวางทิศ (ของฐาน); orientilo จุดสังเกต, เครื่องบอกทิศ; malorientiĝi/senorientiĝi/perdi la orientiĝon 1. หลงทาง, 2. //(f)// สับสน; misorientiĝi 1. หลงทิศ, 2. //(f)// เข้าใจผิด, ทำผิดทาง; Ekstremoriento {GEOG} ตะวันออกไกล; grandoriento ลอดจ์กลางของฟรีเมสัน; nordoriente ทางทิศตะวันออกเฉียงเหนือ; sudoriente ทางทิศตะวันออกเฉียงใต้ @13-12-2026 12:11:20@
+originala [8] 1. ดั้งเดิม, ต้นฉบับ, แท้, 2. มีความคิดริเริ่ม, สร้างสรรค์, 3. แปลกไม่เหมือนใคร, 4. //(evitinde)// = origina; originalo 1. ผลงานต้นฉบับ, ต้นฉบับ, 2. แบบ (ของจิตรกรหรือช่างปั้น); originalulo คนแปลก, คนประหลาด @13-12-2026 12:11:20@
+origino [7] 1. ต้นกำเนิด, กำเนิด, ที่มา, 2. จุดเริ่มต้น, ต้นเหตุ, 3. {MAT} จุดกำเนิด (ของรังสีหรือระบบพิกัด); origina ดั้งเดิม, แรกเริ่ม; origine แต่เดิม, เดิมที; origini //(ntr)// มีต้นกำเนิดจาก, สืบเชื้อสายจาก @13-12-2026 12:11:20@
+orkestro [9] 1. {MUZ} วงออร์เคสตรา, วงดุริยางค์, 2. = orkestrejo; orkestrejo 1. {MUZ} {TEA} ที่นั่งวงดนตรี, หลุมวงออร์เคสตรา, 2. ที่นั่งผู้ชมด้านหน้าเวที @13-12-2026 12:11:20@
+ornami [7] //(tr)// 1. ตกแต่ง, ประดับ, 2. (สิ่งของ) เป็นเครื่องประดับ; ornamo เครื่องประดับ, การตกแต่ง; ornamado การตกแต่ง; ornamaĵo {BELA} ของประดับ, เครื่องตกแต่ง; ornamisto มัณฑนากร, ช่างตกแต่ง; senornama เรียบ ๆ, ไม่มีการตกแต่ง; melodiornamo {MUZ} โน้ตประดับ (ทำนอง) @13-12-2026 12:11:20@
+oro {UL} [6] 1. {KEM} //(ธาตุ)// ทอง (Au), 2. {EKON} เงินทอง, ความร่ำรวย, 3. //(f)// สิ่งมีค่า; ora 1. ทำจากทอง, 2. สีทอง; ora koro จิตใจดีงาม; ori 1. //(tr)// ปิดทอง, ชุบทอง, 2. //(ntr)// เป็นสีทอง, ส่องประกายดั่งทอง; origi ทำให้เป็นสีทอง; orumi 1. = ori 1, 2. = ori 2; orumo การปิดทอง, ชั้นทองที่ปิด; oraĵo ของที่ทำจากทอง, ทองรูปพรรณ; oraĵisto ช่างทอง; orejo แหล่งทอง; origisto ช่างปิดทอง; orbazo {EKON} มาตรฐานทองคำ @11-04-2024 21:36:28@ @13-12-2026 12:11:20@
+orto [6] {MAT} มุมฉาก; orta 1. {MAT} (มุม) ฉาก, 2. //(evitinde)// มีมุมฉาก = ortangula, 3. {MAT} ตั้งฉาก (เส้น, เวกเตอร์, เมทริกซ์) = perpendikulara; ortanto {MAT} เส้นตั้งฉาก = perpendiklo; ortilo/ortangulilo {MAT} {TEK} [w] ไม้ฉาก; Ortilo {AST} กลุ่มดาวไม้ฉาก; mezortanto {MAT} เส้นแบ่งครึ่งตั้งฉาก @13-12-2026 12:11:20@
+ortografio [9] 1. {GRA} {LIN} อักขรวิธี, หลักการสะกดคำ, 2. //(evitinde)// การสะกด (โดยทั่วไป) = literumo; ortografia เกี่ยวกับอักขรวิธี; misortografii สะกดผิด @13-12-2026 12:11:20@
 -os {UL} [0] //(suf)// ตัวลงท้ายของกริยารูปอนาคตกาล (จะ...)
-oscedi [8] //(ntr)// หาว
-osto {UL} [6] กระดูก
-ostro [x] {ZOO} หอยนางรม
+oscedi [8] //(ntr)// 1. หาว, 2. //(f)// อ้ากว้าง (เหว, ช่อง); oscedanta abismo เหวลึกที่อ้าอยู่ @13-12-2026 12:11:20@
+osto {UL} [6] {ANA} กระดูก; osta 1. ของกระดูก, 2. ทำจากกระดูก, 3. ผอมจนเห็นกระดูก; ostaro {ANA} โครงกระดูก; ĝisosta //(frazaĵo)// ถึงแก่น, หัวรุนแรง, เต็มตัว; fiŝosto ก้างปลา; koksosto {ANA} กระดูกสะโพก; ludosto {SPO} กระดูกข้อเท้าแกะ (ใช้เล่นเกม); pubosto {ANA} กระดูกหัวหน่าว; vangosto {ANA} กระดูกโหนกแก้ม @13-12-2026 12:11:20@
+ostro [x] {ZOO} หอยนางรม @13-12-2026 12:11:20@
 -ot- {UL} [0] //(suf)// พยางค์เติมท้ายแสดงลักษณะของกริยาที่จะถูกกระทำ
-ovalo [9] รูปวงรี, รูปใข่
+ovalo [9] {MAT} รูปวงรี, รูปไข่; ovala เป็นรูปไข่, รี; kartezia ovalo {MAT} วงรีคาร์ทีเซียน @13-12-2026 12:11:20@
 ovo {UL} [5] ไข่, 1. {BIO} ไข่, 2. {KUI} ไข่ (อาหาร), 3. {BIO} เซลล์ไข่ = ovoĉelo; ovaĵo {KUI} อาหารที่ทำจากไข่, เมนูไข่ต่าง ๆ; ovingo {KUI} ถ้วยใส่ไข่ต้ม; ovujo 1. {ANA} //(akr)// รังไข่ = ovario, 2. //(malofte)// ลังหรือกล่องใส่ไข่; eloviĝi //(ntr)// ออกจากไข่, ฝักไข่; ĉurovo //(f)// ///(vulgare)// ลูกอัณฑะ; ovodemetinto สัตว์ที่ออกไข่; kirlovaĵo {KUI} ไข่เจียว = omleto @21-08-2025 12:16:53@
 <!-- P -->
 pacienca [6] อดทน; pacienco [w] ความอดทน

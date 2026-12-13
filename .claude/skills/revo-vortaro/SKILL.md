@@ -30,6 +30,9 @@ headword {CODE} [n] //(tr)// 1. ความหมาย, ความหมา�
 - Synonyms/refs: `= domaĝi`; alternatives joined with `/`: `kirasŝranko/monŝranko/gardoŝranko`.
 - Keep existing `{UL}`, `[n]`, `[w]`.
 - Code placement (as the file does it): on a **headword** subject codes go **after** `[n]`, while `{UL}` stays before it (`hundo {UL} [4] {ZOO} …`, `heliko [x] {ZOO} …`). On a **derivative** they go before `[w]` (`flughaveno {AVI} [w]`) and before the verb type (`ŝraŭbigi {TEK} //(tr)//`). On a sense they go after the number (`1. {TEKS} ปั่น`).
+- Use ReVo's headword (the word marked in the h1 / first drv) as the line's headword, even if the file has another form (ofta → **ofte**, originalo → **originala**, operacii → **operacio**, honoro → **honori**, ŝvito → **ŝviti**, horizontalo → **horizontala**). Keep `{UL}`/`[n]` on the new headword; the old headword becomes a derivative and takes the `[w]` that the new headword had as a derivative, if any (e.g. `honoro [6] …; honori [w] …` → `honori [6] …; honoro [w] …`). Remind the user that this can change alphabetical order.
+- Skip affix/ending lines (headword starting with `-` or ending with `-`, e.g. `-o`, `-obl-`, `-os`); keep them verbatim.
+- If the script prints `OTHER ARTICLES WITH THIS HEADWORD` (homonyms, e.g. oleo → `ole1` tree genus vs `ole` oil), fetch the one matching the line's meaning; mention the other sense if useful.
 - Keep lines the user has already expanded (with a recent timestamp) as they are unless asked. If ReVo has no article, leave the line untouched and say so.
 - Many words at once: write drafts to a scratch file keyed by headword, then rebuild the selected block in file order (unchanged lines verbatim), so the user can paste one block.
 

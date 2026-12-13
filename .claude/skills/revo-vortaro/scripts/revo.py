@@ -151,6 +151,10 @@ def main():
         print("NOT FOUND for:", candidates(word))
         sys.exit(1)
     print("URL:", url)
+    others = [n for n in from_index(word) if not url.endswith(f"/{n}.html")]
+    if others:  # homonyms, e.g. oleo -> ole1 (tree genus) and ole (oil)
+        print("OTHER ARTICLES WITH THIS HEADWORD:", ", ".join(others),
+              "-- check which one matches the line's meaning")
     print(to_text(data, brief))
     print("\n=== img.fak ===")
     for r in fak_summary(data) or ["(none)"]:
