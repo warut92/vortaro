@@ -56,7 +56,7 @@ vorto: 'c' appears 38 times. @20-09-2026 10:48:04@
 vorto: 'ĉ' appears 39 times. @13-10-2026 12:20:28@ lasas la tabelvortojn ĉi-
 vorto: '-' appears 48 times.
 vorto: 'ŝ' appears 53 times. @13-12-2026 11:32:04@ ekuzi AI por aldoni la tradukojn.
-vorto: 'h' appears 56 times.
+vorto: 'h' appears 56 times. @13-12-2026 11:58:47@
 vorto: 'o' appears 59 times.
 vorto: 'n' appears 60 times.
 vorto: 'g' appears 72 times.

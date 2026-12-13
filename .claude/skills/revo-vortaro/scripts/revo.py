@@ -25,7 +25,7 @@ def to_x(word):
 
 
 def candidates(word):
-    w = word.lower().strip()
+    w = word.lower().strip().rstrip("!")
     roots = []
     for end in ENDINGS:
         if w.endswith(end) and len(w) > len(end) + 1:
@@ -36,16 +36,50 @@ def candidates(word):
     for r in roots:
         x = to_x(r)
         # ReVo file names are the root, sometimes truncated (ŝraŭb -> sxraux)
-        for n in range(len(x), max(len(x) - 3, 2), -1):
+        for n in range(len(x), max(len(x) - 4, 1), -1):
             if x[:n] not in out:
                 out.append(x[:n])
     return out
 
 
+def get(url):
+    with urllib.request.urlopen(url, timeout=20) as r:
+        return r.read().decode("utf-8")
+
+
+def from_index(word):
+    """Look the headword up in ReVo's index page kap_<letter>.html.
+
+    File names are irregular (harmonio -> harmon1, helikoptero -> heliko,
+    horizontalo -> horizo1), so the index is the reliable way.
+    """
+    w = word.lower().strip()
+    x = to_x(w)
+    letter = x[:2] if len(x) > 1 and x[1] == "x" else x[:1]
+    try:
+        idx = get(f"https://reta-vortaro.de/revo/inx/kap_{letter}.html")
+    except Exception:
+        return []
+    names = []
+    for key in (w, w.rstrip("!")):
+        pat = r'href="/revo/art/([^".#]+)\.html[^"]*"[^>]*>(?:<b>)?' + re.escape(key) + r"(?:</b>)?</a>"
+        for m in re.finditer(pat, idx):
+            if m.group(1) not in names:
+                names.append(m.group(1))
+    return names
+
+
 def fetch(word, outdir):
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
-    for name in candidates(word):
+    for name in from_index(word):
+        try:
+            data = get(f"https://reta-vortaro.de/revo/art/{name}.html")
+        except Exception:
+            continue
+        (outdir / f"{name}.html").write_text(data, encoding="utf-8")
+        return f"https://reta-vortaro.de/revo/art/{name}.html", data
+    for name in candidates(word):  # fallback: guess the file name
         url = f"https://reta-vortaro.de/revo/art/{name}.html"
         try:
             with urllib.request.urlopen(url, timeout=20) as r:
@@ -58,7 +92,8 @@ def fetch(word, outdir):
         headtxt = re.sub(r"<sup.*?</sup>", "", headtxt, flags=re.S)  # ofc grade, sources
         headtxt = re.sub(r"<[^>]+>", "", headtxt)
         root = re.sub(r"[\d*/]", "", headtxt).strip().lower()
-        if root and not word.lower().startswith(root.split()[0][:3]):
+        first = re.split(r"[^a-zĉĝĥĵŝŭ]+", root.strip(" ,!"))[0]
+        if first and not word.lower().startswith(first[:3]):
             continue
         p = outdir / f"{name}.html"
         p.write_text(data, encoding="utf-8")

@@ -15,7 +15,7 @@ The user edits eoth-vortaro.js **by hand**. Never modify the file; show the draf
 python -I .claude/skills/revo-vortaro/scripts/revo.py <word> <scratchpad>/revo [--brief]
 ```
 Use `--brief` (no example sentences) when doing many words at once; long articles like ŝtono are otherwise too big. For a batch, loop over the words and save each output to a file.
-The script tries `https://reta-vortaro.de/revo/art/<root>.html` (x-system: ĉ→cx ĝ→gx ĥ→hx ĵ→jx ŝ→sx ŭ→ux; the file name is the root, sometimes truncated, e.g. ŝraŭbo → `sxraux.html`, ŝpari → `sxpar.html`). It prints definitions + examples, only **angle/france/germane** translations, and an `=== img.fak ===` list of subject icons per headword/sense. Check the URL it prints is the right article (e.g. `spar.html` is the fish *sparo*, not *ŝpari*). Examples may mention unlisted derivatives (elŝpruci, ekŝpruci, ŝranketo, telerŝranko…) — include useful ones.
+The script first looks the word up in ReVo's index (`/revo/inx/kap_<letter>.html`), because file names are irregular (harmonio → `harmon1.html`, helikoptero → `heliko.html`, horizontalo → `horizo1.html`). Only if that fails does it guess `https://reta-vortaro.de/revo/art/<root>.html` (x-system: ĉ→cx ĝ→gx ĥ→hx ĵ→jx ŝ→sx ŭ→ux; the file name is the root, sometimes truncated, e.g. ŝraŭbo → `sxraux.html`, ŝpari → `sxpar.html`). It prints definitions + examples, only **angle/france/germane** translations, and an `=== img.fak ===` list of subject icons per headword/sense. Check the URL it prints is the right article (e.g. `spar.html` is the fish *sparo*, not *ŝpari*). Examples may mention unlisted derivatives (elŝpruci, ekŝpruci, ŝranketo, telerŝranko…) — include useful ones.
 
 ## 3. Decide Thai meanings
 Priority: **Esperanto definition first**, then English, then French, then German. If a translation looks wrong (e.g. EN "standoff" for ŝraŭbkanelo), follow EO + FR/DE and say so. Keep the user's existing Thai meanings unless clearly wrong/typo — point out typos (e.g. พุ่งออกมาก, เหริยญ) rather than silently changing the user's own text.
@@ -29,7 +29,9 @@ headword {CODE} [n] //(tr)// 1. ความหมาย, ความหมา�
 - **Every parenthesised tag is wrapped in `// //`**: `//(f)//` (figure), `//(al iu)//`, `//(sonimito)//`, `//(frazaĵo)//`, `//(evitinde)//`. Thai explanatory parentheses, e.g. "(แบบแมว)", stay plain.
 - Synonyms/refs: `= domaĝi`; alternatives joined with `/`: `kirasŝranko/monŝranko/gardoŝranko`.
 - Keep existing `{UL}`, `[n]`, `[w]`.
-- Code placement: before `[w]`/`[n]` (`ŝraŭbingo {TEK} [w]`), before verb type (`ŝraŭbigi {TEK} //(tr)//`), or after the sense number (`1. {TEKS} ปั่น`).
+- Code placement (as the file does it): on a **headword** subject codes go **after** `[n]`, while `{UL}` stays before it (`hundo {UL} [4] {ZOO} …`, `heliko [x] {ZOO} …`). On a **derivative** they go before `[w]` (`flughaveno {AVI} [w]`) and before the verb type (`ŝraŭbigi {TEK} //(tr)//`). On a sense they go after the number (`1. {TEKS} ปั่น`).
+- Keep lines the user has already expanded (with a recent timestamp) as they are unless asked. If ReVo has no article, leave the line untouched and say so.
+- Many words at once: write drafts to a scratch file keyed by headword, then rebuild the selected block in file order (unchanged lines verbatim), so the user can paste one block.
 
 ## 5. Subject codes from img.fak
 Wherever ReVo shows `<img src="../smb/XXX.png" class="fak">`, put `{XXX}` on that headword/derivative/sense. The png name normally equals the code; if not, map by its title (e.g. SXIP → `{SHI}`). If a png code isn't in this list, ask the user instead of inventing one.
