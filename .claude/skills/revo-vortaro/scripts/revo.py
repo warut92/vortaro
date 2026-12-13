@@ -63,7 +63,7 @@ def from_index(word):
     names = []
     for key in (w, w.rstrip("!")):
         pat = r'href="/revo/art/([^".#]+)\.html[^"]*"[^>]*>(?:<b>)?' + re.escape(key) + r"(?:</b>)?</a>"
-        for m in re.finditer(pat, idx):
+        for m in re.finditer(pat, idx, re.IGNORECASE):  # proper nouns: Eŭropo, Esperanto
             if m.group(1) not in names:
                 names.append(m.group(1))
     return names
@@ -97,6 +97,8 @@ def fetch(word, outdir):
             continue
         p = outdir / f"{name}.html"
         p.write_text(data, encoding="utf-8")
+        print(f"WARNING: '{word}' is not in ReVo's index; {name}.html is only a guess "
+              "-- check the headword (it may be a different word or a misspelling)")
         return url, data
     return None, None
 

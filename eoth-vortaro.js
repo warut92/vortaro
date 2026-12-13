@@ -201,133 +201,132 @@ avida [8] โลภ, อยากมาก
 avo {UL} [4] ปู่, ตา; avino [w] ยาย, ย่า
 azeno {UL} [5] {ZOO} ลา (สัตว์)
 Azio [9] {GEOG} ทวีปเอเชีย; aziano [w] ชาวเอเชีย; Sudorienta Azio [w] เอเชียตะวันออกเฉียงใต้; Orienta Azio [w] เอเชียตะวันออก
-<!-- B -->
-babili {UL} [7] //(x)// คุยกันสนุก ๆ; babilema [w] ช่างคุย; babilejo [w] แอปแชท
-bacilo [9] แบคทีเรียที่มีรูปร่างยาว
-bagatelo [9] เรื่องเล็กน้อย
+<!-- B -->babili {UL} [7] //(x)// 1. คุยกันสนุก ๆ, คุยกันอย่างเป็นกันเอง, 2. พูดพล่าม = babilaĉi; babilaĉi พูดพล่ามไร้สาระ, ซุบซิบ; babilado การพูดคุย; babilaĵo/babilaĉo เรื่องไร้สาระ, คำพูดเหลวไหล; babilejo {KOMP} [w] ห้องแชท, แอปแชท; babilema [w] ช่างคุย; babilulo คนช่างพูด; retbabilejo {KOMP} = babilejo @13-12-2026 14:09:58@
+bacilo [9] {BAK} บาซิลลัส, แบคทีเรียรูปแท่ง; kojlobacilo {BAK} แบคทีเรียอีโคไล (Escherichia coli) @13-12-2026 14:09:58@
+bagatelo [9] เรื่องเล็กน้อย, เรื่องไม่สำคัญ, ของไม่มีค่า; bagatela เล็กน้อย, ไม่สำคัญ; bagateli //(ntr)// ไม่มีความสำคัญ; bagatelema ชอบใส่ใจแต่เรื่องเล็กน้อย, จู้จี้; bagateligi //(tr)// ดูแคลน, ทำให้ดูเป็นเรื่องเล็ก @13-12-2026 14:09:58@
 bahto [x] {THA} {EKON} //(หน่วยเงิน)// เงินบาท @19-04-2024 21:24:15@
-baki {UL} [8] //(tr)// อบ; bakejo [w] เตาอบ
-bakterio [9] แบคทีเรีย
-balai {UL} [6] //(tr)// กวาด; balailo [w] ไม้กวาด
-balanci {UL} [8] //(tr)// แกว่ง; balanco [w] การแกว่ง → ekvilibro [w] ความสมดุล; balancilo [w] กระดานหก
-balbuti [9] //(tr)// พูด...อย่างตะกุกตะกัก, //(ntr)// พูดตะกุกตะกัก, พูดติดอ่าง
-baldaŭ {UL} [1] //(adv)// ในไม่ช้า, เร็ว ๆ นี้
-baleno [x] วาฬ
-balo [9] การชุมนุมเต้นรำ
-balono [7] ลูกบอลลูน
-baloti [9] //(ntr)// ออกเสียง, ลงคะแนน; baloto [w] การลงคะแนนเสียง; balotilo [w] ใบลงคะแนน
-bambuo [9] ไม้ไผ่; bambuŝoso [w] หน่อไม้
-bandaĝo [9] ผ้าพันแผล
-bando [x] วงดนตรี
-Bangkoko [x] //(PIV)//, Bankoko [w] กรุงเทพ; bangkokano [w] คนกรุงเทพ
-bani {UL} [5] //(tr)// อาบน้ำให้, เอา...แช่น้ำ //bani sin อาบน้ำ// → duŝi; banejo [w] อ่างอาบน้ำ
-banano [9] กล้วย; bananujo [w] ต้นกล้วย; bananfolio [w] ใบตอง
-banko [7] ธนาคาร; bankisto [w] พนังงานธนาคาร; bankkonto [w] บัญชีธนาคาร; banklibro [w] สมุดบัญชี
+baki {UL} [8] //(tr)// 1. อบ (ด้วยความร้อน), a) {KUI} อบ (อาหาร), b) {TEK} เผา (ดินเผา), 2. //(f)// ปั้น, ทำขึ้นมา; bakaĵo สิ่งที่อบแล้ว, a) {KUI} ขนมอบ, b) เครื่องปั้นดินเผา; bakejo [w] ร้านเบเกอรี่, โรงอบขนมปัง; bakisto {KUI} คนอบขนมปัง; bakujo เตาอบ, a) {KUI} ช่องอบ (ในเตา), b) เตาอบก่ออิฐ; novbakita/freŝbakita //(f)// เพิ่งจบใหม่, มือใหม่; trabakita อบจนสุกทั่ว @13-12-2026 14:09:58@
+bakterio [9] {BAK} แบคทีเรีย; cianobakterioj {BAK} ไซยาโนแบคทีเรีย @13-12-2026 14:09:58@
+balai {UL} [6] //(tr)// 1. กวาด, 2. //(f)// = forbalai; balaaĵo 1. ขยะที่กวาดได้, 2. //(f)// ของไร้ค่า; balailo [w] ไม้กวาด; balaileto ไม้กวาดมือ (ด้ามสั้น); elbalai //(tr)// กวาดออก; forbalai //(tr)// //(f)// กวาดทิ้ง, กำจัด; brosbalailo แปรงขัดพื้น @13-12-2026 14:09:58@
+balanci {UL} [8] //(tr)// 1. แกว่ง, โยก, 2. ส่ายหัว, ผงกหัว (แสดงความเห็น); balanciĝi แกว่งไปมา; balancilo {SPO} [w] a) ชิงช้า, b) กระดานหก (ควรใช้ baskulo); balanco [w] การแกว่ง → ekvilibro [w] ความสมดุล @13-12-2026 14:09:58@
+balbuti [9] 1. //(x)// พูดตะกุกตะกัก, 2. {MED} //(x)// พูดติดอ่าง; balbutulo {MED} คนพูดติดอ่าง @13-12-2026 14:09:58@
+baldaŭ {UL} [1] //(adv)// ในไม่ช้า, เร็ว ๆ นี้; baldaŭa ที่จะมาถึงในไม่ช้า; baldaŭo อนาคตอันใกล้; malbaldaŭ //(malofte)// อีกนาน @13-12-2026 14:09:58@
+baleno [x] 1. วาฬ (วาฬบาลีน), 2. {ZOO} วาฬสกุล Balaena (วาฬหัวคันศร); Baleno {AST} กลุ่มดาววาฬ (ซีตัส); balenaĵo/balenosto บาลีน (ซี่กรองในปากวาฬ) = barto; ĝibdorsa baleno/ĝiba baleno {ZOO} วาฬหลังค่อม @13-12-2026 14:09:58@
+balo [9] งานเต้นรำ (หรูหรา), งานบอล; balejo ห้องเต้นรำ, ห้องบอลรูม; kostumbalo/maskobalo งานเต้นรำแต่งกายแฟนซี, งานเต้นรำสวมหน้ากาก @13-12-2026 14:09:58@
+balono [7] 1. บอลลูน, a) {AVI} บอลลูน (อากาศยาน), b) {SPO} ลูกโป่ง, c) //(f)// = provbalono 2, 2. {KEM} ขวดก้นกลม; baloneto ลูกโป่ง; provbalono 1. {MET} บอลลูนตรวจอากาศ, 2. //(f)// การโยนหินถามทาง, การหยั่งเสียง @13-12-2026 14:09:58@
+baloti [9] //(ntr)// ลงคะแนนลับ, ลงคะแนนเสียง; baloto [w] 1. การลงคะแนนเสียง, 2. การเลือกตั้ง; balotado 1. การลงคะแนนเสียง, 2. = baloto 2; balotilo [w] บัตรลงคะแนน; balotejo หน่วยเลือกตั้ง; balotujo หีบบัตรลงคะแนน @13-12-2026 14:09:58@
+bambuo [9] {BOT} ไม้ไผ่; bambuŝoso [w] หน่อไม้ @13-12-2026 14:09:58@
+bandaĝo [9] {MED} ผ้าพันแผล; bandaĝi {MED} //(tr)// พันแผล @13-12-2026 14:09:58@
+bando [x] 1. กลุ่มที่เคลื่อนไปด้วยกัน, a) กลุ่มคน, b) ฝูง (สัตว์), 2. //(f)// พวก, กลุ่ม (ที่มีความสนใจร่วมกัน), 3. {MUZ} วงดนตรี (ควรใช้ muzikistaro), 4. แก๊ง, กลุ่มโจร; bandaĉo แก๊ง = bando 4; bandano สมาชิก, a) สมาชิกกลุ่ม, b) สมาชิกแก๊ง; fulmobando แฟลชม็อบ; ĵazbando/ĝazbando {MUZ} วงแจ๊ส @13-12-2026 14:09:58@
+Bankoko [x] {GEOG} {POL} กรุงเทพมหานคร (เมืองหลวงของไทย); Bangkoko [w] //(PIV)// = Bankoko; bangkokano [w] คนกรุงเทพ @13-12-2026 14:09:58@
+bani {UL} [5] //(tr)// 1. อาบน้ำให้, เอา...แช่น้ำ, 2. //(f)// ไหลรด, ทำให้เปียกโชก, 3. อาบด้วย, เต็มไปด้วย, 4. {TEK} จุ่ม, แช่ (ในของเหลว) //bani sin อาบน้ำ// → duŝi; baniĝi อาบน้ำ; bano 1. การอาบน้ำ, 2. น้ำหรือของเหลวที่ใช้แช่; banejo [w] ห้องอาบน้ำ, โรงอาบน้ำ, สถานที่อาบน้ำ; banisto พนักงานโรงอาบน้ำ; banujo อ่างอาบน้ำ; bolbano {KEM} {KUI} การอังไอน้ำ (เบน-มารี); fiksbano {FOT} น้ำยาคงภาพ; sangobano การนองเลือด; sunbani //(tr)// อาบแดด; sunbano/sunbanado การอาบแดด; ŝvitbano/rusa bano ซาวน่า; ŝvitbanejo ห้องซาวน่า; vaporbano การอบไอน้ำ; bangastoj {MED} ผู้มาบำบัดที่เมืองน้ำแร่; banurbo/banloko {MED} เมืองน้ำแร่, เมืองสปา @13-12-2026 14:09:58@
+banano [9] {KUI} กล้วย; bananujo {BOT} [w] ต้นกล้วย; bananfolio [w] ใบตอง @13-12-2026 14:09:58@
+banko [7] 1. {EKON} ธนาคาร, 2. //(f)// คลัง, ธนาคาร (เช่น ธนาคารเลือด); bankejo สาขาธนาคาร; bankisto {EKON} [w] พนักงานธนาคาร; bankestro {EKON} ผู้จัดการธนาคาร; deponbanko 1. {EKON} ธนาคารรับฝากทรัพย์สิน, 2. {EKON} ธนาคารรับฝากหลักทรัพย์; bankkonto [w] บัญชีธนาคาร; banklibro [w] สมุดบัญชี @13-12-2026 14:09:58@
 banto [9] {TEKS} โบ, ปมเชือก @09-11-2024 22:13:53@
-bapti {UL} [9] //(tr)// บัพติสมา; baptismo [w] พิธีบัพติสมา
-barakti [8] //(ntr)// ตะเกียกตะกาย
-barbiro [9] ช่างตัดผม = hartondisto
-barbo {UL} [6] เครา
-barelo {UL} [8] ถังบาเรล, (หน่วยตวง) บาเรล
-bari {UL} [6] //(tr)// ปิดทาง, ขัดขวาง; baro [w] สิ่งกีดขวาง, อุปสรรค; barilo [w] สิ่งกีดขวาง
-barko [9] เรือขนาดกลาง
-basko [9] ชุดชั้นในยาวตั้งแต่อกถึงเอว
-bastono {UL} [6] ท่อนไม้; manĝbastonento [w] ตะเกียบ; memorbastoneto = USB poŝmemorilo
-batali {UL} [4] //(ntr)// ต่อสู้, รบ; batalo [w] การต้อสู้
-baterio [x] แบตเตอรี่
-bati {UL} [3] //(tr)// ตี, เคาะจังหวะ
-bazaro [8] ตลาด
-bazo [8] พื้นฐาน; surbaziĝi [w] อยู่บนพื้นฐาน
-bebo [8] เด็กทารก
-bedaŭri {UL} [6] //(tr)// เสียใจ, เสียดาย; bedaŭrinde [w] ด้วยความเสียใจ
-bedo [x] แปลง (ปลูกผัก)
-beko [6] {ZOO} จะงอยปาก, ปากนก; bekfluto [w] ขลุ่ยรีคอร์เดอร์
-bela {UL} [2] สวย, งาม, หล่อ; beleco [w] ความสวย; belulino [w] คนสวย; malbela [w] น่าเกลียด
-bendo [9] เทป, แถบยาว; surbendigi [w] บันทึกเสียง
-beni {UL} [2] //(tr)// อวยพร; beno [w] พร
-benko {UL} [5] ม้านั่งยาว
-benzino [8] น้ำมันเบนซิน
-bero [7] ลูกเบอร์รี่
-besto {UL} [4] สัตว์ (ไม่รวมมนุย์) → animalo
-beto [8] หัวบีท; β
-betulo [8] ต้นไม้ชนิดหนึ่งมีเปลือกไม้ขาวที่ขึ้นในเขตหนาว
-bezoni {UL} [3] //(tr)// จำเป็น, ต้องการ; bezono [w] ความจำเป็น, ความต้องการ
-biblioteko [8] ห้องสมุด; bibliotekisto [w] บรรณารักษ์
-biciklo [8] จักรยาน; bicikli [w] //(ntr)// ปั่นจักรยาน; biciklisto [w] นักปั่นจักยาน; motorbiciklo [w] รถจักรยานยนต์
-bieno [7] ที่ดิน, ไร่, นา
-biero {UL} [7] เบียร์
-bifsteko [9] สเต็ก
-bilardo [x] กีฬาบิลเลียด
-bildo [3] รูปภาพ
-bileto [7] ตั๋ว; flugbileto [w] ตั๋วเครื่องบิน
-bindi {UL} [9] //(tr)// เย็บ (หนังสือ), ทำให้...เป็นเล่ม
-birdo {UL} [3] {ZOO} นก
-blanka {UL} [3] สีขาว; blankulo [w] คนผิวขาว, ฝรั่ง
-blasfemi [9] //(tr)// ดูหมิ่น, ลบหลู่
-bleki [9] //(ntr)// ร้อง (สัตว์)
-blinda [7] ตาบอด; blindulo [w] คนตาบอด
-blogo [x] บล็อก (เว็บไซต์)
-bloko [9] บล็อค; bloki [w] //(tr)// ปิดกั้น
-blonda [7] สีบลอนด์; blundulino [w] ผู้หญิงผมสีบลอนด์
-blovi {UL} [6] //(tr)// เป่า, //(ntr)// เป่าลม
-blua {UL} [4] สีฟ้า; ĉielblua/helblua [w] สีฟ้า
-bluzo [8] เสื้อเชิ้ตสตรี
+bapti {UL} [9] //(tr)// 1. {KRI} ทำพิธีบัพติสมา, 2. //(f)// ตั้งชื่อ; bapto พิธีบัพติสมา; baptano พ่อทูนหัว (เมื่อกล่าวเทียบกับแม่ทูนหัวหรือพ่อแม่ของเด็ก); baptanino แม่ทูนหัว (เมื่อกล่าวเทียบกับพ่อทูนหัวหรือพ่อแม่ของเด็ก); baptato ผู้รับบัพติสมา; baptiĝi {KRI} รับบัพติสมา; baptismo {KRI} [w] ลัทธิแบปทิสต์; baptismano = baptisto 2; baptisto 1. {KRI} ผู้ประกอบพิธีบัพติสมา, 2. {KRI} ชาวแบปทิสต์; baptujo {KRI} อ่างน้ำบัพติสมา; Baptisto {NOM} (ชื่อผู้ชาย) บาติสต์; baptofilo ลูกทูนหัว; baptopatro พ่อทูนหัว; baptopatrino แม่ทูนหัว @13-12-2026 14:09:58@
+barakti [8] //(ntr)// 1. ดิ้นรน, ตะเกียกตะกาย, 2. //(f)// พยายามอย่างหนัก @13-12-2026 14:09:58@
+barbiro [9] ช่างตัดผมชาย, ช่างโกนหนวด = barbisto, hartondisto → frizisto @13-12-2026 14:09:58@
+barbo {UL} [6] {ANA} เครา, หนวดเครา; barba/barbhava มีเครา; barbisto = barbiro; barbulo คนมีเครา; senbarba ไม่มีเครา, เกลี้ยงเกลา; barblano ขนอ่อน; lipbarbo หนวด (เหนือริมฝีปาก) @13-12-2026 14:09:58@
+barelo {UL} [8] 1. ถังไม้ (ทรงป่อง), 2. ถังขนาดใหญ่, 3. (หน่วยตวง) บาร์เรล (น้ำมัน = 159 ลิตร); barelejo โรงทำถังไม้; bareleto 1. ถังเล็ก, 2. {TEK} ส่วนรูปถังในเครื่องจักร, a) {KAL} กระบอกลานนาฬิกา, b) ลูกโม่ปืน; barelisto ช่างทำถังไม้; bareliĝi //(f)// ลงพุง; enbareligi บรรจุลงถัง; elbareligi ถ่ายออกจากถัง; naĝbarelo {MAR} ทุ่นลอย @13-12-2026 14:09:58@
+bari {UL} [6] //(tr)// 1. ปิดทาง, กั้น, 2. //(f)// ขัดขวาง; baro [w] 1. สิ่งกีดขวาง, อุปสรรค, 2. {MAT} ขอบเขต (ของเซต); baraĵo สิ่งกีดขวาง, ทำนบ; barilo [w] รั้ว, แผงกั้น; barita 1. ถูกปิดกั้น, 2. {MAT} มีขอบเขต; ĉirkaŭbari //(tr)// 1. ล้อมรั้ว, 2. //(f)// ปิดล้อม, ขัดขวางทุกทาง; debari //(tr)// กั้นแยก; disbari กั้นแบ่ง; elbari/forbari กันไม่ให้เข้า; nebarita 1. เปิดโล่ง, ผ่านได้, 2. {MAT} ไม่มีขอบเขต; malbari //(ntr)// เปิดทาง; senbara ไร้ขีดจำกัด; plektobarilo รั้วสาน; retbarilo {KOMP} ไฟร์วอลล์; tabulbarilo รั้วไม้กระดาน; valbaraĵo/akvobaraĵo {ARKI} {ELE} {TEK} เขื่อน; suba baro {MAT} ขอบล่าง; supera baro {MAT} ขอบบน @13-12-2026 14:09:58@
+barko [9] {MAR} เรือบาร์ก (เรือขนาดกลางใช้ในแม่น้ำหรือชายฝั่ง) (หรือใช้ boateto); balenbarko {MAR} เรือล่าวาฬ @13-12-2026 14:09:58@
+basko [9] 1. {TEKS} ชายเสื้อที่ห้อยลง, หางเสื้อ, 2. //(f)// ความคุ้มครอง, อำนาจ //vivi sub ies basko อยู่ใต้ร่มเงาของใคร// @13-12-2026 14:09:58@
+bastono {UL} [6] ไม้เท้า, ไม้พลอง, ท่อนไม้; bastoni //(tr)// ตีด้วยไม้; bastoneto {FIZL} เซลล์รูปแท่ง (ในจอตา); lambastono {MED} ไม้ค้ำยัน; manĝbastoneto/manĝbastono [w] ตะเกียบ; marŝalbastono {MIL} คทาจอมพล; mezurbastono ไม้วัด; montbastono ไม้เท้าปีนเขา; palpbastono/blindula bastono ไม้เท้าคนตาบอด; pikbastono 1. {SPO} ไม้เท้าปีนเขา, 2. ไม้ปฏัก; policbastono/gumbastono/batbastono กระบองตำรวจ; promenbastono/migrobastono/apogbastono ไม้เท้าเดิน; punbastono ไม้เรียว; regbastono คทา; skibastono {SPO} ไม้สกี; sorĉbastono/sorĉista bastono ไม้กายสิทธิ์; taktobastono {MUZ} ไม้บาตอง (ไม้คุมวง); memorbastoneto = USB poŝmemorilo @13-12-2026 14:09:58@
+batali {UL} [4] //(ntr)// 1. ต่อสู้, รบ, 2. ต่อสู้ (เพื่อเอาชนะอุปสรรค), 3. ต่อต้าน (ด้วยความคิด คำพูด); batalo [w] การต่อสู้, การรบ; batalejo สนามรบ; batalema ชอบต่อสู้; batalilo อาวุธ; batalisto นักรบ; elbatali //(tr)// ต่อสู้จนได้มา; interbatali //(ntr)// ต่อสู้กัน; klasbatalo {POL} การต่อสู้ทางชนชั้น; kontraŭbatali //(tr)// ต่อสู้กับ, ต่อต้าน; kontraŭbatalanto ฝ่ายตรงข้าม; kunbatali ร่วมรบ; kunbatalanto สหายร่วมรบ; porbatalanto/probatalanto ผู้ต่อสู้เพื่อ, ผู้สนับสนุน; pacbatalanto นักต่อสู้เพื่อสันติภาพ; vortobatali โต้เถียง @13-12-2026 14:09:58@
+baterio [x] 1. {MIL} กองร้อยปืนใหญ่, 2. {ELE} แบตเตอรี่ (ชุดเซลล์ไฟฟ้า) (หรือใช้ pilo, pilaro) @13-12-2026 14:09:58@
+bati {UL} [3] 1. //(tr)// ตี, ต่อย, 2. //(ntr)// เต้น, ตีกระพือ, 3. {BIB} //(tr)// ลงทัณฑ์, ประหาร //bati la takton เคาะจังหวะ//; bat (เสียงตี) ปัง; bato 1. การตี, 2. //(f)// ความสูญเสียกะทันหัน; batado การตีซ้ำ ๆ; batilo ไม้ตี, a) {MAS} ส่วนที่ตีในเครื่องจักร, b) {SPO} ไม้ตี (ลูกบอล); albatiĝi ชน, กระแทก; debati/forbati //(tr)// ตีให้หลุด; disbati //(tr)// 1. ตีให้แตก, 2. //(f)// ชนะขาด; elbati //(tr)// ตีออก; enbati //(tr)// 1. ตอกเข้า, 2. //(f)// อัดให้จำ; interbatiĝo การชกต่อย; kunbati //(tr)// กระทบกัน; rebati //(x)// 1. ตีกลับ, 2. ปัดป้อง, 3. //(f)// โต้แย้ง; trabatebla ฝ่าได้, ทะลวงได้; trabati //(tr)// 1. ตีทะลุ, 2. ฝ่าฟัน; hufobati/hufbati เตะด้วยกีบ; korbato {FIZL} การเต้นของหัวใจ; kornobati //(tr)// ขวิด; lavbatilo ไม้ทุบผ้า; mortbati //(tr)// ตีจนตาย; piedbati //(tr)// เตะ; polmflanka bato {SPO} โฟร์แฮนด์; sortobato/bato de l' sorto เคราะห์ร้ายกะทันหัน; svenbati //(tr)// ตีจนสลบ; vangobato การตบหน้า; venkobati //(tr)// ตีชนะ @13-12-2026 14:09:58@
+bazaro [8] 1. {EKON} ตลาด, 2. {EKON} ห้างสรรพสินค้า = ĉiovendejo; bazarejo ลานตลาด; flosbazaro/flosa bazaro {EKON} ตลาดน้ำ; pulbazaro {EKON} ตลาดนัดของมือสอง; superbazaro {EKON} ซูเปอร์มาร์เก็ต @13-12-2026 14:09:58@
+bazo [8] 1. ฐาน, 2. //(f)// รากฐาน, พื้นฐาน, 3. {MIL} ฐานทัพ, ฐานปฏิบัติการ, 4. {KEM} เบส, ด่าง, 5. {MAT} ฐาน, a) {KOMP} ฐาน (ระบบเลข), b) ฐาน (ลอการิทึม), c) ฐาน (รูปเรขาคณิต), d) ฐานหลัก (ปริภูมิเวกเตอร์), e) ฐาน (ทอพอโลยี); baza 1. เกี่ยวกับฐาน, 2. พื้นฐาน; bazi/surbazigi //(tr)// ตั้งบนพื้นฐาน, ยึดเป็นฐาน; baziĝi //(ntr)// มีพื้นฐานบน; surbaziĝi [w] อยู่บนพื้นฐาน; senbaza ไร้มูล; surbaze de/baze de //(prep)// บนพื้นฐานของ, ตาม; duala bazo {MAT} ฐานคู่กัน; kanona bazo {MAT} ฐานบัญญัติ @13-12-2026 14:09:58@
+bebo [8] ทารก, เด็กอ่อน (หรือใช้ infaneto, suĉinfano) @13-12-2026 14:09:58@
+bedaŭri {UL} [6] //(tr)// 1. เสียใจ, เสียดาย (ที่สูญเสีย), 2. เสียใจ (ที่ทำหรือไม่ได้ทำ), 3. //(arkaismo)// สงสาร = kompati; bedaŭro ความเสียใจ; bedaŭre ด้วยความเสียใจ; bedaŭrinda น่าเสียดาย; bedaŭrinde [w] น่าเสียดายที่, โชคไม่ดีที่ @13-12-2026 14:09:58@
+bedo [x] {HOR} แปลง (ปลูกผัก ดอกไม้); florbedo {HOR} แปลงดอกไม้; herbobedo {HOR} สนามหญ้า @13-12-2026 14:09:58@
+beko [6] 1. {ZOO} จะงอยปาก, ปากนก, 2. //(f)// ปลายแหลมของสิ่งของ (เช่น พวยกา); beki/bekumi 1. //(tr)// จิก, 2. //(ntr)// ใช้ปากทำ; kunbekiĝi 1. จิกกัน, 2. //(f)// ทะเลาะกัน; bekfluto [w] ขลุ่ยรีคอร์เดอร์; cikoniobeko {BOT} = geranio; ĉapobeko {TEKS} กะบังหมวก; flavbekulo มือใหม่, อ่อนหัด; krucbekulo {ZOO} นกปากไขว้; ŝubekulo {ZOO} นกกระสาปากพลั่ว (Balaeniceps rex) @13-12-2026 14:09:58@
+bela {UL} [2] สวย, งาม, หล่อ, ไพเราะ; belo ความงาม = beleco; belaĵo สิ่งสวยงาม; beleco [w] ความสวย, ความงาม; belega งดงามยิ่ง; beleta น่ารัก, สวยน่ารัก; beligaĵo เครื่องประดับตกแต่ง; belulo คนหล่อ, คนสวย; belulino [w] หญิงงาม, คนสวย; malbela [w] น่าเกลียด; malbeligi ทำให้น่าเกลียด; plibeligi //(tr)// ตกแต่งให้สวยขึ้น @13-12-2026 14:09:58@
+bendo [9] 1. แถบยาว, เทป, 2. {FIZ} {TEL} แถบความถี่; surbendigi [w] //(tr)// บันทึก (เสียง ภาพ) ลงเทป; surbendigilo เครื่องบันทึกเทป; glubendo เทปกาว; sonbendo {TEK} เทปบันทึกเสียง; transportbendo/rulbendo สายพานลำเลียง; vidbendo {KIN} {TEK} = videbendo; videbendo/videobendo {KIN} {TEK} เทปวิดีโอ @13-12-2026 14:09:58@
+beni {UL} [2] //(tr)// 1. อวยพร, 2. ประทานพร (พระเจ้า โชคชะตา ธรรมชาติ), 3. ขอบคุณ, สำนึกบุญคุณ; beno [w] 1. การอวยพร, คำอวยพร, 2. พร (จากพระเจ้า โชคชะตา), 3. //(f)// สิ่งที่เป็นคุณ; forbeni อภัยบาป; malbeni 1. {REL} สาปแช่ง, 2. //(f)// ไม่โปรดปราน; malbeno 1. คำสาป, 2. เคราะห์กรรม @13-12-2026 14:09:58@
+benko {UL} [5] ม้านั่งยาว; benkaro แถวม้านั่ง, อัฒจันทร์; kondukbenko/koĉera benko ที่นั่งคนขับรถม้า; kuŝbenko/litbenko เก้าอี้นอน, ม้านั่งนอนได้; piedbenketo ที่วางเท้า @13-12-2026 14:09:58@
+benzino [8] {KEM} น้ำมันเบนซิน; benzinejo/benzinstacio {AUT} ปั๊มน้ำมัน; benzinujo {AUT} ถังน้ำมัน; benzinumi {AUT} เติมน้ำมัน; rafinita benzino {KEM} เบนซินขาว (ใช้ขจัดคราบ) @13-12-2026 14:09:58@
+bero [7] 1. {BOT} ผลเบอร์รี่ (ผลเนื้อนุ่มฉ่ำน้ำ), 2. ผลไม้เล็กเนื้อนุ่ม; beraro {BOT} พวง (ผลไม้); rozbero {BOT} ผลกุหลาบ; sekvinbero {KUI} ลูกเกด; vinbero {BOT} องุ่น; vinberaro พวงองุ่น @13-12-2026 14:09:58@
+besto {UL} [4] 1. สัตว์ (ไม่รวมมนุษย์), 2. {BIO} สัตว์ (รวมมนุษย์) = animalo, 3. //(f)// คนป่าเถื่อน, คนโง่; besta //(f)// ป่าเถื่อน, เหมือนสัตว์; bestoj {BIO} อาณาจักรสัตว์; bestaro {ZOO} สัตว์ประจำถิ่น; dombesto สัตว์เลี้ยง (ในบ้านหรือในฟาร์ม); dorlotbesto สัตว์เลี้ยง (เพื่อความเพลิดเพลิน); hejmbesto สัตว์เลี้ยงในบ้าน; mambestoj {ZOO} สัตว์เลี้ยงลูกด้วยนม; rabobesto สัตว์กินเนื้อ, สัตว์นักล่า; rabobestoj {ZOO} อันดับสัตว์กินเนื้อ; pluŝbesto ตุ๊กตาสัตว์; ŝarĝobesto/ŝarĝbesto สัตว์ต่าง (ขนสัมภาระ); tirbesto สัตว์ลากจูง @13-12-2026 14:09:58@
+beto [8] 1. {BOT} ต้นบีท (สกุล Beta), 2. {BOT} หัวบีท (รากอวบ); folibeto {KUI} ผักชาร์ด (บีทกินใบ); furaĝbeto {AGR} บีทอาหารสัตว์; ruĝa beto {KUI} บีทรูท, บีทแดง; sukerbeto {AGR} หัวบีทน้ำตาล; beto (greka litero) {LIN} เบตา (β) อักษรกรีกตัวที่สอง @13-12-2026 14:09:58@
+betulo [8] {BOT} ต้นเบิร์ช (Betula) ต้นไม้เปลือกขาวที่ขึ้นในเขตหนาว @13-12-2026 14:09:58@
+bezoni {UL} [3] //(tr)// 1. ขาด (สิ่งที่จำเป็น), ต้องการ, 2. จำเป็นต้องมี; bezono [w] 1. ความขาดแคลน, 2. ความจำเป็น, ความต้องการ, 3. = bezonaĵo; bezona จำเป็น; bezonaĵo สิ่งจำเป็น; senbezona ไม่จำเป็น; vivbezonaĵo {EKON} ปัจจัยยังชีพ @13-12-2026 14:09:58@
+biblioteko [8] 1. ห้องสมุด, 2. คอลเลกชันหนังสือ, 3. //(f)// ชุดหนังสือ (ในชื่อชุด), 4. {KOMP} ไลบรารี (โปรแกรม), 5. //(evitinde)// ตู้หนังสือ = libroŝranko; bibliotekisto [w] บรรณารักษ์ @13-12-2026 14:09:58@
+biciklo [8] {SPO} {TRA} จักรยาน; bicikli [w] //(ntr)// ปั่นจักรยาน; biciklisto [w] นักปั่นจักรยาน; elektrobiciklo/elektra biciklo จักรยานไฟฟ้า; motorbiciklo/zumbiciklo [w] จักรยานติดเครื่อง, มอเพ็ด → motociklo @13-12-2026 14:09:58@
+bieno [7] {AGR} {POL} {EKON} ที่ดินในชนบท, ไร่, นา; bienego {POL} {EKON} ที่ดินผืนใหญ่; bienmastro {POL} {EKON} เจ้าของที่ดิน; bienulo {POL} {EKON} = bienmastro @13-12-2026 14:09:58@
+biero {UL} [7] {KUI} เบียร์; bierejo ผับ, ร้านเบียร์; barelbiero/barela biero เบียร์สด; botelbiero/botela biero เบียร์ขวด @13-12-2026 14:09:58@
+bifsteko [9] {KUI} 1. สเต็ก (เนื้อวัว), 2. //(evitinde)// เนื้อสับ (หรือใช้ bovtranĉaĵo) @13-12-2026 14:09:58@
+bilardo [x] 1. {SPO} กีฬาบิลเลียด, 2. โต๊ะบิลเลียด; bilardejo {SPO} ห้องบิลเลียด @13-12-2026 14:09:58@
+bildo [3] 1. ภาพ, a) ภาพสะท้อน, b) รูปภาพ (วาด ปั้น ถ่าย), c) สิ่งที่คล้าย, สัญลักษณ์, d) ภาพในจินตนาการ, 2. อุปลักษณ์, 3. {MAT} ภาพ, a) ภาพของเซตย่อย, b) ภาพของสมาชิก; bildaro 1. ชุดภาพ, 2. {MAT} เรนจ์ (ของการส่ง); bildigi //(tr)// 1. แสดงเป็นภาพ, 2. {KOMP} เรนเดอร์; bildigo 1. การแสดงเป็นภาพ, 2. {MAT} การส่ง (ฟังก์ชัน); antaŭbildo ภาพในใจ (ก่อนได้เห็นจริง); malbildo {MAT} ภาพผกผัน; bitbildo บิตแมป; glubildo สติกเกอร์; idealbildo ภาพอุดมคติ; lumbildo {FOT} ภาพสไลด์; membildo {PSI} ภาพลักษณ์ตนเอง; memorbildo ภาพในความทรงจำ; mokbildo ภาพล้อ; mondbildo โลกทัศน์; movbildo {KIN} ภาพเคลื่อนไหว; sanktulbildo/altarbildo รูปนักบุญ; sonbilda {TEL} โสตทัศน์; sonĝobildo ภาพในฝัน; spegulbildo ภาพในกระจก; stelbildo กลุ่มดาว; tonbildo ภาพที่เกิดจากเสียงดนตรี; totalbildo ภาพมุมกว้าง; idento-bildigo {MAT} การส่งเอกลักษณ์; subbildigo {MAT} การส่งจำกัด; inversa bildigo {MAT} การส่งผกผัน; inversa bildo {MAT} ภาพผกผัน; rekta bildo {MAT} ภาพตรง @13-12-2026 14:09:58@
+bileto [7] 1. ตั๋ว, บัตร, 2. {EKON} ธนบัตร = monbileto; biletisto พนักงานขายหรือตรวจตั๋ว; biletujo กระเป๋าสตางค์ (ใส่ธนบัตร); enirbileto บัตรผ่านประตู; flugbileto {AVI} [w] ตั๋วเครื่องบิน; monbileto/bankbileto {EKON} ธนบัตร; senbiletulo ผู้ลักลอบไม่มีตั๋ว @13-12-2026 14:09:58@
+bindi {UL} [9] //(tr)// 1. {TIP} เย็บเล่ม, เข้าปก (หนังสือ), 2. {KOMP} ลิงก์ (โปรแกรม); bindaĵo/bindo {TIP} ปกหนังสือ; bindilo 1. เครื่องเข้าเล่ม, 2. {KOMP} ลิงเกอร์; bindisto ช่างเย็บเล่มหนังสือ @13-12-2026 14:09:58@
+birdo {UL} [3] {ZOO} นก; birdoj {ZOO} สัตว์ปีก (ชั้น Aves); birdaro ฝูงนก; birdido ลูกนก; kortobirdo/kortbirdo {AGR} สัตว์ปีกเลี้ยง; laŭbobirdo/satena laŭbobirdo {ZOO} นกซาตินโบเวอร์; muŝbirdo {ZOO} //(malofte)// นกฮัมมิ่งเบิร์ด = kolibro; naĝobirdo/naĝbirdo {ZOO} นกน้ำ; paradizbirdo 1. {ZOO} นกการเวก, นกปักษาสวรรค์, 2. = fenikso; rabobirdoj/rabbirdoj {ZOO} นกล่าเหยื่อ; vadbirdoj/vadobirdoj {ZOO} นกลุยน้ำ @13-12-2026 14:09:58@
+blanka {UL} [3] 1. สีขาว, 2. สีอ่อน, ใส; blanko 1. สีขาว, 2. สิ่งที่เป็นสีขาว, 3. {SPO} ฝ่ายขาว (หมากรุก โกะ); blankaĵo สิ่งสีขาว; blanketa ขาว ๆ, ค่อนข้างขาว; blankigi //(tr)// ทำให้ขาว, ฟอกขาว; blankiĝi //(ntr)// กลายเป็นสีขาว; blankulo [w] 1. คนผิวขาว, ฝรั่ง, 2. {POL} ฝ่ายขาว (ทางการเมือง); ovblanko/ovoblanko/ovoblankaĵo {KUI} ไข่ขาว @13-12-2026 14:09:58@
+blasfemi [9] //(tr)// 1. ลบหลู่ (พระเจ้า ศาสนา สิ่งศักดิ์สิทธิ์), 2. สาปแช่ง, ด่าทอ; blasfemo คำลบหลู่; blasfemulo ผู้ลบหลู่ @13-12-2026 14:09:58@
+bleki [9] //(ntr)// 1. ร้อง (สัตว์), 2. //(f)// ร้องเสียงเหมือนสัตว์; bleko 1. เสียงร้องของสัตว์, 2. //(f)// เสียงร้องเหมือนสัตว์ @13-12-2026 14:09:58@
+blinda [7] 1. {MED} ตาบอด, 2. //(f)// มืดบอด, ไม่รู้จักแยกแยะ, 3. //(f)// //(malofte)// ทึบ, มองไม่ทะลุ (หรือใช้ senfenestra); blinde 1. อย่างคนตาบอด, 2. อย่างไม่ไตร่ตรอง; blindeco ความตาบอด; blindigi //(tr)// 1. ทำให้ตาบอด, 2. //(f)// ทำให้หลงผิด; blindiĝi //(ntr)// 1. ตาบอด, 2. //(f)// มองไม่เห็นความจริง; blindulo [w] 1. คนตาบอด, 2. คนไม่รู้เท่าทัน; blindumi //(tr)// ทำให้ตาพร่า; malblindigi //(tr)// 1. ทำให้มองเห็น, 2. //(f)// ทำให้ตาสว่าง; malblindiĝi //(ntr)// 1. กลับมามองเห็น, 2. //(f)// ตาสว่าง; brilblindigi ทำให้ตาพร่าด้วยแสงจ้า; vortblinda {MED} มีภาวะเสียการอ่าน; vortblindeco {MED} {PED} ภาวะเสียการอ่าน (ดิสเล็กเซีย) @13-12-2026 14:09:58@
+blogo [x] {KOMP} //(neologismo)// บล็อก (เว็บไซต์), ไดอารี่ออนไลน์ (หรือใช้ rettaglibro); blogaĵo/blogero โพสต์ในบล็อก; blogaro เครือข่ายบล็อก, บริการบล็อก; blogi เขียนบล็อก @13-12-2026 14:09:58@
+bloko [9] 1. {TEKS} ก้อน, แท่ง (วัสดุหนักชิ้นเดียว), 2. {TEK} {KOMP} ชุดอุปกรณ์ประกอบ, โมดูล, 3. {TIP} สมุดฉีก, 4. {TIP} {KOMP} บล็อก (ส่วนของข้อความ หน้ากระดาษ หรือโปรแกรม), 5. {POL} กลุ่ม, ฝ่าย (พันธมิตร); bloki [w] //(tr)// 1. ปิดกั้น, 2. ปิดล้อม = blokadi; malbloki ปลดล็อก, เปิดทาง; dombloko {ARKI} บล็อก (กลุ่มอาคาร), ช่วงตึก; notbloko/paperbloko {TIP} สมุดโน้ต (แบบฉีก); rulbloko 1. {TEK} ชุดลูกกลิ้ง, 2. {MAR} รอก; skizbloko/desegnobloko {BELA} สมุดสเก็ตช์; ŝtonbloko {GEOL} ก้อนหิน @13-12-2026 14:09:58@
+blonda [7] 1. (ผม) สีบลอนด์, 2. //(f)// สีเหลืองอ่อน; blondulo คนผมบลอนด์; blondulino [w] ผู้หญิงผมสีบลอนด์ @13-12-2026 14:09:58@
+blovi {UL} [6] 1. //(ntr)// เป่า, (ลม) พัด, 2. //(tr)// เป่า (ใส่หรือเข้าไปในสิ่งใด); blovo การเป่า, ลมพัด; blovado การพัดแรง, ลมกระโชก; blovaĵo ลมหายใจ, กลิ่นที่ลมพามา; blovilo ที่สูบลม (เป่าไฟ); ĉirkaŭblovi //(tr)// พัดรอบ; disblovi //(tr)// เป่าให้กระจาย; disbloviĝi //(ntr)// ปลิวหายไป; enblovi //(tr)// 1. เป่าเข้าไป, 2. //(f)// ดลใจ; forblovi //(tr)// เป่าทิ้ง, พัดหายไป; trablovo ลมโกรก; plenblovi //(tr)// เป่าให้พอง; spirblovi //(ntr)// เป่าลมหายใจ; bloveksciti //(tr)// เป่าให้ไฟลุก; blovestingi //(tr)// เป่าดับ @13-12-2026 14:09:58@
+blua {UL} [4] สีฟ้า, สีน้ำเงิน; bluo สีฟ้า (สี); bluaĵo 1. สิ่งสีฟ้า, 2. {MED} รอยฟกช้ำ; ĉielblua [w] สีฟ้า (อย่างท้องฟ้า); helblua สีฟ้าอ่อน @13-12-2026 14:09:58@
+bluzo [8] {TEKS} เสื้อเบลาส์, เสื้อเชิ้ตสตรี @13-12-2026 14:09:58@
 bo- {UL} [0] //(pre)// พยางค์เติมหน้าเพื่อแสดงถึงความสัมพันธ์อันเกิดจากการแต่งงาน: bopatro [w] พ่อตา; bopatrino [w] แม่ยาย
-boato [8] เรือ (ขนาดเล็ก) → ŝipo
-boji {UL} [8] //(ntr)// เห่า
-boli {UL} [6] //(ntr)// เดือด; boligi [w] ต้ม
-bombo [x] ระเบิด
-bombono [8] ลูกอม
-bona {UL} [2] ดี; bono [w] สิ่งที่ดี; boneco [w] ความดี; malbona [w] ไม่ดี, เลว, ชั่ว
-bordo {UL} [4] ตลิ่ง, ชายฝั่ง; marbordo [w] ชายฝั่งทะเล
-bori [8] //(tr)// เจาะรู; borilo [w] ที่เจาะรู, สว่าน
-borso [9] ตลาดหุ้น, ตลาดหลักทรัพย์
-botelo {UL} [6] ขวด
-boto {UL} [7] รองเท้าบูท
-bovlo [9] ชาม
-bovo {UL} [8] {ZOO} วัวตัวผู้ = virbovo; bovino [w] วัวตัวเมีย
-braceleto [9] สร้อยคอ
-brako [4] แขน; brakumi [w] กอด
-branĉo {UL} [6] กิ่งไม้, สาขา
-brando {UL} [9] บรั่นดี
-brasiko [7] ผักกะหล่ำปี
-brava [8] กล้าหาญ → kuraĝa
-bredi [9] //(tr)// ขยายพันธุ์, เลี้ยง (สัตว์)
-bremso [8] เบรก, เครื่องห้ามล้อ
-breto [7] หิ้ง, ชั้น; librobreto [w] ชั้นวางหนังสือ
-brido [9] บังเหียน
-briko [7] อิฐ
-brili {UL} [4] //(ntr)// ส่องแสง; brilo [w] แสงสว่าง
-brokanti [9] //(x)// ซื้อหรือขายของมือสอง; brokantaĵo [w] ของมือสอง
-bronzo [9] ทองสัมฤทธิ์
-broso {UL} [6] แปรง; brosi [w] //(tr)// แปรง; dentbroso, dentobroso [w] แปรงสีฟัน
-broŝuro [8] โบรชัวร์, หนังสือเล่มเล็ก ๆ
-brovo [8] คิ้ว
-brui {UL} [4] //(ntr)// ส่งเสียงรบกวน; bruo [w] เสียงรบกวน
-bruli {UL} [3] //(ntr)// ไฟไหม้, ถูกเผาด้วยไฟ; bruligi [w] เผา
-bruna [5] สีน้ำตาล
-brusto {UL} [5] หน้าอก → sino
-bruto {UL} [9] สัตว์จตุบาท (เช่น วัว ม้า หมู แกะ)
-bubo [8] เด็กซน
-buĉi [9] //(tr)// ฆ่า (สัตว์); buĉejo [w] โรงฆ่าสัตว์
-budo [8] ซุ้มเล็ก ๆ, ร้านขายของฉำ
-bufedo [x] อาหารบุฟเฟ่ต์
-bufo [x] {ZOO} คางคก
-buĝeto [9] เงินทุน, งบประมาณ
-bukedo [9] ช่อดอกไม้
-buko [9] หัวเข็มขัด
-bulbo [9] {BOT} หัว, เหง้า (พืช)
+boato [8] {SHI} เรือ (ขนาดเล็ก) → ŝipo; boati/boatumi //(ntr)// นั่งเรือ, พายเรือ; surboatigi ขนลงเรือ; gumboato {SHI} เรือยาง; motorboato {SHI} เรือยนต์; pedalboato {SHI} เรือถีบ; remboato เรือพาย; savboato {SHI} เรือชูชีพ; ŝarĝboato/kargboato เรือบรรทุกสินค้า; velboato {SHI} เรือใบ; platfunda boato {SHI} เรือท้องแบน @13-12-2026 14:09:58@
+boji {UL} [8] 1. //(ntr)// เห่า, 2. //(tr)// เห่าใส่, 3. //(f)// ด่าว่า; boj (เสียงหมาเห่า) โฮ่ง; tirboji //(ntr)// หอน @13-12-2026 14:09:58@
+boli {UL} [6] //(ntr)// 1. เดือด, 2. //(f)// เดือดดาล, 3. //(f)// คึกคัก, กระตือรือร้น; bolo/bolado การเดือด; boligi [w] 1. ต้มให้เดือด, 2. ต้ม (ให้เดือดต่อไป); bolilo //(evitinde)// = bolkruĉo; boligilo เครื่องต้ม; bolkruĉo กาต้มน้ำ @13-12-2026 14:09:58@
+bombo [x] {MIL} ระเบิด, a) ลูกระเบิด (ทิ้งจากเครื่องบิน), b) ระเบิด (ของผู้ก่อการร้าย); bombi //(tr)// ทิ้งระเบิด; bombado การทิ้งระเบิด; bombopafilo/bombokanono {MIL} ปืนครก; atombombo ระเบิดปรมาณู; horloĝbombo/prokrasta bombo ระเบิดเวลา @13-12-2026 14:09:58@
+bombono [8] {KUI} ลูกอม = bonbono; bombonujo กล่องลูกอม @13-12-2026 14:09:58@
+bona {UL} [2] 1. ดี (ใช้การได้ดี), 2. เก่ง (ในงานของตน), 3. ดี, เป็นมงคล, 4. ใจดี, มีเมตตา, 5. ใจดี, เอื้อเฟื้อ; bone 1. อย่างดี, 2. ได้, ตกลง; boni ดี; bono [w] 1. {FIL} ความดี (หลักศีลธรรม), 2. สิ่งที่ดี = bonaĵo, 3. การทำดี; bonaĵo สิ่งดี, ประโยชน์; boneco [w] 1. ความดี, ความเมตตา, 2. คุณภาพสูง, 3. ความกรุณา; bonulo 1. คนดี, 2. คนซื่อ; malbona [w] 1. ไม่ดี, ใช้ไม่ได้, 2. ร้าย, ไม่เป็นผลดี, 3. ชั่ว, เลว; malbono 1. {FIL} ความชั่ว, 2. สิ่งไม่ดี, 3. การทำชั่ว; malbonaĵo 1. เรื่องร้าย, 2. การทำชั่ว; malbonega เลวมาก; malbonigi //(tr)// ทำให้เสีย; malboniĝi //(ntr)// เสื่อม, เสีย; plejboneco สภาพดีที่สุด; plibonigi ปรับปรุง; rebonigi //(tr)// ซ่อมแซม, แก้ไขให้ดี; komuna bono {FIL} {POL} ประโยชน์ส่วนรวม; malbonavida มุ่งร้าย @13-12-2026 14:09:58@
+bordo {UL} [4] 1. {GEOG} ตลิ่ง, ชายฝั่ง, 2. //(f)// ขอบ, ปากเหว (ใกล้จะเปลี่ยนสภาวะ); bordi //(tr)// อยู่เลียบฝั่ง; borde de //(prep)// ริมฝั่ง; albordiĝi {MAR} //(ntr)// เข้าเทียบฝั่ง; albordiĝejo {MAR} ท่าเทียบเรือ; debordiĝi {MAR} //(ntr)// ออกจากฝั่ง; marbordo {GEOG} [w] ชายฝั่งทะเล; superbordiĝi/transbordiĝi //(ntr)// ล้นตลิ่ง; surbordiĝi //(ntr)// ขึ้นฝั่ง; Lazura Bordo/Lazura Marbordo {GEOG} โกตดาซูร์ (ริเวียราฝรั่งเศส) @13-12-2026 14:09:58@
+bori [8] //(tr)// 1. {TEK} เจาะรู, 2. //(f)// ทะลวง, แทรกซึม; borilo {TEK} [w] ดอกสว่าน, ที่เจาะรู; trabori {TEK} //(tr)// เจาะทะลุ; orelbora ดังจนแสบหู; boraparato {TEK} เครื่องเจาะ, สว่าน @13-12-2026 14:09:58@
+borso [9] 1. {EKON} ตลาดหลักทรัพย์ (สถานที่), ตลาดซื้อขายสินค้า, 2. {EKON} ตลาดหุ้น (การซื้อขายหลักทรัพย์); borsejo ตลาดหลักทรัพย์ (สถานที่); ideoborso เวทีแลกเปลี่ยนความคิด @13-12-2026 14:09:58@
+botelo {UL} [6] ขวด; boteleto ขวดเล็ก; brulbotelo ระเบิดขวด (ระเบิดโมโลตอฟ); gasbotelo ถังแก๊ส; suĉbotelo ขวดนม (ทารก); transboteligi ถ่ายใส่ขวดอื่น; varmbotelo/vakubotelo กระติกน้ำร้อน, กระติกสุญญากาศ @13-12-2026 14:09:58@
+boto {UL} [7] {TEKS} รองเท้าบูท; boteto/duonboto {TEKS} รองเท้าบูทหุ้มข้อ; botisto {TEKS} ช่างทำรองเท้า; akvoboto/gumboto รองเท้าบูทยาง; rajdboto {TEKS} รองเท้าขี่ม้า; leki la botojn //(frazaĵo)// ประจบสอพลอ @13-12-2026 14:09:58@
+bovlo [9] 1. ชาม, 2. {LIN} เครื่องหมายเบรฟ (˘ เช่นบนตัว ŭ); tebovlo ถ้วยชา (ไม่มีหู) @13-12-2026 14:09:58@
+bovo {UL} [8] {AGR} {ZOO} วัว; Bovo {AST} กลุ่มดาววัว, ราศีพฤษภ; bovaĵo {KUI} เนื้อวัว; bovaro {AGR} ฝูงวัว; bovidaĵo {KUI} เนื้อลูกวัว; bovido ลูกวัว; bovino {AGR} [w] วัวตัวเมีย; Bovisto {AST} กลุ่มดาวคนเลี้ยงสัตว์ (บูเทส); virbovo {AGR} วัวตัวผู้; gruntbovo {AGR} {ZOO} จามรี @13-12-2026 14:09:58@
+braceleto [9] กำไล, สร้อยข้อมือ (หรือใช้ brakringo, ĉirkaŭmano) @13-12-2026 14:09:58@
+brako [4] 1. {ANA} แขน, 2. {ANA} ต้นแขน, 3. //(f)// แขน (ส่วนที่ยื่นออกจากสิ่งของ); brakingo {TEKS} สายบ่า; brakumi [w] //(tr)// กอด; antaŭbrako {ANA} แขนท่อนล่าง; ĉirkaŭbraki //(tr)// โอบกอด; duonbrakumi //(tr)// โอบด้วยแขนข้างเดียว; enbrakigi //(tr)// 1. กอด, 2. อุ้ม; subbrako รักแร้; brakenbrake คล้องแขนกัน @13-12-2026 14:09:58@
+branĉo {UL} [6] 1. {BOT} กิ่งไม้, 2. //(f)// สาขา, แขนง; branĉaĵo กองกิ่งไม้; branĉaro กิ่งก้าน; disbranĉiĝi //(ntr)// แตกกิ่งก้าน, แยกสาขา @13-12-2026 14:09:58@
+brando {UL} [9] {KUI} บรั่นดี, สุรากลั่น; juniperbrando {KUI} จิน; prunbrando {KUI} บรั่นดีพลัม; ĉerizbrando {KUI} บรั่นดีเชอร์รี่ @13-12-2026 14:09:58@
+brasiko [7] {BOT} ผักกะหล่ำ (สกุล Brassica); florbrasiko {BOT} กะหล่ำดอก; ĝardenbrasiko กะหล่ำปลี; burĝonbrasiko/bruselbrasiko {BOT} กะหล่ำดาว; krispa brasiko คะน้าใบหยิก (เคล); tigobrasiko {BOT} กะหล่ำปม; brasikrapo {BOT} //(evitinde)// = tigobrasiko; acida brasiko กะหล่ำปลีดอง (ซาวเออร์เคราต์) @13-12-2026 14:09:58@
+brava [8] 1. กล้าหาญ → kuraĝa, 2. ซื่อสัตย์, ภักดี, ขยัน; brave 1. อย่างกล้าหาญ, 2. ดีมาก!, ไชโย!; bravaĉa วางมาดกล้า, อวดเก่ง; braveco ความกล้าหาญ; bravulo ผู้กล้า; bravulino หญิงผู้กล้า @13-12-2026 14:09:58@
+bredi [9] {AGR} //(tr)// เพาะพันธุ์, เลี้ยง (สัตว์); bredado {AGR} การเพาะพันธุ์สัตว์; bredejo {AGR} ฟาร์มเพาะพันธุ์; bredisto {AGR} ผู้เพาะพันธุ์สัตว์ @13-12-2026 14:09:58@
+bremso [8] {AUT} {FER} {MAS} เบรก, เครื่องห้ามล้อ; bremsi //(tr)// 1. เบรก, ห้ามล้อ, 2. //(f)// ยับยั้ง, ชะลอ; bremsŝuo {MAS} ก้ามเบรก, ผ้าเบรก @13-12-2026 14:09:58@
+breto [7] 1. หิ้ง, ชั้น, 2. {KOMP} แถบ (เมนู เครื่องมือ); bretaro ชั้นวางของ; fenestrobreto {ARKI} ขอบหน้าต่าง; kontinentobreto/kontinentbreto {GEOL} ไหล่ทวีป; librobreto/librobretaro [w] ชั้นวางหนังสือ; neĝobreto/neĝbreto {SPO} สโนว์บอร์ด; rulbreto {SPO} สเก็ตบอร์ด; saltobreto 1. {SPO} กระดานกระโดด, 2. //(f)// ฐานสู่ความก้าวหน้า; surfobreto/surfbreto {SPO} กระดานโต้คลื่น @13-12-2026 14:09:58@
+brido [9] บังเหียน; bridi //(tr)// 1. ใส่บังเหียน, 2. ดึงบังเหียน, 3. //(f)// ควบคุม, ยับยั้ง; nebridebla ควบคุมไม่ได้; senbrida 1. ไม่มีบังเหียน, 2. //(f)// ไร้การควบคุม, ปล่อยตัว; senbridigi 1. ถอดบังเหียน, 2. ปล่อยบังเหียน, 3. //(f)// ปล่อยให้เป็นอิสระ @13-12-2026 14:09:58@
+briko [7] 1. {KON} อิฐ, 2. //(f)// องค์ประกอบพื้นฐาน, 3. //(f)// สิ่งที่เป็นก้อนสี่เหลี่ยม; briketo ก้อนอิฐเล็ก, ถ่านอัดแท่ง @13-12-2026 14:09:58@
+brili {UL} [4] //(ntr)// 1. ส่องแสง, เป็นประกาย, 2. //(f)// โดดเด่น; brilo [w] แสงเจิดจ้า, ประกาย; brila 1. ส่องแสง, เป็นมันวาว, 2. //(f)// โดดเด่น, ยอดเยี่ยม; brileto แสงริบหรี่; briligi ขัดให้เงา; malbrila/senbrila 1. ด้าน, ไม่เงา, 2. //(f)// จืดชืด, ไม่โดดเด่น; ekbrili วาบ; rebrili สะท้อนแสง; sunbrilo แสงแดด; trembrili //(ntr)// ระยิบระยับ @13-12-2026 14:09:58@
+brokanti [9] {EKON} //(x)// ซื้อขายของมือสอง; brokantaĵo {EKON} [w] ของมือสอง; brokantejo ร้านขายของมือสอง; brokantisto {EKON} พ่อค้าของมือสอง @13-12-2026 14:09:58@
+bronzo [9] {KEM} ทองสัมฤทธิ์, ทองบรอนซ์; bronza 1. ทำด้วยทองสัมฤทธิ์, 2. คล้ายทองสัมฤทธิ์; bronzi //(tr)// 1. เคลือบทองสัมฤทธิ์, 2. ทำให้เป็นสีบรอนซ์; bronzaĵo วัตถุทองสัมฤทธิ์ (มักเป็นงานศิลปะ) @13-12-2026 14:09:58@
+broso {UL} [6] แปรง; brosi [w] //(tr)// แปรง, ปัด; harbroso แปรงผม; dentbroso/dentobroso [w] แปรงสีฟัน; dratbroso แปรงลวด; lavbroso แปรงล้าง; viŝbroso แปรงถูพื้น @13-12-2026 14:09:58@
+broŝuro [8] {TIP} โบรชัวร์, หนังสือเล่มเล็ก ๆ; broŝuri {TIP} //(tr)// เย็บเป็นเล่มบาง @13-12-2026 14:09:58@
+brovo [8] {ANA} คิ้ว; kuntiri la brovojn/sulkigi la brovojn ขมวดคิ้ว @13-12-2026 14:09:58@
+brui {UL} [4] //(ntr)// 1. ส่งเสียงดัง, ส่งเสียงรบกวน, 2. โวยวาย, 3. //(f)// ทำให้เป็นข่าวครึกโครม; bruo [w] 1. เสียงดัง, เสียงรบกวน, 2. //(f)// ความโกลาหล; brua 1. เสียงดัง, อึกทึก, 2. //(f)// ครึกโครม; bruanto {FON} พยัญชนะเสียงอึง (เช่น s, ŝ, ĉ, f, ĥ, p, t, k); bruero {FON} = bruanto; ĉirkaŭbrui //(tr)// ส่งเสียงดังรอบ ๆ; fonbruo เสียงรบกวนพื้นหลัง; nazbrui พ่นลมจมูก @13-12-2026 14:09:58@
+bruli {UL} [3] //(ntr)// 1. ลุกไหม้, ไฟไหม้, 2. ลุกโชน (ให้ความร้อนและแสง), 3. ร้อนแสบ, 4. //(f)// รุ่มร้อน (อารมณ์); brulo การเผาไหม้; brula 1. ที่กำลังลุกไหม้, 2. ติดไฟได้; brulego ไฟไหม้ครั้งใหญ่; brulema ติดไฟง่าย; bruleti/subbruli คุกรุ่น; bruligi [w] //(tr)// 1. เผา, 2. ทำให้แผลไหม้; bruligaĵo เชื้อเพลิง; bruligebla ติดไฟได้; bruliĝema ติดไฟง่าย; brulilo {TEK} หัวเตา, หัวเผา; brulumo {MED} การอักเสบ; albruli {KUI} //(ntr)// ไหม้ติดก้นหม้อ; ĉirkaŭbruli //(ntr)// ไหม้รอบ ๆ; ekbruligi จุดไฟ; forbruli/elbruli/disbruli ไหม้หมด; bruldifekti //(tr)// ทำให้ไหม้เสียหาย; brulimuna/brulrezista ทนไฟ; sunbrulumo/sunbrulo ผิวไหม้แดด @13-12-2026 14:09:58@
+bruna [5] สีน้ำตาล; brunulo 1. คนผมสีน้ำตาล, 2. คนผิวคล้ำ; brunulino 1. หญิงผมสีน้ำตาล, 2. หญิงผิวคล้ำ; sunbruno ผิวแทน (จากแดด); sunbrunigi //(tr)// อาบแดดให้ผิวแทน; sunbruniĝi ผิวกลายเป็นสีแทน @13-12-2026 14:09:58@
+brusto {UL} [5] {ANA} 1. หน้าอก, ทรวงอก, 2. เต้านม → sino; brustaĵo {KUI} เนื้อส่วนอก; ĉebrustaĵo/ĉebrusto {TEKS} เสื้อส่วนอก, เสื้อรัดอก; surbrustaĵo/surbrusto 1. ผ้าคลุมอก, 2. {BIB} ทับทรวง (ของมหาปุโรหิตยิว) @13-12-2026 14:09:58@
+bruto {UL} [9] 1. {AGR} ปศุสัตว์, สัตว์จตุบาท (เช่น วัว ม้า หมู แกะ), 2. //(f)// คนป่าเถื่อน; bruta 1. เกี่ยวกับปศุสัตว์, 2. //(f)// โหดร้าย, หยาบคาย; brutaro {AGR} ฝูงปศุสัตว์; brutigi ทำให้ป่าเถื่อน; kornbruto {AGR} สัตว์มีเขา @13-12-2026 14:09:58@
+bubo [8] 1. เด็กซน, 2. แจ็ก (ไพ่) = fanto; bubino เด็กหญิงซน; bubaĉo เด็กเกเร; bubaĵo การกระทำซุกซน; stratbubo เด็กเร่ร่อนข้างถนน @13-12-2026 14:09:58@
+buĉi [9] //(tr)// 1. ฆ่า (สัตว์ เพื่อเป็นอาหารหรือบูชายัญ), 2. //(f)// ฆ่าอย่างโหดเหี้ยม; buĉado 1. การฆ่าสัตว์, 2. การสังหารหมู่; buĉejo [w] 1. โรงฆ่าสัตว์, 2. //(f)// ลานสังหาร; buĉisto คนฆ่าสัตว์, คนขายเนื้อ; amasbuĉi สังหารหมู่ @13-12-2026 14:09:58@
+budo [8] {ARKI} ซุ้มเล็ก ๆ, เพิง, แผงขายของ; balotbudo {POL} คูหาเลือกตั้ง; muzikbudo {ARKI} {MUZ} ศาลาดนตรี; provbudo {TEKS} ห้องลองเสื้อ; telefonbudo {TEL} ตู้โทรศัพท์; vendobudo แผงขายของ @13-12-2026 14:09:58@
+bufedo [x] 1. โต๊ะหรือตู้วางอาหาร (บุฟเฟ่ต์), 2. อาหารบุฟเฟ่ต์, 3. = bufedejo; bufeda แบบบุฟเฟ่ต์; bufedejo {KUI} ห้องอาหารบุฟเฟ่ต์ @13-12-2026 14:09:58@
+bufo [x] {ZOO} คางคก @13-12-2026 14:09:58@
+buĝeto [9] 1. {EKON} งบประมาณ (ประมาณการรายรับรายจ่าย), 2. เงินทุน, งบ (สำหรับเรื่องใด), 3. {EKON} ยอดรายรับรายจ่ายรวม = budĝeto; buĝeta เกี่ยวกับงบประมาณ; buĝeti {EKON} //(tr)// ตั้งงบประมาณ @13-12-2026 14:09:58@
+bukedo [9] 1. ช่อดอกไม้, 2. //(f)// ชุดสิ่งสวยงาม @13-12-2026 14:09:58@
+buko [9] {TEKS} หัวเข็มขัด; buki //(tr)// รัดด้วยหัวเข็มขัด; kunbuki รัดเข้าด้วยกัน; malbuki/disbuki ปลดหัวเข็มขัด; bukdorno/bukpinglo {TEKS} เข็มหัวเข็มขัด @13-12-2026 14:09:58@
+bulbo [9] 1. {BOT} หัว (พืช เช่น หัวหอม), 2. {KUI} หัวหอม, 3. //(f)// สิ่งรูปทรงหัวหอม @13-12-2026 14:09:58@
 bulko [9] ขนมปังก้อนเล็ก ๆ; ringbulko โดนัท @14-08-2025 16:31:30@
-bulo [7] ก้อน, บอลล์
+bulo [7] ก้อน (กลม); buleto 1. ก้อนเล็ก, 2. {KUI} ลูกชิ้น, ก้อนแป้งต้ม; buligi ปั้นเป็นก้อน, ขยำ; buliĝi/kunbuliĝi //(ntr)// จับตัวเป็นก้อน, ขดตัว; fadenbulo ม้วนด้าย, กลุ่มไหมพรม; harbulo มวยผม; karbobuleto ถ่านอัดก้อน; pastobulo {KUI} ก้อนแป้ง, เกี๊ยว; terbulo ก้อนดิน @13-12-2026 14:09:58@
 bulteno [9] วารสาร (สิ่งพิมพ์ประชาสัมพันธ์องค์กร), จดหมายข่าว @16-02-2025 09:40:35@
-bulvardo [8] ถนนกว้างในเมืองที่มีต้นไม้สองข้างทาง
-burĝo [7] ชาวเมือง, ชนชั้นกลาง
-burĝono [9] ตูมดอก
-buŝo {UL} [3] ปาก
-buso [x] = aŭtobuso [w] รถบัส, รถเมล์
-butero {UL} [5] เนยอ่อน → fromaĝo; buterumi [w] ทาเนย
-butiko [8] ร้านขายของฉ่ำ; butikumi [w] ซื้อของ
-butono {UL} [6] กระดุม, ปุ่ม
+bulvardo [8] {TRA} 1. ทางเดินเล่นรอบเมือง, 2. ถนนกว้างในเมืองที่มีต้นไม้สองข้างทาง; bulvarda เกี่ยวกับถนนใหญ่, สำหรับคนทั่วไป; bulvardismo {POL} ข่าวแท็บลอยด์, หนังสือพิมพ์ไม่จริงจัง @13-12-2026 14:09:58@
+burĝo [7] 1. ชาวเมือง, พลเมือง, 2. ชนชั้นกลาง, 3. นายทุน, 4. คนหัวเก่า (ไม่ต้องการเปลี่ยนแปลงสังคม) @13-12-2026 14:09:58@
+burĝono [9] 1. {BOT} ตาดอก, ตาใบ, ดอกตูม, 2. //(f)// สิ่งที่เพิ่งเริ่มต้น; burĝoni //(ntr)// 1. แตกตา, ผลิ, 2. //(f)// เริ่มรุ่งเรือง @13-12-2026 14:09:58@
+buŝo {UL} [3] 1. {ANA} ปาก (ช่องปาก), 2. ปาก (ระหว่างริมฝีปาก), 3. ปาก (อวัยวะพูด), 4. //(f)// ปากทาง, ช่องเปิด; buŝa 1. เกี่ยวกับปาก, 2. ด้วยวาจา, 3. {FON} (เสียง) ช่องปาก; buŝe ด้วยปาก, ด้วยวาจา; buŝego {ZOO} ปากสัตว์ใหญ่; buŝumo ตะกร้อครอบปาก; enbuŝaĵo เหล็กบังเหียน (ในปากม้า); elbuŝigi //(tr)// //(f)// พูดออกมา; enbuŝigi //(tr)// ใส่ปาก; novbuŝuloj {ZOO} สัตว์กลุ่มดิวเทอโรสโตม; plenbuŝa {KUI} (รส) เข้มข้น, กลมกล่อม; plenbuŝe เต็มปาก; plenbuŝo //(evitinde)// = buŝpleno; postbuŝo {ANA} ช่องปากส่วนหลัง; prabuŝuloj {ZOO} สัตว์กลุ่มโพรโทสโตม; rondbuŝuloj {ZOO} ปลาปากกลม; unubuŝaĵo {KUI} อาหารคำเดียว (คานาเป้) @13-12-2026 14:09:58@
+buso [x] 1. {AUT} = aŭtobuso [w] รถบัส, รถเมล์, 2. {KOMP} บัส (ทางส่งข้อมูล); busi //(ntr)// นั่งรถบัส; trolebuso {AUT} รถโดยสารไฟฟ้า (ทรอลลีย์บัส) @13-12-2026 14:09:58@
+butero {UL} [5] {KUI} 1. เนย, 2. เนยพืช → margarino, fromaĝo; buterigi ปั่นเนย; buterujo ภาชนะใส่เนย; buterumi [w] ทาเนย @13-12-2026 14:09:58@
+butiko [8] {EKON} ร้านค้า, ร้านขายของชำ; butikisto {EKON} เจ้าของร้าน; butikumi [w] เดินซื้อของ, ช้อปปิ้ง; retbutiko {EKON} {KOMP} ร้านค้าออนไลน์ @13-12-2026 14:09:58@
+butono {UL} [6] ปุ่ม, a) {TEKS} กระดุม, b) {TEK} {ELE} {KOMP} ปุ่มกด, c) {KOMP} ปุ่มบนหน้าจอ, d) {BOT} ดอกตูม = florbutono; butonumi/butoni //(tr)// ติดกระดุม; malbutonumi/disbutonumi/malbutoni //(tr)// ปลดกระดุม; florbutono {BOT} ดอกตูม; ĝubutono/plezurbutono = klitoro; prembutono 1. {TEKS} กระดุมแป๊ก, 2. {TEK} ปุ่มกด; ekrana butono {KOMP} ปุ่มบนหน้าจอ @13-12-2026 14:09:58@
 <!-- C -->
 cedi [8] 1. //(ntr)// ยอม, ไม่ขัดขวาง, ไม่ต่อต้าน, 2. //(tr)// สละสิทธิ์; cedo การยอม, การไม่ขัดขวาง, การไม่ต่อต้าน, การสละสิทธิ์; cedaĵo สิ่งที่สละให้, สิ่งที่ยกให้; cedema ไม่ชอบขัดขวาง, ไม่ชอบต่อต้าน, เลยตามเลย, ยอมคน; cedemo ความยอมคน, ความไม่ชอบขัด, ความไม่ชอบการต่อต้าน, การยอมคน; cedigi ทำให้ยอม, ทำให้ไม่ขัดขวาง, ทำให้ไม่ต่อต้าน, ทำให้สละ; forcedi //(tr)// สละทุกอย่าง, สละสิทธิ์ทั้งหมด; malcedi ขัดขวาง, ต่อต้าน; malcedema ชอบขัดขวาง, ชอบต่อต้าน, หัวแข็ง; senceda ปราศจากการยอม; transcedi //(tr)// สละ, มอบ @30-07-2026 20:30:31@
 celi //(tr)// 1. เล็งเป้า, เล็ง, 2. //(f)// ตั้งเป้าหมาย; cele อย่างมีวัตถุประสงค์, อย่างมีเป้าหมาย; cele al //(prepoziciaĵo)// เพื่อให้เป็น(ไปตามเป้าหมาย), เพื่อ; celo {UL} [4] เป้าหมาย, วัตถุประสงค์; cela เกี่ยวกับเป้าหมาย; celado ความพยายามไปสู่เป้าหมาย; celilo อุปกรณ์เล็งเป้า; laŭcela ตามเป้าหมาย, ตามวัตถุประสงค์; memcela ที่มีตัวเองเป็นเป้าหมาย; sencela ไร้เป้าหมาย; sencelumi //(ntr)// กระทำอย่างไร้เป้าหมาย; tiucela ตามเป้าหมาย; vivcelo เป้าหมายของชีวิต @31-07-2026 21:39:35@
@@ -409,211 +408,211 @@ colo [x] นิ้ว (มาตราวัด) → futo @20-09-2026 10:47:45@
 ĉokolado [7] {KUI} ช็อกโกแลต; trinkĉokolado ช็อกโกแลตร้อน @13-10-2026 12:10:01@
 ĉu {UL} [1] //(konjunkcio)// ไหม, ใช่หรือไม่, หรือเปล่า; ĉu ... ĉu ... ไม่ว่าจะ...หรือ...; ĉu ne? ใช่ไหม; ĉu vere? จริงหรือ, จริงหรือนี่ @13-10-2026 12:10:52@
 <!-- D -->
-da {UL} [1] //(prep)// ของ (ใช้กับจำนวนหรือปริมาณ ซึ่งคำที่แสดงจำนวนจะอยู่อยู่ข้างหน้า) //ĉi tie troviĝas multe da homoj ที่นี่มีคนมาก//, //glaso da akvo [w] น้ำหนึ่งแก้ว//
-daktilo [9] อินทผลัม
-damaĝi [x] //(tr)// ส่งผลกระทบ, ทำให้เสียหาย
-danci {UL} [6] //(ntr)// เต้นรำ; dancisto [w] นักเต้น
-dando [9] ผู้ชายที่สนใจการแต่งกาย
-danĝero {UL} [5] อันตราย
+da {UL} [1] //(prep)// 1. บุพบทแสดงภาชนะกับสิ่งที่บรรจุ, a) ภาชนะกับสิ่งที่อยู่ข้างใน, b) โครงสร้างหรือรูปทรงกับวัสดุ, กลุ่ม, 2. ของ (ใช้กับจำนวนหรือปริมาณ ซึ่งคำที่แสดงจำนวนจะอยู่ข้างหน้า), a) หลังคำบอกหน่วยวัด, b) หลังคำบอกจำนวน //ĉi tie troviĝas multe da homoj ที่นี่มีคนมาก//, //glaso da akvo [w] น้ำหนึ่งแก้ว// @13-12-2026 13:39:50@
+daktilo [9] {KUI} อินทผลัม; daktilarbo/daktilujo/daktilpalmo {BOT} ต้นอินทผลัม @13-12-2026 13:39:50@
+damaĝi [x] //(tr)// ส่งผลกระทบ, ทำให้เสียหาย (ควรใช้ malutili, difekti มากกว่า); damaĝo ความเสียหาย @13-12-2026 13:39:50@
+danci {UL} [6] {MUZ} //(ntr)// เต้นรำ; danco {MUZ} การเต้นรำ, ท่าเต้น; dancado {MUZ} การเต้นรำ; dancejo {MUZ} ห้องเต้นรำ, ดิสโก้เธค; dancisto {MUZ} [w] นักเต้น; dancistino {MUZ} นักเต้นหญิง; fordanci 1. เต้นออกไป, 2. //(f)// ใช้เวลาไปกับการเต้นรำสนุกสนาน; klakdanco {MUZ} แท็ปแดนซ์; ŝnurdancisto นักไต่ลวด @13-12-2026 13:39:50@
+dando [9] ผู้ชายที่สนใจการแต่งกาย, คนเจ้าสำอาง; dande (แต่งตัว) อย่างทันสมัย, หรูหรา; dandi //(ntr)// ทำตัวเจ้าสำอาง @13-12-2026 13:39:50@
+danĝero {UL} [5] อันตราย; danĝera อันตราย, เสี่ยง; danĝeri //(ntr)// เป็นอันตราย; eksterdanĝera พ้นอันตราย, ปลอดภัย; endanĝerigi ทำให้ตกอยู่ในอันตราย; sendanĝera 1. ไม่เป็นอันตราย, 2. //(arkaismo)// ปลอดภัย; sendanĝerigi ทำให้หมดอันตราย; sendanĝereco/sendanĝero ความปลอดภัย; okazo de danĝero/okaze de danĝero กรณีฉุกเฉิน @13-12-2026 13:39:50@
 danki {UL} [3] //(x)// ขอบคุณ; dankon ขอบคุณ; dankemo [w] กตัญญู, รู้คุณ; maldankema [w] อกตัญญู; ne dankinde!/nedankinde! ไม่เป็นไร, ด้วยความยินดี @20-07-2024 12:01:41@
-dato [7] วันที่, วันเดือนปี; dati [w] //(tr)// ลงวันที่; ĝisdatigita [w] ทำให้เป็นปัจจุบัน, อัปเดท
-daŭri {UL} [7] //(ntr)// ต่อเนื่อง; daŭro [4] ระยะเวลาที่ดำเนินไป; daŭrigi [w] ทำต่อ, ต่อ
-de [1] //(prep)// ของ, จาก, แห่ง
-deca [9] เหมาะสม, ถูกต้อง → taŭga
-Decembro [5] เดือนธันวาคม
-decidi {UL} [5] //(tr)// ตัดสินใจ; decido [w] การตัดสินใจ
-deĉifri [x] //(tr)// ถอดรหัส, ถอดตัวอักษรโบราณ = malĉifri
-dediĉi [8] //(tr)// อุทิศ, ทุ่มเท; sindediĉo [w] การอุทิศตัวเอง
-defendi {UL} [6] //(tr)// ป้องกัน, ปกป้อง
-deficito [8] {EKON} การขาดดุล
-definitiva [x] เปลี่ยนแปลงไม่ได้อีก
-degeli [8] //(ntr)// ละลาย (น้ำแข็ง)
-deĵori [9] //(ntr)// ปฏิบัติหน้าที่ตามเวลาที่กำหนด
-dek {UL} [1] สิบ; deka [w] ลำดับที่สิบ
-deklami [x] //(tr)// อ่าน (บทกวี)
-deklaracio [x] คำประกาศ, แถลงการณ์ = deklaro
-deklari [8] //(tr)// กล่าว, ประกาศ; deklaro [w] คำประกาศ
-deklivo [7] ลาดเอียง, สโลป
-dekoracio [8] เครื่องตกแต่ง, ของตกแต่ง
-dekstra {UL} [3] ขวา; maldekstra [w] ซ้าย; maldekstrulo {POL} ผู้นิยมฝ่ายซ้าย
-delegi [8] //(tr)// ส่ง…ไปเป็นผู้แทน/ตัวแทน; delegito [w] ผู้แทน, ตัวแทน
-delikata [6] อ่อนไหว, บอบบาง
-deliri [9] //(ntr)// เพ้อ
-demandi {UL} [2] //(tr)// ถาม; demando [w] คำถาม; demandanto [w] คนถาม; pridemandi [w] สอบถาม
-densa {UL} [6] หนา, แน่น; maldensa [w] บาง, ไม่หนาแน่น
-dento {UL} [4] ฟัน; dentego {ZOO} งา; dentisto [w] ทันตแพทย์; dentobroso [w] แปรงสีฟัน; dentodoloro [w] อาการปวดฟัน; dentokapti [w] คาบ; dentokarno [w] เหงือก; dentopasto [w] ยาสีฟัน
+dato [7] {KAL} วันที่, วันเดือนปี; dati [w] //(tr)// ลงวันที่; datiĝi มีมาตั้งแต่ (วันที่); datumi 1. {ARKE} กำหนดอายุ, 2. //(evitinde)// = datiĝi; datumo การกำหนดอายุ, a) {ARKE} {PAL} การหาอายุ (ฟอสซิล); antaŭdate ก่อนกำหนด; ĝisdata ทันสมัย, เป็นปัจจุบัน; ĝisdatigi //(tr)// ทำให้เป็นปัจจุบัน, อัปเดต; ĝisdatigita [w] ที่ทำให้เป็นปัจจุบันแล้ว, อัปเดตแล้ว; freŝdata ล่าสุด, เมื่อเร็ว ๆ นี้; limdato กำหนดเส้นตาย; pagdato วันครบกำหนดชำระ; vivdatoj {GEN} วันเกิดและวันตาย; fiksita dato/rendevua dato วันนัด @13-12-2026 13:39:50@
+daŭri {UL} [7] //(ntr)// 1. ใช้เวลา, ดำเนินไป, 2. คงอยู่นาน, 3. ต่อเนื่อง, ไม่หยุด; daŭra 1. ต่อเนื่อง, ยั่งยืน, 2. {FON} (เสียง) ที่ลากยาวได้; daŭre 1. อย่างต่อเนื่อง, 2. เป็นเวลานาน, อยู่เรื่อย ๆ; daŭro [4] ระยะเวลาที่ดำเนินไป; daŭreco ความคงทน; daŭrigi [w] //(tr)// 1. ทำให้คงอยู่, 2. ทำต่อ, ต่อ; daŭriginda ควรทำต่อ; daŭrigo ตอนต่อ, ภาคต่อ; daŭrige อย่างต่อเนื่อง; maldaŭra/nedaŭra/sendaŭra ชั่วคราว, ไม่ยั่งยืน; pludaŭri //(ntr)// ดำเนินต่อไป; en palpebruma daŭro //(frazaĵo)// ในพริบตา; longdaŭra/longedaŭra ยาวนาน; vivdaŭro {GEN} อายุขัย; daŭripova ทนทาน, ยั่งยืน @13-12-2026 13:39:50@
+de [1] //(prep)// 1. จาก (จุดเริ่มต้นการเคลื่อนที่), 2. จาก (ที่มา, ต้นกำเนิด), 3. เพราะ, ด้วย (สาเหตุ), 4. โดย (ผู้กระทำ), 5. (บอกกรรมของคำนามที่แสดงการกระทำ), 6. ตั้งแต่ (เวลา), 7. ของ, แห่ง (ความเป็นเจ้าของ), 8. (บอกลักษณะ), 9. (บอกส่วนประกอบหรือขนาด), 10. (ความสัมพันธ์ทางไวยากรณ์ที่ความหมายไม่ชัด); disde //(prep)// 1. แยกจาก, 2. = de 1, 3. = de 2; ekde //(prep)// 1. ตั้งแต่, 2. //(malofte)// เริ่มจาก (สถานที่), 3. เริ่มจาก (ระดับ); elde //(malofte)// 1. = de 1, 2. = de 2; jam de ตั้งแต่; tuj de ตั้งแต่ (แรกเริ่ม); deigi //(tr)// แยกออก; deiĝi //(ntr)// หลุดออก, แยกออก; de- //(pre)// 1. (ร่วมกับกริยา) a) เอาออก, b) ออกห่าง, ลงมา, c) ทำห่าง ๆ, d) กันไว้ห่าง ๆ, 2. (ร่วมกับคำนาม) @13-12-2026 13:39:50@
+deci [9] //(ntr)// 1. เหมาะสม, ถูกกาลเทศะ, 2. สมควรได้รับ, 3. //(evitinde)// เหมาะ = konveni; deca 1. เหมาะสม, ถูกต้อง, 2. สมควร → taŭga; dece อย่างเหมาะสม; deco/dececo ความเหมาะสม, ความถูกกาลเทศะ; maldeca ไม่เหมาะสม, ไม่สุภาพ @13-12-2026 13:39:50@
+Decembro [5] {KAL} เดือนธันวาคม; decembra ในเดือนธันวาคม, เกี่ยวกับเดือนธันวาคม @13-12-2026 13:39:50@
+decidi {UL} [5] //(tr)// ตัดสินใจ, a) ตัดสินใจทำ, b) ตัดสิน (ปัญหา, คดี), c) ตัดสินใจ; decido [w] การตัดสินใจ, คำตัดสิน; decida 1. เด็ดขาด, 2. ชี้ขาด; decidema เด็ดเดี่ยว, ตัดสินใจง่าย; decidigi 1. ทำให้ (ใคร) ตัดสินใจ, 2. //(evitinde)// ทำให้ (เรื่อง) ได้รับการตัดสิน; decidiĝi 1. ตัดสินใจได้, 2. ได้รับการตัดสิน; antaŭdecidi 1. ตัดสินล่วงหน้า, 2. {SPO} ตัดสินใจไว้สำหรับอนาคต; findecide เป็นที่สุด, ชี้ขาด; fordecidi //(tr)// ยกเลิกการตัดสินใจ; propradecide ตามความคิดของตนเอง; sendecida/nedecidema ลังเล, ตัดสินใจไม่ได้ @13-12-2026 13:39:50@
+deĉifri [x] //(tr)// 1. {MIL} {TEL} {KOMP} ถอดรหัส = malĉifri, 2. อ่านลายมือหรือตัวอักษร (โบราณ) ที่อ่านยาก @13-12-2026 13:39:50@
+dediĉi [8] //(tr)// 1. อุทิศ, ทุ่มเท, 2. อุทิศ (ผลงาน) ให้, 3. //(evitinde)// เขียนคำอุทิศ; dediĉo 1. การอุทิศ, 2. คำอุทิศ (ในหนังสือ), 3. //(evitinde)// ข้อความที่เขียนมอบให้; sindediĉo [w] การอุทิศตัวเอง @13-12-2026 13:39:50@
+defendi {UL} [6] //(tr)// ป้องกัน, ปกป้อง, a) {MIL} ป้องกันการโจมตี, b) {JUR} แก้ต่าง, c) สนับสนุน, พูดปกป้อง; defendo การป้องกัน, การแก้ต่าง; defendaĵo {MIL} สิ่งป้องกัน, ป้อมปราการ; ĉirkaŭdefendi //(tr)// ป้องกันรอบด้าน; sendefenda ไม่มีทางสู้, ไร้การปกป้อง; sindefendo การป้องกันตัว @13-12-2026 13:39:50@
+deficito [8] {EKON} การขาดดุล; deficita ขาดดุล @13-12-2026 13:39:50@
+definitiva [x] เปลี่ยนแปลงไม่ได้อีก, เด็ดขาด, ถาวร; definitivo/definitiveco ความเด็ดขาด, ความเป็นที่สุด; definitivigi //(tr)// ทำให้เป็นที่สุด, ยืนยัน @13-12-2026 13:39:50@
+degeli [8] //(ntr)// 1. ละลาย (น้ำแข็ง หิมะ), 2. //(f)// ค่อย ๆ หายไป, ละลายหายไป; degelo {MET} ช่วงหิมะละลาย; degeligi ทำให้ละลาย @13-12-2026 13:39:50@
+deĵori [9] //(ntr)// ปฏิบัติหน้าที่ตามเวลาที่กำหนด, เข้าเวร; deĵoro การเข้าเวร, หน้าที่ตามเวลา @13-12-2026 13:39:50@
+dek {UL} [1] สิบ; deka [w] ลำดับที่สิบ; deke ประการที่สิบ; dekono หนึ่งในสิบ; dekonaĵo/dekonimposto {EKON} ภาษีหนึ่งในสิบ, a) {BIB} ภาษีถวายวิหาร, b) {KRI} ภาษีบำรุงศาสนจักร; dekuma 1. {MAT} {KOMP} ฐานสิบ, 2. {SCI} ระบบเมตริก (ทศนิยม); dekumi {MIL} ลงโทษโดยประหารหนึ่งในสิบ; jardeko {KAL} ทศวรรษ; tagdeko ช่วงสิบวัน @13-12-2026 13:39:50@
+deklami [x] 1. //(tr)// {POE} อ่าน (บทกวี) อย่างมีศิลปะ, ท่อง, 2. พูดอย่างเร่าร้อน; deklamaĵo บทสำหรับท่อง; deklamisto {POE} ผู้อ่านบทกวี (อาชีพ); ekspondeklami {EKON} ร้องเรียกขายของ @13-12-2026 13:39:50@
+deklaracio [x] {ESP} คำประกาศ, แถลงการณ์ = deklaro @13-12-2026 13:39:50@
+deklari [8] //(tr)// กล่าว, ประกาศ, แถลง; deklaro [w] 1. คำประกาศ, 2. {KOMP} การประกาศ (ตัวแปร ในภาษาโปรแกรม); amdeklaro การบอกรัก; militdeklaro {MIL} การประกาศสงคราม @13-12-2026 13:39:50@
+deklivo [7] ลาดเอียง, สโลป; dekliva เอียง, ลาด; deklivi ลาดขึ้น, ลาดลง @13-12-2026 13:39:50@
+dekoracio [8] 1. เครื่องตกแต่ง, ของตกแต่ง, การตกแต่ง, 2. {KIN} {TEA} ฉาก (ละคร ภาพยนตร์), 3. เครื่องราชอิสริยาภรณ์; dekoro = dekoracio; dekoracii/dekori //(tr)// ตกแต่ง; dekoraciaĵo/dekoraĵo ของตกแต่ง; dekoraciisto/dekoristo {ARKI} มัณฑนากร @13-12-2026 13:39:50@
+dekstra {UL} [3] 1. ขวา, 2. {POL} (พรรค) ฝ่ายขวา, อนุรักษ์นิยม; dekstre {POL} ทางขวา; dekstro 1. ด้านขวา, 2. {POL} ฝ่ายขวา; dekstrano {POL} //(arkaismo)// = dekstrulo 2; dekstrismo {POL} ลัทธิฝ่ายขวา; dekstrulo 1. คนถนัดขวา, 2. {POL} ผู้นิยมฝ่ายขวา; ambaŭdekstra ถนัดทั้งสองมือ; maldekstra [w] 1. ซ้าย, 2. {POL} (พรรค) ฝ่ายซ้าย; maldekstre ทางซ้าย; maldekstro 1. ด้านซ้าย, 2. {POL} ฝ่ายซ้าย; maldekstrismo {POL} ลัทธิฝ่ายซ้าย; maldekstrulo 1. คนถนัดซ้าย, 2. {POL} ผู้นิยมฝ่ายซ้าย; dekstruma 1. ไปทางขวา, 2. {SCI} ตามเข็มนาฬิกา, 3. {MAT} (ระบบพิกัด) มีทิศทางบวก; maldekstruma 1. ไปทางซ้าย, 2. {SCI} ทวนเข็มนาฬิกา, 3. {MAT} (ระบบพิกัด) มีทิศทางลบ; dekstre de //(prepoziciaĵo)// ทางขวาของ; maldekstre de //(prepoziciaĵo)// ทางซ้ายของ @13-12-2026 13:39:50@
+delegi [8] //(tr)// ส่ง…ไปเป็นผู้แทน/ตัวแทน; delegato //(arkaismo)// = delegito; delegito [w] ผู้แทน, ตัวแทน; delegitaro คณะผู้แทน; Delegitaro {ESP} เครือข่ายผู้แทนของ UEA @13-12-2026 13:39:50@
+delikata [6] 1. อ่อนละมุน, a) ประณีต, b) เปราะบาง, บอบบาง, c) //(f)// ละเอียดอ่อน (เรื่องที่ต้องระวัง), 2. อ่อนไหว, a) รู้กาลเทศะ, ระมัดระวัง, b) จู้จี้, เลือกมาก; delikate 1. อย่างนุ่มนวล, 2. อย่างละเอียดอ่อน, 3. อย่างรู้กาลเทศะ, 4. อย่างหรูหรา; delikataĵo ของประณีต, ของบอบบาง; maldelikata 1. หยาบ, a) หยาบ, ไม่ประณีต, b) แข็งแรง, ทนทาน, 2. ไม่ละเอียดอ่อน, a) ไม่รู้กาลเทศะ; maldelikate อย่างหยาบ ๆ; maldelikatulo คนหยาบ @13-12-2026 13:39:50@
+deliri [9] //(ntr)// 1. {MED} เพ้อ (เพราะไข้), 2. //(f)// ดีใจจนเนื้อเต้น, 3. //(f)// พูดเพ้อเจ้อ; deliro อาการเพ้อ; deliraĵo คำเพ้อเจ้อ @13-12-2026 13:39:50@
+demandi {UL} [2] //(tr)// ถาม; demanda เป็นคำถาม; demando [w] 1. คำถาม, 2. ปัญหา, ประเด็น; demandaro แบบสอบถาม; demandilo 1. แบบฟอร์มคำถาม, 2. {GRA} คำแสดงคำถาม; demandanto [w] คนถาม; pridemandi [w] //(tr)// สอบถาม, สอบสวน; sin demandi สงสัย, ถามตัวเอง; demandosigno {TIP} {GRA} เครื่องหมายคำถาม @13-12-2026 13:39:50@
+densa {UL} [6] 1. หนา, แน่น, หนาแน่น, 2. {MAT} หนาแน่น (เซตในปริภูมิเชิงทอพอโลยี); dense อย่างหนาแน่น; denso 1. ความหนาแน่น, 2. {FIZ} ความหนาแน่นมวล, 3. {FIZ} ความหนาแน่นสัมพัทธ์; densaĵo 1. {HOR} พุ่มไม้หนา, 2. ก้อน, มวลแน่น; denseco 1. ความหนาแน่น, 2. {FIZ} = denso 2; densejo {HOR} พุ่มไม้รก; densigi //(tr)// 1. ทำให้หนาแน่น, 2. {KOMP} บีบอัด (ข้อมูล); densigita {KUI} เข้มข้น (อาหาร); densiĝi //(ntr)// หนาแน่นขึ้น; maldensa [w] บาง, ไม่หนาแน่น; maldensejo {HOR} ที่โล่งในป่า; maldensigi //(tr)// 1. ทำให้เบาบาง, 2. {KOMP} คลายการบีบอัด; maldensiĝi //(ntr)// เบาบางลง, กระจาย; probablodenso {MAT} ความหนาแน่นของความน่าจะเป็น @13-12-2026 13:39:50@
+dento {UL} [4] 1. {ANA} ฟัน, 2. //(f)// ฟัน (ของเฟือง หวี เลื่อย); denta 1. {ANA} {FON} เกี่ยวกับฟัน, 2. มีฟัน; dentaro {ANA} ชุดฟัน; dentego {ZOO} งา, เขี้ยว; dentigi/denti //(tr)// ทำเป็นหยัก; dentingo {ANA} เบ้าฟัน; dentisto/dentkuracisto {MED} [w] ทันตแพทย์; denta konsonanto {FON} พยัญชนะเสียงฟัน; lang-denta konsonanto {FON} พยัญชนะลิ้น-ฟัน; bludento {KOMP} บลูทูธ; kojnodento/kojna dento {ANA} ฟันเขี้ยว; laktodento {ANA} ฟันน้ำนม; mueldento/muela dento {ANA} ฟันกราม; saĝodento {ANA} ฟันคุด; sendentulo //(arkaismo)// {ZOO} สัตว์ไร้ฟัน; tranĉodento/tranĉa dento {ANA} ฟันตัด, ฟันหน้า; tridento ตรีศูล, สามง่าม; dentopikilo/dentpikilo ไม้จิ้มฟัน; dentostango เฟืองสะพาน; dentobroso [w] แปรงสีฟัน; dentodoloro [w] อาการปวดฟัน; dentokapti [w] คาบ; dentokarno [w] เหงือก; dentopasto [w] ยาสีฟัน @13-12-2026 13:39:50@
 denunci [9] //(tr)// แจ้งความ, ร้องเรียน; denuncanto ผู้แจ้งความ, ผู้ร้องเรียน, คนร้องเรียน; denunco การแจ้งความ, การร้องเรียน @01-01-2023-w@ @18-05-2025 10:24:43@
-dependi [8] (de) ขึ้นอยู่กับ → pendi
-deponi [9] //(tr)// ฝาก (เงิน); maldeponi [w] ถอน
-deputi [9] //(tr)// แต่งตั้งผู้แทนเข้าสภา; deputito [w] สมาชิกสภาผู้แทนราษฎร
-des [7] ยิ่ง... (มักใช้คู่กับ ju) → ju
-desegni [6] //(tr)// วาด; desegnaĵo [w] รูปวาด
-deserto [8] ของหวาน (หลังของคาว)
-destino [8] โชคชะตา, จุดหมาย; destini [w] //(tr)// กำหนดโชคชะตา, ตั้งใจจะมอบ, จัดไว้เพื่อ
-detala [8] ละเอียด; detalo [w] รายละเอียด; detalema [w] จู้จี้; detalisto [w] ผู้ขายปลีก
-determini [9] //(tr)// กะ, คะเน, พิจารณา
-detrui {UL} [7] //(tr)// ทำลาย
-devi {UL} [2] //(tr)// ต้อง; devo [w] หน้าที่; deviga [w] บังคับ; devigi [w] บังคับ; devontigi [9] สั่งให้ทำหรือปฏิบัติ
-dezerto {UL} [7] ทะเลทราย
-deziri {UL} [2] //(tr)// ปรารถนา; deziro [w] ความปรารถนา
-diablo [8] ปีศาจ
-dialogo [9] บทพูด, บทสนทนาเดี่ยว
-diamanto [x] เพชร
-dianto [9] ดอกคาร์เนชัน
-dieto [9] ไดเอท, คุมน้ำหนัก
-difekti [7] //(tr)// ทำให้...เสียหาย
-diferenci [6] //(ntr)// แตกต่าง = malsama
-difini [7] //(tr)// จำกัดความ, ให้ความหมาย; difina {LIN} ชี้เฉพาะ: difina artikolo [w] คำนำหน้านามชี้เฉพาะ = la; difino [w] คำจำกัดความ, นิยามของคำ; nedifina [w] ไม่ชี้เฉพาะ
-digesti [9] //(tr)// ย่อย (อาหาร)
-digno [x] ศักดิ์ศรี, เกียรติ
-dika {UL} [4] อ้วน; dikulo [w] คนอ้วน; maldika [w] ผอม
-dikti [9] //(tr)// บอกให้จด
-diligenta {UL} [7] ขยัน; diligentulo [w] คนขยัน; maldiligenta [w] ขี้เกียจ
-dimanĉo {UL} [5] วันอาทิตย์
-dimensio [9] ขนาด (ความกว้าง, ความยาว, ความสูง, ความหนา, ความลึก), มิติ
-dio {UL} [4] พระเจ้า
-direkto [4] ทิศทาง; direkti [w] //(tr)// บังคับทิศทาง
-direktoro [7] ผู้อำนวยการ
-diri {UL} [2] //(tr)// บอก, พูด
+dependi [8] //(ntr)// (de) 1. ขึ้นอยู่กับ, อยู่ใต้อำนาจ, 2. ขึ้นอยู่กับ (เป็นผลจาก), 3. //(evitinde)// เป็นส่วนหนึ่งของ = aparteni → pendi; dependa 1. ขึ้นอยู่กับ, ไม่อิสระ, 2. {MAT} ไม่อิสระ (ตัวแปร); depende de/depende je //(prepoziciaĵo)// ขึ้นอยู่กับ, ตาม; nedependa 1. ไม่ขึ้นกับ, 2. {MAT} อิสระ (เหตุการณ์ ตัวแปรสุ่ม); sendependa อิสระ, เป็นเอกราช; sendepende, ĉu ไม่ว่า...หรือไม่; sendepende de/sendepende je //(prepoziciaĵo)// โดยไม่ขึ้นกับ; sendependeco {POL} เอกราช, ความเป็นอิสระ; sendependismo {POL} ลัทธิแบ่งแยกดินแดน; sendependisto {POL} ผู้เรียกร้องเอกราช; lineare dependa {MAT} ขึ้นต่อกันเชิงเส้น; lineare nedependa/lineare sendependa {MAT} อิสระเชิงเส้น @13-12-2026 13:39:50@
+deponi [9] //(tr)// 1. {EKON} ฝาก (เงิน ของมีค่า), 2. {GEOL} ทับถม, ตกตะกอน; deponaĵo 1. {EKON} เงินฝาก, ของฝาก, 2. {GEOL} ตะกอน; deponejo 1. {EKON} ที่รับฝาก, คลัง, 2. {GEOL} แหล่งแร่, 3. {TEK} ที่ทิ้งขยะ, 4. {EKON} บัญชีเงินฝาก; deponujo ภาชนะเก็บ; maldeponi {EKON} [w] ถอน; deponatesto {EKON} ใบรับฝาก @13-12-2026 13:39:50@
+deputi [9] {POL} //(tr)// แต่งตั้งผู้แทนเข้าสภา, เลือกผู้แทน; deputito {POL} [w] สมาชิกสภาผู้แทนราษฎร, ส.ส.; deputitaro {POL} คณะผู้แทน, สภาผู้แทน @13-12-2026 13:39:50@
+des [7] //(kon)// 1. ยิ่ง... (ใช้คู่กับ ju: ju pli..., des pli...), 2. ยิ่ง...ขึ้นไปอีก → ju @13-12-2026 13:39:50@
+desegni [6] //(tr)// 1. วาด, a) {BELA} วาดเส้น, ร่างภาพ, b) {TEK} เขียนแบบ, 2. //(f)// บรรยายลักษณะ; desegno 1. การวาด, ลวดลาย, 2. = desegnaĵo; desegnado การวาด; desegnaĵo {BELA} {TEK} [w] รูปวาด; desegniĝi 1. ถูกวาด, 2. ปรากฏเป็นโครงร่าง; desegnisto {BELA} นักวาด, ช่างเขียนแบบ; ŝablondesegni {BELA} //(tr)// ลอกลาย @13-12-2026 13:39:50@
+deserto [8] {KUI} ของหวาน (หลังของคาว) @13-12-2026 13:39:50@
+destino [8] โชคชะตา, จุดหมาย, ชะตาลิขิต; destini [w] //(tr)// 1. กำหนดให้ (ได้รับ), ตั้งใจจะมอบ, 2. กำหนดโชคชะตา, a) กำหนดสถานการณ์, b) กำหนดปลายทาง, 3. (ความหมายเดียวกันแต่ละกรรม), 4. จัดไว้เพื่อ, เลือกให้ทำหน้าที่; antaŭdestinismo {KRI} ลัทธิพรหมลิขิต @13-12-2026 13:39:50@
+detalo [8] 1. รายละเอียด, 2. เรื่องหยุมหยิม; detala [w] 1. ละเอียด, 2. {EKON} ขายปลีก; detale 1. อย่างละเอียด, 2. {EKON} แบบขายปลีก; detali //(tr)// 1. บรรยายอย่างละเอียด, 2. {EKON} ขายปลีก; detalema [w] จู้จี้, พิถีพิถัน; detaligi //(tr)// ลงรายละเอียด; detalado/detaligo 1. การพิจารณาอย่างละเอียด, 2. {EKON} การขายปลีก; detalaĵo //(arkaismo)// = detalo 2; detalisto {EKON} [w] ผู้ขายปลีก; maldetala 1. คร่าว ๆ, 2. {EKON} ขายส่ง; maldetale 1. อย่างคร่าว ๆ, 2. {EKON} แบบขายส่ง; podetala {EKON} ขายปลีก @13-12-2026 13:39:50@
+determini [9] //(tr)// 1. กำหนด, กะ, คะเน, พิจารณา, 2. {GRA} ระบุ (ความหมาย); determino 1. การกำหนด, 2. {GRA} การชี้เฉพาะ; determinanto 1. ปัจจัยกำหนด, 2. {MAT} ดีเทอร์มิแนนต์; determinilo {GRA} คำชี้เฉพาะ; determinismo 1. {SCI} นิยัตินิยม (เชิงวิทยาศาสตร์), 2. {FIL} ลัทธินิยัตินิยม; nedeterminismo {SCI} อนิยัตินิยม; subdetermini {GRA} //(tr)// ระบุไม่ครบ; jakobia determinanto {MAT} จาโคเบียน @13-12-2026 13:39:50@
+detrui {UL} [7] //(tr)// ทำลาย; detrua ที่ทำลาย, เป็นการทำลาย; detruanto ผู้ทำลาย; detruo/detruado 1. การทำลาย, 2. ความพินาศ; detruemo นิสัยชอบทำลาย; detruiĝi //(ntr)// ถูกทำลาย, พังพินาศ; detruilo //(arkaismo)// อาวุธ; detruitaĵo ซากปรักหักพัง; nedetruebla ทำลายไม่ได้ @13-12-2026 13:39:50@
+devi {UL} [2] //(tr)// 1. ต้อง, 2. คง, น่าจะ (แสดงความแน่นอนหรือความน่าจะเป็น), 3. //(evitinde)// (หลัง ne) ไม่จำเป็นต้อง; deva จำเป็น, หลีกเลี่ยงไม่ได้; devo [w] หน้าที่; deviga [w] บังคับ, ภาคบังคับ; devigi [w] //(tr)// บังคับ; devigo การบังคับ; nedeviga ไม่บังคับ, ตามสมัครใจ; devontigi [9] //(tr)// ผูกมัด, สั่งให้ทำหรือปฏิบัติ; eldevigi //(tr)// บีบบังคับเอา; sendevigi ปลดจากหน้าที่; sindevigo 1. การบังคับตัวเอง, วินัยในตนเอง, 2. การตั้งกฎให้ตัวเอง; truddevigi //(tr)// บังคับขู่เข็ญ @13-12-2026 13:39:50@
+dezerto {UL} [7] {GEOG} ทะเลทราย; dezerta 1. แห้งแล้ง (แบบทะเลทราย), 2. //(f)// รกร้าง, ว่างเปล่า; dezertigi //(tr)// ทำให้เป็นทะเลทราย, ทำให้รกร้าง; dezertiĝi //(ntr)// กลายเป็นทะเลทราย; dezertulo {REL} ฤาษี @13-12-2026 13:39:50@
+deziri {UL} [2] //(tr)// 1. ปรารถนา, ต้องการ, 2. อวยพร; deziro [w] 1. ความปรารถนา, 2. สิ่งที่ปรารถนา; dezirataĵo สิ่งที่ปรารถนา; deziregi ปรารถนาอย่างแรงกล้า; dezirinda น่าปรารถนา; maldezirinda ไม่พึงปรารถนา; bondeziri //(ntr)// อวยพร; vivdeziro {FIL} ความอยากมีชีวิต @13-12-2026 13:39:50@
+diablo [8] 1. {REL} ปีศาจ, ซาตาน, 2. {KRI} ปีศาจ, ภูตผีในนรก, 3. //(f)// คนชั่วร้าย; diabla ชั่วร้ายเหมือนปีศาจ; diable 1. อย่างชั่วร้าย, 2. ให้ตายสิ! (คำอุทาน); diablaĵo การกระทำที่ชั่วร้าย; diableto ปีศาจน้อย; diablino ปีศาจหญิง, หญิงร้าย @13-12-2026 13:39:50@
+dialogo [9] 1. บทพูด, บทสนทนา, 2. {BELE} วรรณกรรมรูปแบบบทสนทนา, 3. {POL} การเจรจา, การแลกเปลี่ยนความเห็น, 4. {KOMP} การโต้ตอบ (กับคอมพิวเตอร์); dialogi //(ntr)// สนทนา; dialogisto {KIN} ผู้เขียนบทสนทนาภาพยนตร์; dialogujo {KOMP} กล่องโต้ตอบ @13-12-2026 13:39:50@
+diamanto [x] {MIN} เพชร; diamanta 1. ทำด้วยเพชร, 2. แวววาว, 3. {KAL} (การฉลอง) ครบ 75 ปี @13-12-2026 13:39:50@
+dianto [9] {BOT} ดอกคาร์เนชัน, ต้นผีเสื้อ (สกุล Dianthus) @13-12-2026 13:39:50@
+dieto [9] {MED} ไดเอท, อาหารควบคุม, คุมน้ำหนัก; dieti //(ntr)// คุมอาหาร; dietero สารอาหาร @13-12-2026 13:39:50@
+difekti [7] //(tr)// ทำให้...เสียหาย; difekto ความเสียหาย, ตำหนิ, ข้อบกพร่อง; difektebla เสียหายง่าย, เปราะบาง; difektiĝi เสียหาย, ชำรุด; difektiĝema ชำรุดง่าย, เน่าเสียง่าย; difektita ชำรุด, เสีย; nedifektebla ไม่มีวันเสียหาย, ทนทาน; sendifekta ไม่บุบสลาย, สมบูรณ์ @13-12-2026 13:39:50@
+diferenci [6] //(ntr)// แตกต่าง; diferenca แตกต่าง = malsama; diferenco 1. ความแตกต่าง, 2. {MAT} a) ผลต่าง (ผลลบ), b) ผลต่างร่วม (ลำดับเลขคณิต), c) ผลต่างของเซต; diferencigi //(tr)// 1. ทำให้แตกต่าง, 2. แยกแยะ; diferencigilo ลักษณะที่ใช้แยกแยะ; sendiferenca {GRA} ไม่มีความแตกต่าง; diference de //(prepoziciaĵo)// ต่างจาก, ผิดกับ @13-12-2026 13:39:50@
+difini [7] //(tr)// 1. จำกัดความ, ให้ความหมาย, นิยาม, 2. กำหนด (ลักษณะ ขอบเขต), 3. //(arkaismo)// {GRA} = determini; difina 1. ที่กำหนด, 2. ที่ถูกกำหนด, 3. {GRA} {LIN} ชี้เฉพาะ: difina artikolo [w] คำนำหน้านามชี้เฉพาะ = la; difino [w] 1. คำจำกัดความ, นิยามของคำ, 2. {TEK} {SCI} ความละเอียด (ของเครื่องวัด จอภาพ); aldifini กำหนดให้, มอบหมาย; antaŭdifini //(tr)// กำหนดไว้ล่วงหน้า; laŭdifine ตามนิยาม; sendifina {GRA} ไม่ชี้เฉพาะ, ไม่ได้กำหนด; nedifina [w] ไม่ชี้เฉพาะ @13-12-2026 13:39:50@
+digesti [9] //(tr)// 1. ย่อย (อาหาร), 2. //(f)// ทำใจยอมรับ (ความคิดใหม่); digesto {FIZL} การย่อยอาหาร; digestiga ช่วยย่อย; digestebla {FIZL} ย่อยได้; nedigestebla {FIZL} ย่อยไม่ได้ @13-12-2026 13:39:50@
+digno [x] 1. ศักดิ์ศรี, เกียรติ, ความน่านับถือ, 2. การวางตัวสง่างาม; digna 1. น่านับถือ, 2. สง่า, มีศักดิ์ศรี, 3. //(evitinde)// สมควร = inda; digni แสดงศักดิ์ศรี; digneco ความมีศักดิ์ศรี; dignoplena สง่างาม, น่าเกรงขาม; honordigno ศักดิ์ศรี, เกียรติยศ; memdigno //(malofte)// ความนับถือตนเอง @13-12-2026 13:39:50@
+dika {UL} [4] 1. หนา, อ้วน, 2. //(f)// ข้น; diko 1. ความหนา, 2. สิ่งที่หนา; dikeco 1. ความหนา, ความอ้วน, 2. //(arkaismo)// = diko 1; dikiĝi อ้วนขึ้น, หนาขึ้น; dikulo [w] คนอ้วน, สัตว์อ้วน; harmaldika บางเท่าเส้นผม; maldika [w] บาง, ผอม; maldikiĝi ผอมลง, บางลง; trodika {MED} อ้วนเกินไป; trodikeco {MED} โรคอ้วน @13-12-2026 13:39:50@
+dikti [9] //(tr)// 1. บอกให้จด, 2. สั่งการ, 3. //(f)// ชี้นำ; diktaĵo 1. การเขียนตามคำบอก, 2. คำสั่ง, 3. {POL} สนธิสัญญาที่บังคับให้ยอมรับ @13-12-2026 13:39:50@
+diligenta {UL} [7] ขยัน; diligenti ขยัน, ทำอย่างขยันขันแข็ง; diligento/diligenteco ความขยัน; diligentulo [w] คนขยัน; maldiligenta [w] ขี้เกียจ; maldiligenti ขี้เกียจ, อู้; maldiligento/maldiligenteco ความขี้เกียจ; maldiligentulo คนขี้เกียจ @13-12-2026 13:39:50@
+dimanĉo {UL} [5] {KAL} {KRI} วันอาทิตย์ @13-12-2026 13:39:50@
+dimensio [9] 1. {TEK} ขนาด (ความกว้าง, ความยาว, ความสูง, ความหนา, ความลึก), มิติ, 2. {MAT} a) มิติ (เวกเตอร์ฐาน), b) มิติ (ของปริภูมิเวกเตอร์), c) ขนาด (ของเมทริกซ์), 3. {FIZ} {SCI} มิติ (ของปริมาณทางฟิสิกส์), 4. {KOMP} มิติ (ของอาร์เรย์); dimensia เกี่ยวกับมิติ; dudimensia/2-dimensia สองมิติ; multdimensia/plurdimensia หลายมิติ; n-dimensia {MAT} n มิติ; tridimensia/3-dimensia สามมิติ; dimensinombro 1. {KOMP} จำนวนมิติ (ของอาร์เรย์), 2. {MAT} = dimensio 2 b @13-12-2026 13:39:50@
+dio {UL} [4] {MIT} {REL} พระเจ้า, เทพเจ้า, a) {REL} พระผู้เป็นเจ้า, b) {FIL} หลักแห่งการดำรงอยู่ของจักรวาล; dia 1. ของพระเจ้า, 2. //(f)// สมบูรณ์แบบ, ราวกับสวรรค์สร้าง; diaĵo เทพ (ชั้นรอง); diino เทพธิดา; diismo {FIL} เทวนิยม; sendia {REL} ไม่เชื่อในพระเจ้า; sendieco/sendiismo {REL} อเทวนิยม; sendiulo {REL} ผู้ไม่เชื่อว่ามีพระเจ้า; domdio {REL} เทพประจำบ้าน; duondio 1. ครึ่งเทพครึ่งคน, 2. //(f)// คนที่ถูกยกย่องดุจเทพ; Dipatrino {KRI} พระแม่มารีย์; plurdiismo {REL} {FIL} พหุเทวนิยม @13-12-2026 13:39:50@
+direkti [4] //(tr)// 1. นำทาง, 2. บังคับทิศทาง, เล็ง, 3. แนะแนว, อบรม, 4. อำนวยการ, บริหาร; direkto [w] 1. ทิศทาง, 2. คำแนะนำ, แนวทาง, 3. การอำนวยการ, 4. {MAT} ทิศทาง (ของปริภูมิอัฟฟีน); direkta ที่ชี้ทาง; direktanto 1. ผู้บังคับ, a) คนขับ, b) ผู้อำนวยการ, 2. {MAT} a) เส้นนำ (ของพื้นผิว), b) เส้นไดเรกตริกซ์ (ของภาคตัดกรวย); direktantaro คณะกรรมการบริหาร; direktado การบังคับ, การอำนวยการ; direktilo 1. พวงมาลัย, หางเสือ, แฮนด์, 2. {POL} //(f)// ตำแหน่งผู้นำ; direktilisto คนถือท้ายเรือ; direktisto 1. คนขับ, 2. ผู้อำนวยการ; alidirekti เปลี่ยนทิศทาง; ĉefdirekto {GEOG} ทิศหลัก; ĉirkaŭdirekti/rondedirekti //(tr)// หันไปรอบ ๆ; ĉiudirekta รอบทิศทาง; diversdirekta/malsamdirekta หลายทิศทาง; dudirekta/ambaŭdirekta สองทาง; samdirekta ทิศทางเดียวกัน; sendirekta ไร้ทิศทาง; unudirekta ทางเดียว; sin direkti al 1. มุ่งไปยัง, 2. มุ่งสู่ (เป้าหมาย); direktiĝi al 1. เคลื่อนไปยัง, 2. //(f)// มุ่งสู่ @13-12-2026 13:39:50@
+direktoro [7] ผู้อำนวยการ, ผู้จัดการ; ĉefdirektoro/ĝenerala direktoro ผู้อำนวยการใหญ่; subdirektoro/kundirektoro/subĝenerala direktoro รองผู้อำนวยการ; vicdirektoro รองผู้อำนวยการ (ผู้ทำการแทน) @13-12-2026 13:39:50@
+diri {UL} [2] //(tr)// 1. บอก, พูด, กล่าว, 2. //(f)// พูดกับตัวเอง, คิด; diro คำพูด; dirindaĵo สิ่งที่ควรพูด; dirigi //(tr)// ฝากบอก; diradi //(tr)// พูดซ้ำ ๆ; diraĵo 1. สิ่งที่พูด, 2. สำนวน, 3. ข่าวลือ; aldiri //(tr)// พูดเพิ่มเติม; antaŭdiri //(tr)// ทำนาย; antaŭdiro คำทำนาย; antaŭdiristo หมอดู, ผู้ทำนาย; disdiri //(tr)// เล่าต่อ, ป่าวประกาศ; eldiri //(tr)// เปล่งออกมา, แสดงออก; eldiro 1. การเปล่ง, 2. ข้อคิดเห็น, 3. {LIN} ถ้อยความ; ĝustadire ถ้าจะพูดให้ถูก; kontraŭdiri //(tr)// แย้ง, ขัดแย้ง; kontraŭdiro 1. การคัดค้าน, 2. ความขัดแย้ง; kvazaŭdiri/duondiri //(tr)// พูดเป็นนัย; laŭdire/onidire ได้ยินมาว่า, เขาว่ากันว่า; malbondiri //(ntr)// ด่า, สาปแช่ง; memdire ตามที่ตัวเองบอก; nedirebla/neeldirebla สุดจะพรรณนา; pridiri //(tr)// บรรยาย, เล่า; postdiri //(malofte)// พูดเพิ่ม; rediri //(tr)// 1. เล่าต่อ, พูดซ้ำ, 2. โต้ตอบ; transdiri //(tr)// ส่งต่อคำพูด; onidiro ข่าวลือ; popoldiro {BELE} {LIN} สำนวนชาวบ้าน; por tiel diri/tieldire อาจพูดได้ว่า; propradire ถ้าพูดอย่างตรงไปตรงมา; verdire พูดตามจริง; verdiremo ความซื่อตรง @13-12-2026 13:39:50@
 dis- {UL} [0] //(pre)// พยางค์เติมหน้าเพื่อบ่งชี้ถึงการแยกจากกัน: dissendi [w] ส่งกระจาย; disŝiri [w] ฉีกกระจาย
-disko [8] แผ่นดิสก์; kompaktdisko [w] ซีดี
-diskreta [x] รักษาความลับ, สุขุม
-diskuti [7] //(ntr)// ถกเถียง; diskuto [w] การถกเถียง, ข้อถกเถียง
-disponi [9] //(x)// สามารถใช้ได้; disponebla [w] ว่าง, สะดวก
-disputi {UL} [8] //(tr)// โต้เถียง
-distanco [7] ระยะทาง
-distingi [8] //(tr)// แยกความแตกต่างของ
-distri [7] //(tr)// รบกวน, ทำให้...รู้สึกเพลิดเพลิน, ทำให้...บันเทิงใจ
-distribui [8] //(tr)// แจกจ่าย
-diveni [7] //(tr)// เดา
-diversa(j) [4] ต่าง ๆ, หลากหลาย; diverseco [w] ความหลากหลาย
-dividi {UL} [7] //(tr)// แยกส่วน, หาร
-do [1] //(kon)// อย่างไรก็ตาม, ดังนั้น, ซึ่งนั้นก็คือ
-dogano [9] ศุลกากร
-doktoro [6] หมอ, แพทย์, ดอกเตอร์
-dokumento [9] เอกสาร; dokumenti [w] สนับสนุนด้วยเอกสาร
-dolĉa {UL} [3] หวาน; dolĉaĵo [w] ของหวาน
-dolori {UL} [4] //(x)// ทำให้...เจ็บปวด?; doloro [w] ความเจ็บปวด
-domaĝo [7] สิ่งที่น่าเสียใจ, สิ่งที่น่าเสียดาย
-domo {UL} [3] บ้าน; stacidomo [w] สถานีขนส่ง
-donaci {UL} [5] //(tr)// ให้ของขวัญ; donaco [w] ของขวัญ → rekompenci
-doni {UL} [2] //(tr)// ให้; disdoni [w] แจก; eldoni [9] จัดพิมพ์; eldonejo [w] สำนักพิมพ์; sindona [9] ทุ่มเท, อุทิศ
-dorloti [9] //(tr)// เอาอกเอาใจ
-dormi {UL} [3] //(ntr)// นอนหลับ; dormema [w] ง่วงนอน; dormosako [w] ถุงนอน; ekdormi [w] เข้านอน, เริ่มนอน; endormiĝi [w] หลับ; maldormi [w] ไม่ยอมนอน, ไม่นอน; vintrodormo {ZOO} การจำศีลในฤดูหนาว
-dorno [9] หนาม
-dorso {UL} [5] หลัง (ส่วนของร่างกาย)
-doto [9] สินสอด
-dramo [8] ละคร, ดราม่า
-drapo [8] ผ้าขนสัตว์
-dresi [9] //(tr)// ฝึก (สัตว์)
+disko [8] 1. จาน, แผ่นกลม, a) {SPO} จานร่อน, b) {MUZ} {KOMP} แผ่นดิสก์, แผ่นเสียง, 2. {MAT} a) แผ่นวงกลม, b) จานกลม (ในระนาบเชิงซ้อน); diski //(malofte)// หมุนหมายเลขโทรศัพท์; disketo {KOMP} แผ่นดิสเก็ต; diskingo {KOMP} ไดรฟ์อ่านแผ่น; bluradia disko {KOMP} แผ่นบลูเรย์; fiksita disko {KOMP} ฮาร์ดดิสก์; flugdisko {SPO} จานร่อน, ฟริสบี; kompakta disko/kompaktdisko [w]/k-disko/KD-disko ซีดี; lumdisko {KOMP} {MUZ} แผ่นออปติคัล; lumdiskego/DVD-disko {KOMP} {MUZ} ดีวีดี; magneta disko {KOMP} จานแม่เหล็ก; sferdisko {MAT} ชั้นทรงกลม; subdisko {KOMP} พาร์ทิชัน; vinildisko/gramofondisko {MUZ} แผ่นเสียงไวนิล; diskturnilo {KOMP} ดิสก์ไดรฟ์; diskaparato {KOMP} ฮาร์ดดิสก์ (ทั้งชุด) @13-12-2026 13:39:50@
+diskreta [x] 1. รักษาความลับ, ปากหนัก, 2. สุขุม, ถ่อมตัว, รู้กาลเทศะ, 3. //(f)// เบา ๆ, ไม่ฉูดฉาด, 4. {MAT} a) นับได้, ไม่ต่อเนื่อง, b) (ทอพอโลยี) ไม่ต่อเนื่อง; maldiskreta 1. ปากโป้ง, 2. ไม่รู้กาลเทศะ, 3. มากเกินไป, 4. {MAT} a) ต่อเนื่อง, นับไม่ได้, b) (ทอพอโลยี) ไม่ต่อเนื่องแบบหยาบ @13-12-2026 13:39:50@
+diskuti [7] //(ntr)// 1. ถกเถียง, อภิปราย, 2. ปรึกษาหารือ; diskuto [w] การถกเถียง, ข้อถกเถียง; pridiskuti //(tr)// อภิปรายเรื่อง; diskutebla/kontraŭdiskutebla ยังเป็นที่ถกเถียงได้; diskutinda ควรค่าแก่การอภิปราย @13-12-2026 13:39:50@
+disponi [9] //(x)// 1. มีไว้ใช้, สามารถใช้ได้, 2. จัดการตามอำนาจ; dispono 1. การมีไว้ใช้, 2. อำนาจในการจัดการ; disponaĵo {KOMP} อุปกรณ์; disponebla [w] ว่าง, สะดวก, หาได้; disponebleco ความพร้อมใช้งาน; disponigi จัดหาให้, ทำให้ใช้ได้; disponita //(arkaismo)// พร้อม, อารมณ์ดี @13-12-2026 13:39:50@
+disputi {UL} [8] //(ntr)// โต้เถียง, โต้แย้ง; disputo 1. การโต้วาที, 2. การแย่งสิทธิ์; disputema 1. ชอบโต้เถียง, 2. //(evitinde)// ชอบทะเลาะ; nedisputebla //(evitinde)// ไม่อาจโต้แย้งได้; pridisputi //(tr)// โต้แย้ง, คัดค้าน @13-12-2026 13:39:50@
+distanco [7] 1. ระยะทาง, ระยะห่าง, 2. //(f)// ความแตกต่าง, ช่องว่าง, 3. {MAT} ระยะทาง, a) ระหว่างจุด, b) จากจุดถึงเซต, c) ระหว่างเซต; distanca ห่างไกล; distance อยู่ห่าง ๆ; angula distanco {MAT} ระยะเชิงมุม; fokusdistanco {FOT} ระยะโฟกัส; pafdistanco/trafdistanco ระยะยิง; polusa distanco/polusdistanco {MAT} รัศมีเชิงขั้ว; distancigi sin/distanciĝi //(malofte)// //(f)// ตีตัวออกห่าง; tempdistanco ช่วงเวลา; veturdistanco ระยะทางขับรถ; viddistanco ระยะการมองเห็น @13-12-2026 13:39:50@
+distingi [8] //(tr)// 1. แยกความแตกต่างของ, แยกแยะ, 2. มองเห็นชัด, 3. = distingigi; distingo 1. การแยกแยะ, ความแตกต่าง, 2. รางวัล, เกียรติยศ; distinga 1. ที่แยกแยะ, 2. สง่างาม, มีระดับ; distingebla แยกแยะได้, มองเห็นได้; distingigi ทำให้โดดเด่น; distingiĝi 1. แตกต่าง, 2. โดดเด่น, 3. ปรากฏชัด; distingiga ที่บ่งลักษณะเฉพาะ; distingiĝa 1. แตกต่าง, 2. โดดเด่น; distinginda ดีเด่น, น่ายกย่อง; distingilo เครื่องหมายเฉพาะ, ลักษณะเด่น; distingito คนมีชื่อเสียง; maldistingi สับสน, ปนกัน; nedistingebla แยกแยะไม่ได้ @13-12-2026 13:39:50@
+distri [7] //(tr)// 1. ดึงความสนใจ, a) รบกวน, b) ทำให้...รู้สึกเพลิดเพลิน, ทำให้...บันเทิงใจ, 2. //(arkaismo)// ทำให้แยกกัน; distra ที่ทำให้เพลิดเพลิน; distro ความเหม่อลอย, ความเพลิดเพลิน; distraĵo/distriĝo สิ่งบันเทิง, งานอดิเรก; distriĝi //(ntr)// 1. ถูกรบกวน, เสียสมาธิ, 2. เพลิดเพลิน, 3. //(arkaismo)// แยกย้าย; distriĝema ใจลอย, ขี้ลืม @13-12-2026 13:39:50@
+distribui [8] //(tr)// แจกจ่าย, กระจาย; distribuo 1. การแจกจ่าย, 2. การกระจาย; distribuaĵo ดิสทริบิวชัน (ลินุกซ์); distribuebla 1. แจกจ่ายได้, 2. {MAT} = distribueca; distribueca {MAT} มีสมบัติการแจกแจง; distribuiĝi //(ntr)// กระจายตัว; probablodistribuo {MAT} การแจกแจงความน่าจะเป็น @13-12-2026 13:39:50@
+diveni [7] //(tr)// เดา, ทาย; divenisto หมอดู @13-12-2026 13:39:50@
+diversa(j) [4] 1. ต่าง ๆ, หลากหลาย, 2. (พหูพจน์) หลาย ๆ; diversi //(ntr)// แตกต่างกัน; diverseco [w]/diverso ความหลากหลาย; diversigi/diversecigi ทำให้หลากหลาย; diversiĝi หลากหลายขึ้น; maldiversa ไม่หลากหลาย, จำเจ @13-12-2026 13:39:50@
+dividi {UL} [7] //(tr)// 1. แยกส่วน, แบ่ง, 2. แจก, แบ่งให้, 3. แบ่งกันรับ, 4. แบ่งปัน, ร่วม (ความรู้สึก), 5. {MAT} หาร; divido 1. การแบ่ง, 2. {MAT} การหาร; dividaĵo ส่วน, แผนก; dividanto 1. ผู้แบ่ง, 2. {MAT} ตัวหาร; dividato {MAT} ตัวตั้ง (ตัวถูกหาร); dividebla {MAT} หารลงตัว; disdividi 1. แจกจ่าย, 2. แยกออก; kundividi แบ่งปัน; subdividi แบ่งย่อย; ĉeldividiĝo/ĉela dividiĝo {FIZL} การแบ่งเซลล์; divido kun resto/eŭklida divido {MAT} การหารแบบมีเศษ @13-12-2026 13:39:50@
+do [1] 1. //(kon)// ดังนั้น, เพราะฉะนั้น, ซึ่งนั้นก็คือ, 2. //(adv)// (เน้นความ) a) ...ล่ะ (เน้นความประหลาดใจในคำถามหรือคำอุทาน), b) ...สิ, ...เถอะ (เน้นคำสั่ง) @13-12-2026 13:39:50@
+dogano [9] 1. {EKON} ภาษีศุลกากร, 2. ศุลกากร; doganejo ด่านศุลกากร; doganisto เจ้าหน้าที่ศุลกากร @13-12-2026 13:39:50@
+doktoro [6] 1. {PED} {SCI} ดอกเตอร์, ปริญญาเอก, 2. {MED} หมอ, แพทย์; doktoreco ปริญญาเอก; doktoriĝi {PED} //(ntr)// ได้รับปริญญาเอก; doktoro de la Eklezio {KAT} นักปราชญ์แห่งศาสนจักร @13-12-2026 13:39:50@
+dokumento [9] เอกสาร; dokumenti [w] //(tr)// 1. สนับสนุนด้วยเอกสาร, 2. บันทึกเป็นเอกสาร; dokumentaro เอกสารประกอบ; dokumentujo แฟ้ม, กระเป๋าเอกสาร; dokumenta kredito {EKON} เลตเตอร์ออฟเครดิต @13-12-2026 13:39:50@
+dolĉa {UL} [3] 1. หวาน, 2. น่ารื่นรมย์, 3. อ่อนโยน, นุ่มนวล; dolĉe อย่างหวาน, อย่างนุ่มนวล; dolĉaĵo {KUI} [w] ของหวาน, ขนม; dolĉaĵejo ร้านขนม; dolĉigi //(tr)// 1. ทำให้หวาน, 2. //(f)// ทำให้น่ารื่นรมย์; maldolĉa 1. ขม, เผ็ด, 2. //(f)// ขมขื่น; maldolĉigi //(tr)// 1. ทำให้ขม, 2. //(f)// ทำให้ขมขื่น @13-12-2026 13:39:50@
+dolori {UL} [4] //(x)// เจ็บ, ทำให้...เจ็บปวด; doloro [w] 1. ความเจ็บปวด (ทางกาย), 2. ความทุกข์ใจ; dolora 1. เจ็บ, 2. แสดงความเจ็บปวด; doloriga ที่ทำให้เจ็บ; dolorigi ทำให้เจ็บปวด; doloriĝi เริ่มเจ็บ; kontraŭdolorilo/sendolorigilo {MED} ยาแก้ปวด; sendolora ไม่เจ็บ; sendoloreco {MED} ภาวะไม่รู้สึกเจ็บ; sendoloriga ที่บรรเทาปวด; akuŝdoloro/naskodoloro อาการเจ็บท้องคลอด; animdoloro ความทุกข์ใจ; artikdoloro {MED} ปวดข้อ; dentodoloro {MED} ปวดฟัน; dorsdoloro {MED} ปวดหลัง; flankdoloro/liendoloro เจ็บสีข้าง; genudoloro {MED} ปวดเข่า; gorĝdoloro/koldoloro เจ็บคอ; kalkandoloro {MED} ปวดส้นเท้า; kapdoloro {MED} ปวดหัว; koksdoloro {MED} ปวดสะโพก; kordoloro ปวดใจ; lumbodoloro {MED} ปวดเอว; mamdoloro {MED} เจ็บเต้านม; muskoldoloro {MED} ปวดกล้ามเนื้อ; nukdoloro {MED} ปวดต้นคอ; okuldoloro ปวดตา; oreldoloro {MED} ปวดหู; stomakdoloro {MED} ปวดท้อง (กระเพาะ); ventrodoloro ปวดท้อง; epigastra doloro {MED} ปวดลิ้นปี่ @13-12-2026 13:39:50@
+domaĝo [7] 1. สิ่งที่น่าเสียใจ, สิ่งที่น่าเสียดาย, 2. //(evitinde)// ความเสียหาย = damaĝo; domaĝa น่าเสียดาย; domaĝe น่าเสียดายที่; domaĝi //(tr)// 1. เสียดาย (ไม่อยากใช้ ไม่อยากเสีย), 2. เกรงใจ, ถนอมน้ำใจ, 3. //(evitinde)// ทำให้เสียหาย = damaĝi @13-12-2026 13:39:50@
+domo {UL} [3] 1. {ARKI} บ้าน, อาคาร, 2. {GEN} ตระกูล, ราชวงศ์, 3. //(arkaismo)// บ้าน (ที่อยู่อาศัย) = hejmo; domaĉo บ้านโทรม ๆ; domano 1. ผู้อาศัยในบ้าน, 2. คนร่วมบ้าน; domanaro ครัวเรือน; domego {ARKI} อาคารใหญ่, คฤหาสน์; domestro เจ้าของบ้าน, ผู้ดูแลอาคาร; dometo บ้านหลังเล็ก, กระท่อม; altdomo/turdomo ตึกสูง; bandomo {ARKI} โรงอาบน้ำ; ĉasdomo กระท่อมล่าสัตว์; feridomo/feriodomo บ้านพักตากอากาศ; loĝdomo {ARKI} อาคารที่พักอาศัย; palisdomo {ARKI} บ้านเสาสูง (กลางน้ำ); paneldomo {ARKI} อาคารแฟลต; ruldomo {AUT} {TRA} รถบ้าน; somerdomo {ARKI} บ้านพักฤดูร้อน; stacidomo {ARKI} {FER} [w] สถานีรถไฟ, สถานีขนส่ง; urbodomo {ARKI} {POL} ศาลาว่าการเมือง; vicdomo {ARKI} ทาวน์เฮาส์ @13-12-2026 13:39:50@
+donaci {UL} [5] //(tr)// ให้ของขวัญ, บริจาค; donaco [w] ของขวัญ → rekompenci; donace เป็นของขวัญ; donacema ใจกว้าง, ชอบให้; mondonaco เงินบริจาค @13-12-2026 13:39:50@
+doni {UL} [2] //(tr)// 1. ให้, มอบ, 2. แสดง, ให้ (ดู), 3. แจ้ง (คำสั่ง การตัดสินใจ), 4. //(f)// ก่อให้เกิด; donaĵo สิ่งที่ให้; donema ใจกว้าง; donitaĵo 1. {SCI} ข้อมูลที่กำหนดให้, 2. ข้อเท็จจริงพื้นฐาน; aldonaĵo สิ่งที่เพิ่มเติม, a) ภาคผนวก, b) เครื่องปรุง, c) ส่วนขยาย; aldoni เพิ่ม, เติม; aldonita 1. ที่เพิ่มเข้ามา, 2. //(arkaismo)// = sindona; aldono 1. การเพิ่ม, 2. สิ่งที่เพิ่ม, a) ของแถม, b) ส่วนเพิ่มเติม, c) {TIP} ภาคผนวก; aldoniteco //(arkaismo)// = sindono; eldoni [9] 1. ส่งมอบ, ปล่อยออกไป, 2. {TIP} จัดพิมพ์; eldono 1. การส่งมอบ, 2. {TIP} ฉบับพิมพ์; eldonanto {TIP} ผู้จัดพิมพ์; eldonejo {TIP} [w] สำนักพิมพ์; eldoniĝi ได้รับการจัดพิมพ์; eldonisto {TIP} บรรณาธิการสำนักพิมพ์; disdoni [w] แจก; fordoni มอบให้ไปเลย, สละ; fordoniĝi/sin fordoni //(f)// อุทิศตัว; maldonema ขี้เหนียว; redoni 1. คืน, 2. ตอบแทน, 3. คืนให้ (สิ่งที่สูญเสีย), 4. ถ่ายทอด, สะท้อน; transdoni 1. ส่งต่อ, 2. มอบให้อยู่ใต้อำนาจ, 3. ถ่ายทอด; ludoni //(tr)// ให้เช่า; nomdona 1. ที่ตั้งชื่อ, 2. ที่ให้ชื่อ; nomdonanto 1. ผู้ตั้งชื่อ, 2. ผู้ให้ชื่อ (บุคคลที่สิ่งหนึ่งได้ชื่อตาม); oferdoni ถวาย, บูชา; oferdono ของถวาย; partodoni แบ่งแจก; sindona [9]/sindonema ทุ่มเท, อุทิศ, เสียสละ; sindono/sindoneco/sindonemo ความเสียสละ; proveldono {KOMP} {TIP} ฉบับทดลอง; kritika eldono {BELE} {TIP} ฉบับวิจารณ์ @13-12-2026 13:39:50@
+dorloti [9] //(tr)// 1. เอาอกเอาใจ, ตามใจ, 2. //(f)// ให้ท้าย, a) ปล่อยให้ทำผิด, b) หมกมุ่นกับความฝัน, c) โปรดปราน; dorlota ที่เอาใจ; dorloto การเอาอกเอาใจ; dorlotiĝi //(ntr)// ได้รับการเอาอกเอาใจ; eldorloti/trodorloti //(tr)// ตามใจจนเสียคน @13-12-2026 13:39:50@
+dormi {UL} [3] //(ntr)// 1. นอนหลับ, 2. //(f)// อยู่นิ่ง, เฉื่อย; dormo 1. การนอนหลับ, 2. ความเฉื่อยชา; dormema [w] 1. ง่วงนอน, 2. ชวนง่วง; dormegi //(ntr)// หลับสนิท; dormeti //(ntr)// 1. งีบ, 2. {KOMP} โหมดสลีป; dormigi 1. ทำให้หลับ, 2. //(f)// กล่อม, ทำให้เคลิ้ม; dormigilo ยานอนหลับ; dormilo //(malofte)// เครื่องนอน; duondormi สะลึมสะลือ; duondormo อาการสะลึมสะลือ; eldormiĝi //(malofte)// ตื่น; endormigi ทำให้หลับ; endormiĝi [w] 1. หลับ, 2. //(f)// สิ้นใจอย่างสงบ; endormiĝo 1. การหลับ, 2. {KRI} การล่วงหลับของพระแม่มารีย์; ekdormi [w] เข้านอน, เริ่มนอน; fordormi //(tr)// หลับจนพลาด; maldormi [w] //(ntr)// 1. ตื่นอยู่, ไม่นอน, 2. //(f)// ตื่นตัว, ระวัง; maldorma ตื่นอยู่; maldormo ภาวะตื่น; tradormi //(tr)// นอนผ่านไป; satdormi //(ntr)// นอนจนอิ่ม; sendormeco {MED} โรคนอนไม่หลับ; dormomalsano {MED} โรคเหงาหลับ; diskodormo {KOMP} โหมดไฮเบอร์เนต; vintrodormo {ZOO} การจำศีลในฤดูหนาว; dormiranto/dormvaganto คนละเมอเดิน; dormoreĝimo {KOMP} โหมดประหยัดพลังงาน; dormosako [w] ถุงนอน @13-12-2026 13:39:50@
+dorno [9] 1. หนาม, 2. (พหูพจน์) พืชมีหนาม, 3. เข็ม, หมุด (คล้ายหนาม), 4. //(f)// สิ่งที่น่ารำคาญ; dorna 1. มีหนาม, 2. //(f)// ยุ่งยาก, ลำบาก; dornejo พุ่มหนาม @13-12-2026 13:39:50@
+dorso {UL} [5] 1. {ANA} หลัง (ส่วนของร่างกาย), 2. {ZOO} หลัง (ของสัตว์), 3. //(f)// ด้านหลัง, 4. //(f)// สัน (ภูเขา คลื่น); dorsaldorse หันหลังชนกัน; dorsen/dorsdirekte ไปทางหลัง; dorse al หันหลังให้; dorse de //(prepoziciaĵo)// ข้างหลัง @13-12-2026 13:39:50@
+doti [9] //(tr)// 1. ให้สินสอด, 2. //(f)// ประทาน (คุณสมบัติ), 3. {TEK} = dopi; doto สินสอด; naturdotita 1. มีพรสวรรค์, 2. ที่มีมาแต่กำเนิด; naturdoto พรสวรรค์ @13-12-2026 13:39:50@
+dramo [8] 1. {TEA} ละคร, ดราม่า, 2. //(f)// เหตุการณ์สะเทือนใจ, โศกนาฏกรรม; drama 1. {TEA} เกี่ยวกับละคร, 2. //(f)// สะเทือนอารมณ์; dramigi ทำให้เป็นเรื่องใหญ่, เล่นใหญ่; dramisto นักเขียนบทละคร; legodramo {BELE} {TEA} บทละครสำหรับอ่าน @13-12-2026 13:39:50@
+drapo [8] {TEKS} ผ้าขนสัตว์ @13-12-2026 13:39:50@
+dresi [9] //(tr)// 1. ฝึก (สัตว์), 2. //(f)// ฝึกวินัย; dresisto ครูฝึกสัตว์ @13-12-2026 13:39:50@
 drinki [x] //(ntr)// ดื่มสุรา → trinki; drinkaĵo เครื่องดื่มมึนเมา, สุรา; drinkejo ร้านเหล้า, พับ, บาร์; drinkejisto บาร์เทนเดอร์; drinkemulo/drinkulo  [w] คนขี้เมา, นักดื่มสุรา; fordrinki //(tr)// ดื่มจนเมา @30-10-2025 21:53:03@
-drogo [x] ยา; drogaĉo [w] ยาเสพติด; drogdependulo/drogmaniulo [w] คนติดยา
-droni [7] //(ntr)// จมน้ำตาย
+drogo [x] 1. {KEM} {MED} ยา, สมุนไพร, 2. = drogaĉo; drogaĉo [w] ยาเสพติด; drogemulo/drogulo คนติดยา; drogdependulo/drogmaniulo [w] คนติดยา @13-12-2026 13:39:50@
+droni [7] //(ntr)// 1. จมน้ำตาย, 2. {MAR} (เรือ) จม, 3. //(f)// จมหายไป, 4. //(f)// จมอยู่กับ (ปัญหา), 5. //(f)// หมกมุ่น; dronigi 1. ทำให้จมน้ำ, 2. //(f)// จุ่ม, 3. //(f)// กลบ; sin dronigi กระโดดน้ำตาย; droninto ผู้จมน้ำตาย @13-12-2026 13:39:50@
 du [2] สอง; dua [w] ที่สอง; duobla [w] สองเท่า; duono [w] ครึ่ง; duuma {MAT} {KOMP} ฐานสอง @27-03-2024 13:24:25@
-dubi [4] //(x)// สงสัย → suspekti
-dum {UL} [1] //(kon)// //(prep)// ในขณะที่, ระหว่าง
-dungi [8] //(tr)// จ้าง; dunganto [w] นายจ้าง; dungato [w] ลูกจ้าง; maldungi [w] เลิกจ้าง, ปลด, ไล่ออก
+dubi [4] //(x)// สงสัย, ไม่แน่ใจ → suspekti; duba/dubebla/pridubebla น่าสงสัย, ไม่แน่นอน; dubo ความสงสัย; dubema ขี้สงสัย; dubemo ความไม่เชื่อ; dubigi //(tr)// 1. ทำให้สงสัย, 2. ทำให้ไม่แน่นอน; dubinda 1. น่าสงสัย, 2. มีพิรุธ; nedubeble/sen ia dubo อย่างไม่ต้องสงสัย; senduba/eksterduba ไม่ต้องสงสัย; sendube แน่นอน; konsciencdubo ความไม่สบายใจ (ทางมโนธรรม) @13-12-2026 13:39:50@
+dum {UL} [1] 1. //(prep)// ในระหว่าง, 2. //(kon)// ในขณะที่, 3. //(kon)// ในขณะที่ (แสดงความแตกต่าง); duma 1. ที่เกิดพร้อมกัน, 2. ชั่วคราว; dume 1. ในระหว่างนั้น, 2. ชั่วคราว, ไปพลาง ๆ, 3. ในทางกลับกัน; interdume //(malofte)// ในระหว่างนั้น; dum ke/dum kiam //(kon)// 1. = dum 2, 2. = dum 3; dum- //(pre)// ตลอด- @13-12-2026 13:39:50@
+dungi [8] {EKON} {JUR} //(tr)// จ้าง; dunganto {EKON} {JUR} [w] นายจ้าง; dungito {EKON} {JUR} [w] ลูกจ้าง; dungitaro {EKON} {JUR} พนักงานทั้งหมด; dungiteco {EKON} {JUR} การจ้างงาน; maldungi {EKON} {JUR} [w] //(tr)// เลิกจ้าง, ปลด, ไล่ออก; memdungito ผู้ประกอบอาชีพอิสระ; sin dungigi/sin dungi สมัครเข้าทำงาน @13-12-2026 13:39:50@
 duŝi [8] //(tr)// อาบน้ำ (โดยฟักบัว) → bani; duŝo [w] การอาบน้ำ, การล้าง //intesta duŝo [w] การล้างลำไส้//; duŝejo [w] ห้องอาบน้ำ @20-07-2024 12:27:14@
 <!-- E -->
 -e {UL} [0] //(fin)// ตัวลงท้ายกริยาวิเศษณ์
-ebena {UL} [6] ราบ, ราบเรียบ
+ebena {UL} [6] 1. ราบ, ราบเรียบ, 2. {MAT} เกี่ยวกับระนาบ, อยู่บนระนาบ, 3. //(f)// ราบรื่น, สม่ำเสมอ; ebeno 1. ที่ราบ, 2. {MAT} ระนาบ, 3. {MAT} ระนาบอฟฟีนหรือปริภูมิเวกเตอร์สองมิติ (แล้วแต่บริบท); ebenaĵo/ebenejo {GEOG} ที่ราบ; ebenigi //(tr)// 1. ทำให้ราบ, ปรับระดับ, 2. ทำให้เรียบ; ebenbati ตีให้แบนราบ; altebenaĵo {GEOG} ที่ราบสูง; duonebeno {MAT} ครึ่งระนาบ; samebena {MAT} อยู่บนระนาบเดียวกัน; simetriebeno {MAT} ระนาบสมมาตร; afina ebeno {MAT} ระนาบอฟฟีน; vektora ebeno {MAT} ปริภูมิเวกเตอร์สองมิติ @13-12-2026 13:05:02@
 -ebl- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงถึงความเป็นไปได้; eble [w] อาจเป็นได้, บางที; eblo [w] ความเป็นไปได้; ebleco [w] ลักษณะของความเป็นไปได้
-ebria [8] เมา; ebriulo [w] คนเมา
+ebria [8] 1. เมา, 2. //(f)// มัวเมา (ด้วยอารมณ์ ความหลงใหล); ebrii //(ntr)// เมา, มึนเมา; ebrio/ebrieco 1. ความเมา, 2. ความมัวเมา, ความหลงใหล; ebriiga ทำให้มึนเมา; ebriigaĵo เครื่องดื่มมึนเมา, สุรา; ebriigi //(tr)// ทำให้เมา; ebriiĝi //(ntr)// เมา (เริ่มเมา); ebriulo [w] คนเมา; malebriiĝi/elebriiĝi //(ntr)// สร่างเมา; postebrio {MED} อาการเมาค้าง @13-12-2026 13:05:02@
 -ec- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อระบุลักษณะ; beleco [w] ความงาม; boneco [w] ความดี; eco [w] ลักษณะ
-eĉ {UL} [1] //(adv)// แม้แต่, แม้กระทั่ง
-eduki {UL} [6] //(tr)// ให้การศึกษา, เลี้ยงดู; eduko/edukado [w] การศึกษา; bonedukiteco [w] การศึกษาดี, ความมีการศึกษา
-edzo {UL} [3] สามี, ผัว; edzino [w] ภรรยา, เมีย; geedziĝo [w] การแต่งงาน; geedziĝi [w] แต่งงาน, กลายเป็นคู่สามีภรรยา
-efektiva {UL} [5] ที่จริง, จริงแท้
-efekto [9] ผลกระทบ
-efiki [5] //(ntr)// ส่งผล, ให้ผล; efiko [w] ผล, ผลดี, ผลกระทบ
+eĉ {UL} [1] //(adv)// 1. แม้แต่, แม้กระทั่ง, 2. (ใช้กับ ne) ไม่...แม้แต่; eĉa //(malofte)// แม้เพียงเล็กน้อยที่สุด; eĉ ne unu //(frazaĵo)// ไม่มีแม้แต่หนึ่งเดียว @13-12-2026 13:05:02@
+eduki {UL} [6] {PED} //(tr)// 1. ให้การศึกษา, เลี้ยงดู, อบรม, 2. สั่งสอน (ในโรงเรียน), 3. ฝึก (สัตว์), 4. ปลูกเลี้ยง (พืช); eduko/edukado {PED} [w] การศึกษา; edukejo {PED} สถานอบรมเลี้ยงดู, บ้านเด็ก; edukisto {PED} ผู้อบรม, นักการศึกษา; edukita มีการศึกษา, ได้รับการอบรมมาดี; needukita ไม่มีการศึกษา, ไม่ได้รับการอบรม; bonedukiteco [w] การศึกษาดี, ความมีการศึกษา @13-12-2026 13:05:02@
+edzo {UL} [3] {GEN} สามี, ผัว; edzino {GEN} [w] ภรรยา, เมีย; edzigi 1. แต่งงานกับ (ผู้ชาย), รับเป็นสามี, 2. ยก...ให้เป็นสามี; edzinigi 1. ยก...ให้เป็นภรรยา, 2. แต่งงานกับ (ผู้หญิง), รับเป็นภรรยา; edziĝi //(kun, al)// 1. แต่งงาน (ฝ่ายชาย), 2. แต่งงาน; edziniĝi //(kun, al)// แต่งงาน (ฝ่ายหญิง); edziĝo 1. การแต่งงาน, การสมรส, 2. {KRI} ศีลสมรส; edzeco ภาวะการเป็นสามีภรรยา, ชีวิตสมรส; edzeca เกี่ยวกับการสมรส; geedzoj {GEN} สามีภรรยา; geedzo {GEN} //(malofte)// คู่สมรส; geedziĝo [w] การแต่งงาน; geedziĝi/kunedziĝi/interedziĝi {GEN} [w] แต่งงาน, กลายเป็นคู่สามีภรรยา; eksedziĝi/eksedziniĝi/eksgeedziĝi หย่า; eksedziĝo/eksedziniĝo/eksgeedziĝo การหย่า; kromedzino {GEN} ภรรยาน้อย, เมียรอง; novedzo เจ้าบ่าว; novedzino เจ้าสาว; novgeedzoj คู่บ่าวสาว; pluredzeco {GEN} การมีสามีหลายคน; pluredzineco {GEN} การมีภรรยาหลายคน; plurgeedzeco {GEN} การมีคู่สมรสหลายคน; senedzeco/senedzineco ความเป็นโสด @13-12-2026 13:05:02@
+efektiva {UL} [5] ที่จริง, จริงแท้; efektive 1. จริง ๆ, โดยแท้จริง, 2. อันที่จริง, ที่จริงแล้ว; efektivo/efektiveco ความจริง, สภาพความเป็นจริง; efektivaĵo ข้อเท็จจริง; efektivigi //(tr)// ทำให้เป็นจริง, ดำเนินการให้สำเร็จ; efektiviĝi กลายเป็นจริง, เกิดขึ้นจริง; neefektiva ไม่จริง, เป็นเพียงภาพ, สมมติ @13-12-2026 13:05:02@
+efekto [9] ความประทับใจ (อย่างแรง), เอฟเฟกต์ (ทางศิลปะ การแสดง) ~ efiko; efekta สร้างความประทับใจ, ตื่นตา; efekti //(ntr)// สร้างความประทับใจ; bonefekta ดูดี, น่าดึงดูด; malbonefekta ดูไม่ดี, ไม่น่าประทับใจ @13-12-2026 13:05:02@
+efiki [5] //(x)// ส่งผล, ให้ผล, มีผลต่อ; efika ได้ผล, มีประสิทธิผล; efiko {FIZ} [w] ผล, ผลดี, ผลกระทบ; efikeco ประสิทธิผล; interefiki มีปฏิสัมพันธ์ต่อกัน; kromefiko/flankefiko {SCI} ผลข้างเคียง; kunefiki มีส่วนช่วยให้เกิดผล; postefiko {SCI} ผลที่ตามมา; senefika ไม่ได้ผล; placebefiko/placeba efiko {MED} ปรากฏการณ์ยาหลอก; efika kaŭzo {FIL} เหตุผลเชิงประสิทธิ์ @13-12-2026 13:05:02@
 -eg- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงขนาดใหญ่: bonege [w] เยี่ยมมาก
-egala {UL} [5] เท่าเทียม; egeleco [w] ความเท่าเทียม
-egoo [9] ความเห็นแก่ตัว; egoisto [w] คนเห็นแก่ตัว
-eĥo [9] เสียงสะท้อน
+egala {UL} [5] 1. เท่าเทียม, เท่ากัน, a) คงที่, สม่ำเสมอ, b) ไม่ต่างกัน (ไม่มีเหตุให้เลือก), 2. //(evitinde)// คล้าย, เหมือน, 3. a) {MAT} เท่ากัน (เซต), b) {MAT} เท่ากันทุกประการ (รูปเรขาคณิต); egali //(x)// 1. เท่ากับ, 2. ไม่ต่างกัน (สำหรับใคร); egalaĵo 1. สิ่งที่เท่ากัน, 2. {MAT} สมการ; egaleco [w] ความเท่าเทียม; malegala 1. ไม่เท่ากัน, ต่างกัน, 2. ไม่เป็นธรรม; malegaleco ความไม่เท่าเทียม; neegalaĵo {MAT} อสมการ; egaligi //(tr)// ทำให้เท่ากัน; egalismo {POL} ความเสมอภาคนิยม; egalulo คนที่เท่าเทียมกัน, คนชั้นเดียวกัน; kontraŭegala {MAT} ตรงข้าม (ผกผันการบวก); kontraŭegalo {MAT} ตัวผกผันการบวก; senegala ไม่มีใครเทียบ, หาที่เปรียบไม่ได้; tutegale 1. อย่างไรก็ได้, ไม่สำคัญ, 2. ถึงอย่างไรก็ตาม; tagnoktegaleco {AST} {KAL} วิษุวัต @13-12-2026 13:05:02@
+egoo [9] 1. {FIL} {PSI} อัตตา, ตัวตน, 2. ความเห็นแก่ตัว, การยึดตัวเองเป็นหลัก; egoismo ความเห็นแก่ตัว; egoisma/egoista เห็นแก่ตัว; egoismulo คนเห็นแก่ตัว = egoisto; egoisto [w] คนเห็นแก่ตัว; malegoismo ความเห็นแก่ผู้อื่น; egocentra ยึดตัวเองเป็นศูนย์กลาง; egocentrismo {PSI} การยึดตัวเองเป็นศูนย์กลาง @13-12-2026 13:05:02@
+eĥo [9] 1. เสียงสะท้อน, 2. //(f)// เสียงสะท้อน (ของคำพูด ความเห็น ข่าวลือ), 3. {KOMP} เอคโค (การแสดงตัวอักษรที่พิมพ์บนจอ); eĥe เหมือนเสียงสะท้อน; eĥi สะท้อนก้อง; seneĥe ไม่มีเสียงตอบรับ, เงียบหาย; eĥoŝanĝo ĉiuĵaŭde {KOMP} {ESP} {TIP} //(frazaĵo)// ประโยคทดสอบที่มีตัวอักษรครบทุกตัวของเอสเปรันโต @13-12-2026 13:05:02@
 -ej- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อระบุว่าเป็นสถานที่: lernejo [w] โรงเรียน; malsanulejo [w] โรงพยาบาล
 ek- {UL} [0] //(pre)// พยางค์เติมหน้าแสดงการเริ่มการกระทำ: eklerni [w] เริ่มเรียน; ekparoli [w] เริ่มพูด; ekscii [w] เริ่มรู้
-ekipi [9] //(tr)// จัดเตรียมสิ่งที่จำเป็น, จัดหามาให้
+ekipi [9] //(tr)// จัดเตรียมสิ่งที่จำเป็น, จัดหามาให้; ekipaĵo/ekipo อุปกรณ์, เครื่องมือเครื่องใช้; ekipisto ผู้จัดหาอุปกรณ์ @13-12-2026 13:05:02@
 eklezio [9] {POL} {REL} นิกาย, สำนัก; {KRI} ศาสนจักร, คริสตจักร; ekleziulo {REL} นักบวช, พระ = kleriko @03-08-2024 23:52:10@ @13-04-2025 10:53:06@
-ekonomio [8] เศรษฐกิจ, แบบประหยัด; ekonomiisto [w] นักเศรษฐศาสตร์
-ekrano [9] จอภาพ, หน้าจอ
+ekonomio [8] 1. {EKON} เศรษฐกิจ, 2. {SCI} เศรษฐศาสตร์ = ekonomiko, 3. การจัดการอย่างประหยัดเป็นระบบ, 4. แบบประหยัด, การประหยัด; ekonomia ทางเศรษฐกิจ; ekonomiisto [w] นักเศรษฐศาสตร์; merkatekonomio {EKON} เศรษฐกิจแบบตลาด; planekonomio {EKON} เศรษฐกิจแบบวางแผน; Organizaĵo por Ekonomiaj Kunlaboro kaj Evoluigo {EKON} องค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) @13-12-2026 13:05:02@
+ekrano [9] 1. {FOT} {KOMP} {TEK} จอภาพ, หน้าจอ, 2. ฉากกั้น, เครื่องบัง (ความร้อน แสง รังสี), a) ฉากกั้นไฟ (หน้าเตาผิง) = ŝirmilo; ekrani //(tr)// บัง, กำบัง = ŝirmi; ekranego 1. {TEK} จอยักษ์, 2. ฉากกั้น; katodradia ekrano {FOT} จอหลอดรังสีแคโทด (CRT); likvakristala ekrano/LK-ekrano {FOT} จอผลึกเหลว (LCD); plasmekrano/plasmoekrano/plasma ekrano {FOT} จอพลาสมา; tuŝekrano {KOMP} จอสัมผัส; ekranbloko {KOMP} จอมอนิเตอร์; ekrankopio {KOMP} ภาพหน้าจอ @13-12-2026 13:05:02@
 eks- {UL} [9] //(pre)// พยางค์เติมหน้าแสดงความหมายเคยเป็น, อดีต-: eksprezidento [w] อดีตประธานธิบดี; eksiĝi [w] ลาออก
-ekscesa [x] มากเกินไป
-eksciti [7] //(tr)// ทำให้ตื่นเต้น, ทำให้ตื่นตัว
-ekskurso [7] การเดินทาง, การท่องเที่ยว, ทัศนศึกษา → vojaĝo
-ekspedi [9] //(tr)// ส่งไปตามที่อยู่
-ekspermento [8] การทดลอง
-eksplodi [8] //(ntr)// ระเบิด
+eksceso [x] 1. การกระทำที่เกินขอบเขต (ความพอดี ความถูกต้อง มนุษยธรรม), 2. ความเกินพอดี, ความมากเกินไป; ekscesa มากเกินไป, เกินพอดี @13-12-2026 13:05:02@
+eksciti [7] //(tr)// 1. {BIO} กระตุ้น, ทำให้ตื่นตัว, a) {FIZL} กระตุ้น (อวัยวะ ประสาทสัมผัส), b) {PSI} ทำให้ตื่นเต้น, ปลุกอารมณ์, 2. //(f)// ทำให้คึกคักขึ้น, โหมกระพือ; ekscito/eksciteco ความตื่นเต้น; ekscitiĝi //(ntr)// ตื่นเต้น, กระวนกระวาย; ekscitiĝo ความตื่นเต้นขึ้นมา; ekscitiĝema ตื่นเต้นง่าย, ฉุนง่าย @13-12-2026 13:05:02@
+ekskurso [7] การเดินทาง (ระยะสั้น), การท่องเที่ยว, ทัศนศึกษา → vojaĝo; ekskursi ไปทัศนศึกษา, ไปเที่ยว, เดินป่า @13-12-2026 13:05:02@
+ekspedi [9] {POSX} //(tr)// ส่งไปตามที่อยู่; ekspedo 1. การส่ง, 2. ของที่ส่ง; ekspedejo สำนักงานรับส่งของ; ekspedisto ผู้ส่งของ, บริษัทขนส่ง @13-12-2026 13:05:02@
+eksperimento [8] {SCI} การทดลอง; eksperimenti //(ntr)// ทดลอง; eksperimenta เชิงทดลอง; prieksperimenti //(tr)// ทดลองกับ; prieksperimentato {SCI} ผู้ถูกทดลอง, สิ่งที่ถูกทดลอง; posteksperimenta {SCI} หลังการทดลอง; besteksperimento/bestoeksperimento {BIO} การทดลองกับสัตว์ @13-12-2026 13:05:02@
+eksplodi [8] //(ntr)// 1. ระเบิด, 2. ระเบิดแตก (เพราะแรงดันภายใน), 3. //(f)// ระเบิดอารมณ์, 4. //(f)// ปะทุขึ้นอย่างฉับพลัน; eksplodo 1. การระเบิด, 2. การแตกระเบิด, 3. //(f)// การระเบิดอารมณ์, 4. //(f)// การปะทุ; eksplodaĵo {KEM} {MIL} {TEK} วัตถุระเบิด; eksplodema 1. {KEM} ระเบิดง่าย, 2. //(f)// โมโหง่าย; eksplodigi ทำให้ระเบิด, จุดระเบิด; eksplodigilo 1. {MIL} {TEK} ตัวจุดระเบิด, 2. //(evitinde)// วัตถุระเบิด; praeksplodo {AST} บิกแบง; eksploda konsonanto {FON} พยัญชนะกัก @13-12-2026 13:05:02@
 ekspluati [9] //(tr)// เอาเปรียบ, เบียดเบียน, เอาไปใช้ประโยชน์; ekspluato [w] การเอาเปรียบ, การเบียดเบียน, การเอาไปใช้ประโยชน์ @20-09-2024 21:02:16@
-eksporti [9] //(tr)// ส่งออก (สินค้า); eksporto [w] การส่งออก = eksportado, สินค้าส่งออก = eksportaĵo
-ekspozicio [9] งานนิทรรศการ
-ekster {UL} [1] //(prep)// ข้างนอก, ภายนอก ekstere [w] ข้างนอก, ภายนอก
-ekstra [x] เพิ่มเติมพิเศษ
-ekstrema [8] ขีดสุด
-ekvatoro [9] เส้นศุนย์สูตร
-ekvilibro [8] ความสมดุลย์ → balanco
-ekzakta [9] ถูกต้อง, ถูกต้องแม่นยำ
-ekzameni [7] //(tr)// สอบ; ekzameno [w] การสอบ; ekzameniĝi [w] //(ntr)// สอบ
-ekzekuti [9] //(tr)// ประหารชีวิต; ekzekuto [w] การประหารชีวิต; ekzekutejo [w] แดนประหาร, ลานประหาร; ekzekutisto [w] เพชฌฆาต
-ekzemplero [x] ฉบับ, เล่ม (หนังสือ เอกสาร)
-ekzemplo {UL} [4] ตัวอย่าง → specimeno
-ekzerci [7] //(tr)// ฝึกหัด; ekzerco [w] แบบฝึกหัด; ekzercaro [w] หนังสือแบบฝึกหัด
-ekzisti [5] //(ntr)// มีอยู่, มีชีวิตอยู่, มีขึ้น, ปรากฏ
-el {UL} [1] //(prep)// ออกจาก, มาจาก; el- //(pre)// แสดงถึงการออกมา: eliri [w] ออกมา, แสดงการกระทำจนถึงที่สุด (บางคำเท่านั้น): ellerni [w] เรียนจนถึงที่สุด, เรียนจนชำนาญ
-elasta [9] ยืดหยุ่น
-elefanto [8] {ZOO} ช้าง
-eleganta [8] ดูดี, สง่า
-elekti {UL} [4] //(tr)// เลือก → selekti
-elektro [7] ไฟฟ้า → kurento; elektrejo [w] โรงไฟฟ้า
-elektroniko [9] อิเล็กทรอนิกส์
-elemento [9] องค์ประกอบพื้นฐาน
+eksporti [9] //(tr)// 1. {EKON} ส่งออก (สินค้า), 2. {KOMP} ส่งออกข้อมูล (เอ็กซ์พอร์ต); eksporto {EKON} [w] 1. การส่งออก = eksportado, 2. สินค้าส่งออก = eksportaĵo; eksportado {EKON} การส่งออก; eksportaĵo {EKON} สินค้าส่งออก; eksportisto {EKON} ผู้ส่งออก @13-12-2026 13:05:02@
+ekspozicio [9] 1. งานนิทรรศการ, 2. สิ่งของที่จัดแสดง; ekspozicii //(tr)// จัดแสดง; ekspoziciejo {ARKI} ห้องนิทรรศการ, สถานที่จัดแสดง @13-12-2026 13:05:02@
+ekster {UL} [1] //(prep)// 1. ข้างนอก, ภายนอก, 2. พ้น, เลย (ขอบเขต), 3. //(arkaismo)// นอกจาก = krom; al ekster/ekster ...-n ออกไปข้างนอก; ekstera ภายนอก, ด้านนอก; ekstere [w] ข้างนอก, ภายนอก; eksteren ออกไปข้างนอก; ekstero/eksteraĵo ภายนอก, รูปลักษณ์ภายนอก; eksterigi 1. ย้ายออกไปข้างนอก, กีดกัน, 2. {PSI} แสดงออก (ความรู้สึก ความคิด); eksteriĝi 1. ออกไป, 2. เผยออกมา; eksterulo 1. คนนอก, 2. นักเรียนไปกลับ; ekster- //(pre)// นอก-, เกิน-: eksterordinara ไม่ธรรมดา, eksterlanda ต่างประเทศ, eksterleĝa ผิดกฎหมาย @13-12-2026 13:05:02@
+ekstra [x] 1. เพิ่มเติมพิเศษ, นอกเหนือ, 2. //(evitinde)// คุณภาพสูงพิเศษ @13-12-2026 13:05:02@
+ekstrema [8] 1. ไกลสุด, ปลายสุด, 2. ขีดสุด; ekstreme อย่างยิ่ง, สุด ๆ; ekstremo 1. ส่วนปลายสุด, 2. ความสุดขั้ว; ekstremaĵo ส่วนปลายสุด; ekstremeco ระดับสูงสุด, ความสุดขั้ว; ekstremismo {POL} ลัทธิสุดโต่ง; ekstremumo {MAT} ค่าสุดขีด; ekstremumiganto/ekstremumejo {MAT} จุดที่ให้ค่าสุดขีด @13-12-2026 13:05:02@
+ekvatoro [9] {GEOG} เส้นศูนย์สูตร @13-12-2026 13:05:02@
+ekvilibro [8] 1. ความสมดุล, ดุลยภาพ, 2. //(f)// ความสมดุล (ของอำนาจ คุณค่า) → balanco; ekvilibri 1. //(ntr)// อยู่ในภาวะสมดุล, 2. //(x)// ทรงตัว, รักษาสมดุล; ekvilibrigi //(tr)// ทำให้สมดุล; ekvilibristo {TEA} นักไต่เชือก, นักกายกรรมทรงตัว; malekvilibrigi //(tr)// ทำให้เสียสมดุล @13-12-2026 13:05:02@
+ekzakta [9] 1. ถูกต้อง, ถูกต้องแม่นยำ, 2. {SCI} แม่นตรง (ตามค่าทางทฤษฎี); ekzakte อย่างแม่นยำ, ตรงเป๊ะ @13-12-2026 13:05:02@
+ekzameni [7] //(tr)// 1. ตรวจสอบ, ตรวจดูอย่างละเอียด, 2. {PED} สอบ; ekzameno [w] 1. การตรวจสอบ, 2. {PED} การสอบ; ekzameniĝi [w] //(ntr)// สอบ, เข้ารับการสอบ; ekzamenisto ผู้คุมสอบ, ผู้ตรวจ; enirekzameno {PED} การสอบเข้า @13-12-2026 13:05:02@
+ekzekuti [9] {JUR} //(tr)// ประหารชีวิต; ekzekuto {JUR} [w] การประหารชีวิต; ekzekutejo [w] แดนประหาร, ลานประหาร; ekzekutisto [w] เพชฌฆาต; elektroekzekuti {JUR} //(tr)// ประหารด้วยไฟฟ้า @13-12-2026 13:05:02@
+ekzemplero [x] {TIP} {ZOO} ฉบับ, เล่ม (หนังสือ เอกสาร), ตัวอย่าง (หนึ่งในสิ่งชนิดเดียวกัน); provekzemplero ตัวอย่างสินค้า, ฉบับทดลอง @13-12-2026 13:05:02@
+ekzemplo {UL} [4] ตัวอย่าง, a) แบบอย่าง, b) ตัวอย่างยืนยัน, กรณี, c) {LIN} ตัวอย่างประกอบ (ทางไวยากรณ์) → specimeno; ekzemple เช่น, ตัวอย่างเช่น; ekzempligi //(tr)// ยกตัวอย่าง; kontraŭekzemplo 1. ตัวอย่างค้าน, 2. {MAT} ตัวอย่างค้าน; senekzempla ไม่เคยมีมาก่อน; kiaj ekzemple เช่น @13-12-2026 13:05:02@
+ekzerci [7] //(tr)// 1. ฝึกหัด, ฝึกฝน, 2. ฝึกใช้, ปฏิบัติ; ekzerco {PED} [w] แบบฝึกหัด; ekzercado การฝึกฝน; ekzercaro {PED} [w] หนังสือแบบฝึกหัด; ekzerciĝi ฝึกตนเอง; ekzerciteco ความชำนาญ (จากการฝึก); ekzercito ผู้ชำนาญ; stilekzerco {PED} แบบฝึกการเขียนเชิงลีลา @13-12-2026 13:05:02@
+ekzisti [5] //(ntr)// มีอยู่, มีชีวิตอยู่, มีขึ้น, ปรากฏ; ekzistado 1. การมีอยู่, 2. การดำรงชีวิต; ekzistismo/ekzistadismo {FIL} อัตถิภาวนิยม; ekzistaĵo สิ่งมีชีวิต, สิ่งที่มีอยู่; kunekzisto/kunekzistado การอยู่ร่วมกัน @13-12-2026 13:05:02@
+el {UL} [1] //(prep)// 1. ออกจาก, มาจาก (ข้างใน), 2. จาก (สภาพเดิม), 3. เพราะ, ด้วย (สาเหตุ ที่มา), 4. จาก (ในบรรดา), ในจำนวน, 5. ทำจาก, ประกอบด้วย; de el //(arkaismo)// จาก; elen ออกไปข้างนอก; eligi 1. ปล่อยออก, นำออก, 2. {KOMP} ส่งข้อมูลออก (เอาต์พุต), 3. {KRI} (พระจิต) เนื่องมาจาก; eligaĵo 1. สิ่งที่ถูกปล่อยออกมา, 2. {KOMP} ข้อมูลเอาต์พุต; eligo {KOMP} เอาต์พุต; eligilo 1. แหล่งกำเนิด (แสง ฯลฯ), 2. {KOMP} อุปกรณ์เอาต์พุต; eliĝi ออกไป; el- //(pre)// แสดงถึงการออกมา: eliri [w] ออกมา, แสดงการกระทำจนถึงที่สุด (บางคำเท่านั้น): ellerni [w] เรียนจนถึงที่สุด, เรียนจนชำนาญ @13-12-2026 13:05:02@
+elasta [9] 1. ยืดหยุ่น, 2. //(f)// ยืดหยุ่น, ปรับตัวได้ @13-12-2026 13:05:02@
+elefanto [8] {ZOO} ช้าง; elefanta 1. เกี่ยวกับช้าง, 2. ใหญ่เหมือนช้าง; elefantestro 1. ช้างจ่าฝูง, 2. ควาญช้าง = elefantisto; elefantisto ควาญช้าง @13-12-2026 13:05:02@
+eleganta [8] ดูดี, สง่า, a) (รูปลักษณ์) หรูหรา, เก๋, b) (กิริยา) สง่างาม, สุภาพ; eleganteco ความสง่างาม; elegantigi //(tr)// ทำให้สง่างาม; elegantiĝi //(ntr)// แต่งตัวให้ดูดี; elegantulo คนสง่า, คนแต่งตัวดี; maleleganta ไม่สง่า, เทอะทะ @13-12-2026 13:05:02@
+elekti {UL} [4] //(tr)// 1. เลือก, 2. {POL} เลือกตั้ง, 3. {REL} (พระเจ้า) ทรงเลือก → selekti; elekto การเลือก, การเลือกตั้ง; elektebla เลือกได้; elekteblo/elektebleco ตัวเลือก, ทางเลือก; elektema เลือกมาก, จู้จี้; elektita ที่ได้รับเลือก, ดีเด่น; alelekti เลือกเข้า (กลุ่ม คณะกรรมการ) @13-12-2026 13:05:02@
+elektro [7] {ELE} {FIZ} ไฟฟ้า → kurento; elektra 1. ที่ผลิตโดยไฟฟ้า, 2. เกี่ยวกับไฟฟ้า, ใช้ไฟฟ้า; elektrejo {ELE} {TEK} [w] โรงไฟฟ้า; elektrigi 1. แปลงเป็นไฟฟ้า, 2. ทำให้ใช้ไฟฟ้า = elektrizi; elektrigo/elektrigado {ELE} {TEK} การทำให้ใช้ไฟฟ้า; elektristo {ELE} ช่างไฟฟ้า; elektrujo แบตเตอรี่, แหล่งเก็บไฟฟ้า; elektrumi/elektri //(tr)// 1. {ELE} ทำให้มีประจุไฟฟ้า, 2. {MED} รักษาด้วยไฟฟ้า, 3. //(f)// ปลุกเร้า; akvelektra/akvoelektra {ELE} {TEK} (ไฟฟ้า) พลังน้ำ; atomelektrejo {ELE} {TEK} {FIZ} โรงไฟฟ้านิวเคลียร์; lumelektra {FIZ} โฟโตอิเล็กทริก; premelektra {FIZ} เพียโซอิเล็กทริก; elektrokvanto {ELE} ประจุไฟฟ้า; elektra fajrero {ELE} ประกายไฟฟ้า; elektra fluo {ELE} //(arkaismo)// กระแสไฟฟ้า = kurento; elektra kampintenso {ELE} ความเข้มสนามไฟฟ้า; elektra streĉo {ELE} //(arkaismo)// แรงดันไฟฟ้า = tensio @13-12-2026 13:05:02@
+elektroniko [9] {ELE} อิเล็กทรอนิกส์; elektronika ทางอิเล็กทรอนิกส์; elektronikisto วิศวกรอิเล็กทรอนิกส์ @13-12-2026 13:05:02@
+elemento [9] 1. ธาตุ, a) {FIL} ธาตุ (ดิน น้ำ ลม ไฟ), b) สภาพแวดล้อมตามธรรมชาติ, c) พลังธรรมชาติ (พายุ น้ำท่วม แผ่นดินไหว), d) {KEM} ธาตุเคมี, 2. องค์ประกอบพื้นฐาน, a) {PED} หลักมูลฐาน, b) ส่วนประกอบ (ของงานศิลปะ), 3. หน่วย, สมาชิก, a) {MAT} สมาชิก (ของเซต), b) {MAT} สมาชิก (ของเมทริกซ์); elementa 1. พื้นฐาน, ไม่อาจแยกย่อย, 2. เกี่ยวกับธาตุ, 3. ขั้นพื้นฐาน, เบื้องต้น; elemente โดยพื้นฐาน; parolelemento {GRA} ชนิดของคำ @13-12-2026 13:05:02@
 -em- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงถึงแนวโน้มที่มีต่อสิ่งใดสิ่งหนึ่ง: laborema [w] ขยัน; dormema [w] ง่วงนอน
-emajlo [9] เครื่องเคลือบ; emajli [w] //(tr)// เคลือบ
-embaraso [7] ความรู้สึกกังวลใจ, อาการคิดไม่ออก
-emerito [9] ผู้ที่เกษียณ; emeritiĝi [w] ปลดเกษียณ
-eminenta [8] มีชื่อเสียง, ทรงคุณวุฒิ; eminentulo [w] ผู้มีชื่อเสียง, ผู้ทรงคุณวุฒิ
-emocio [8] ความประทับใจ, ความซาบซึ้ง
-en {UL} [1] //(prep)// ใน; en ...n เข้าไปข้างใน
+emajlo [9] 1. {BELA} {TEK} เครื่องเคลือบ, สารเคลือบ, 2. {ANA} เคลือบฟัน; emajli {BELA} {TEK} [w] //(tr)// เคลือบ; ĉelemajlo/dratemajlo {BELA} เครื่องเคลือบลงยาแบบกั้นช่อง (คลัวซอนเน) @13-12-2026 13:05:02@
+embaraso [7] 1. สิ่งกีดขวาง, ความติดขัด, 2. สถานการณ์ลำบาก, อาการคิดไม่ออก, 3. ความรู้สึกกังวลใจ, ความอึดอัดใจ; embarasi //(tr)// 1. กีดขวาง, ทำให้ติดขัด, 2. //(f)// ทำให้ลำบากใจ, ทำให้อึดอัด; embarasa 1. น่าอึดอัดใจ, 2. อึดอัดใจ; embarasiĝi //(ntr)// 1. ติดขัด, 2. อึดอัดใจ, ลำบากใจ; malembarasi //(tr)// 1. ขจัดสิ่งกีดขวาง, 2. ช่วยให้พ้นความลำบาก; senembarase อย่างไม่ติดขัด, อย่างคล่องตัว @13-12-2026 13:05:02@
+emerito [9] ผู้ที่เกษียณ; emerita เกษียณแล้ว; emeriteco การเกษียณ; emeritiĝi [w] //(ntr)// ปลดเกษียณ; emeritiĝo การเกษียณ @13-12-2026 13:05:02@
+eminenta [8] 1. มีชื่อเสียง, ทรงคุณวุฒิ, 2. ดีเด่น, โดดเด่น; eminentulo [w] ผู้มีชื่อเสียง, ผู้ทรงคุณวุฒิ; eminentularo ชนชั้นนำ; maleminenta ธรรมดา, ไม่โดดเด่น @13-12-2026 13:05:02@
+emocio [8] 1. ความประทับใจ, ความซาบซึ้ง, 2. {FIL} อารมณ์ความรู้สึก; emocii //(tr)// ทำให้ซาบซึ้ง, ทำให้สะเทือนใจ; emocia น่าซาบซึ้ง, สะเทือนอารมณ์; emociiĝi //(ntr)// ซาบซึ้ง, สะเทือนใจ @13-12-2026 13:05:02@
+en {UL} [1] //(prep)// 1. ใน, a) ข้างใน, b) ใน (เวลา), c) ภายใน (ระยะเวลา), d) ใน (สภาพ), e) ใน (สถานการณ์), 2. en ...n เข้าไปข้างใน, a) เข้าไปใน (สถานที่), b) กลายเป็น (สภาพสุดท้าย); al en //(malofte)// เข้าไปข้างใน; ena ภายใน; ene ข้างใน; eno ส่วนใน; enigi //(tr)// 1. ใส่เข้าไป, 2. {KOMP} ป้อนข้อมูล; enigaĵo {KOMP} ข้อมูลที่ป้อน; enigo 1. การใส่เข้าไป, 2. {KOMP} การป้อนข้อมูล, อินพุต; enigilo {KOMP} อุปกรณ์อินพุต; eniĝi เข้าไป, แทรกเข้าไป; ene de //(prepoziciaĵo)// 1. ภายใน (สถานที่), 2. ภายใน (เวลา); en- //(pre)// เข้า-, ใน- @13-12-2026 13:05:02@
 -end- [0] //(suf)// พยางค์เติมท้ายให้ความหมายว่าต้อง: farenda [w] ต้องทำ; respondenda [w] ต้องตอบ
-energio [7] พลัง, พลังงาน
-enigmo [8] ปัญหาปริศนา
-enketi [9] //(x)// สำรวจ, สำรวจความเห็น; enketo [w] การสำรวจ, การสำรวจความเห็น; enketilo [w] แบบสำรวจ
-entrepreni [8] //(tr)// ดำเนินการ, จัดการ; entrepreno [w] การประกอบการ, กิจการ; entreprenejo [w] สถานประกอบการ; entreprenisto [w] ผู้ประกอบการ
-entuziasmo [x] ความกระตือรือร้น
-enui {UL} [7] //(ntr)// รู้สึกเบื่อ; enuiga [w] น่าเบื่อ → tedi
-envii {UL} [8] //(x)// อิจฉา → ĵaluza
+energio [7] 1. พลัง, ความมุ่งมั่น, 2. {FIZ} พลังงาน; energia 1. มีพลัง, 2. แข็งขัน, เด็ดเดี่ยว; energie อย่างแข็งขัน; akvenergio/akvoenergio {EKOL} {TEK} พลังงานน้ำ; kernenergio/atomenergio/nuklea energio {EKOL} {TEK} พลังงานนิวเคลียร์; fosilia energio {EKOL} {TEK} พลังงานฟอสซิล; renoviĝanta energio/renovigebla energio {EKOL} {TEK} พลังงานหมุนเวียน; sunenergio {EKOL} {TEK} พลังงานแสงอาทิตย์; tervarma energio/geoterma energio {EKOL} {TEK} พลังงานความร้อนใต้พิภพ; ventenergio/ventoenergio {EKOL} {TEK} พลังงานลม @13-12-2026 13:05:02@
+enigmo [8] 1. {SPO} ปัญหาปริศนา, ปริศนาทาย, 2. //(f)// เรื่องลึกลับ; enigma ลึกลับ, เข้าใจยาก; krucvortenigmo/vortkrucenigmo {SPO} ปริศนาอักษรไขว้ @13-12-2026 13:05:02@
+enketo [9] 1. การสืบสวน (ทางราชการ), 2. การสำรวจ, การสำรวจความเห็น; enketi [w] //(x)// สำรวจ, สำรวจความเห็น, สืบสวน; enketilo [w] แบบสำรวจ; enketisto ผู้สืบสวน, ผู้สำรวจ; opinienketo {POL} การสำรวจความคิดเห็น (โพล) @13-12-2026 13:05:02@
+entrepreni [8] //(tr)// ดำเนินการ, จัดการ, รับทำ; entrepreno [w] 1. การดำเนินการ, 2. โครงการ, งานที่รับทำ, 3. {EKON} การประกอบการ, กิจการ; entreprenejo [w] สถานประกอบการ; entreprenema กล้าริเริ่ม; entreprenisto {EKON} [w] ผู้ประกอบการ; kunkapitala entrepreno {EKON} กิจการร่วมค้า @13-12-2026 13:05:02@
+entuziasmo [x] ความกระตือรือร้น; entuziasma กระตือรือร้น; entuziasmi กระตือรือร้น, แสดงความกระตือรือร้น; entuziasmigi //(tr)// ทำให้กระตือรือร้น; entuziasmiĝi //(ntr)// เกิดความกระตือรือร้น; entuziasmulo/entuziasmemulo คนที่กระตือรือร้นง่าย, แฟนตัวยง @13-12-2026 13:05:02@
+enui {UL} [7] //(x)// รู้สึกเบื่อ; enua น่าเบื่อ, เบื่อหน่าย; enuo ความเบื่อหน่าย; enuiga [w] น่าเบื่อ; enuigi //(tr)// ทำให้เบื่อ; malenuigi ทำให้สนุก, ทำให้หายเบื่อ → tedi @13-12-2026 13:05:02@
+envii {UL} [8] //(x)// 1. อิจฉา, อยากได้ของคนอื่น, 2. ริษยา → ĵaluza; envio ความอิจฉา; enviema ขี้อิจฉา; enviinda น่าอิจฉา @13-12-2026 13:05:02@
 epidemio [x] {MED} โรคระบาด @06-10-2024 13:53:29@
-epoko [7] ยุค
+epoko [7] 1. จุดเปลี่ยนสำคัญ (ในประวัติศาสตร์), 2. {HIS} ยุค, สมัย, 3. //(evitinde)// ช่วงชีวิต, 4. {GEOL} สมัย (ธรณีกาล); glaciepoko/glacia epoko {PRA} ยุคน้ำแข็ง; malnovepoko {HIS} สมัยโบราณ; samepoka ร่วมสมัย; kuprepoko {ARKE} {PRA} ยุคทองแดง; bronzepoko {ARKE} {PRA} ยุคสำริด; ferepoko {ARKE} {PRA} ยุคเหล็ก; mezepoko {HIS} ยุคกลาง; mezepokisto นักประวัติศาสตร์ยุคกลาง; Nova Epoko/Novepokismo {REL} ขบวนการนิวเอจ; orepoko 1. {MIT} ยุคทอง (ในตำนาน), 2. //(f)// ยุคทอง; praepoko ยุคก่อนประวัติศาสตร์; ŝtonepoko {ARKE} {PRA} ยุคหิน; epokfara สำคัญทางประวัติศาสตร์ @13-12-2026 13:05:02@
 -er- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงการเป็นชิ้นเป็นอัน: mono [w] เงิน, monero [w] เหรียญ
-erari {UL} [4] //(ntr)// ผิด, ผิดผลาด; eraro [w] สิ่งที่ผิด, ข้อผิดพลาด
-escepti {UL} [8] //(tr)// ยกเว้น; escepto [w] ข้อยกเว้น
-esenco [8] แก่น, เนื้อหาหลัก
-eskapi [9] //(tr)// (el) หนี (จาก), หลบหนี
-eskimo [x] ชาวเอสกิโม
-Esperanto [8] ภาษาเอสเปรันโต; esperantisto [8] ผู้ใช้ภาษาเอสเปรันโต = Esperanto-parolanto; Esperantujo [w] สถานที่ที่มีคนพูดภาษาเอสเปรันโต; Esperantologio [w] เอสเปรันโตศึกษา
+erari {UL} [4] //(ntr)// 1. ผิด, ผิดพลาด, เข้าใจผิด, 2. ทำผิด (ทางศีลธรรม), 3. //(arkaismo)// หลงทาง; eraro [w] 1. สิ่งที่ผิด, ข้อผิดพลาด, 2. ความผิด, บาป; erara ผิด, ไม่ถูกต้อง; erarema ผิดพลาดได้; erarigi //(tr)// ทำให้เข้าใจผิด, หลอก; senerara ไม่มีข้อผิดพลาด, ถูกต้อง; senseraro/senteraro {FIL} {PSI} ภาพลวงประสาทสัมผัส; skriberaro {TIP} คำผิด, การสะกดผิด @13-12-2026 13:05:02@
+escepti {UL} [8] //(tr)// ยกเว้น; escepto [w] ข้อยกเว้น; escepta พิเศษ, ผิดธรรมดา; escepte 1. เป็นกรณีพิเศษ, 2. ยกเว้น = escepte de; senescepte โดยไม่มีข้อยกเว้น; escepte de //(prepoziciaĵo)// ยกเว้น, นอกจาก; escepte se //(dependiga konjunkcio)// เว้นแต่ว่า @13-12-2026 13:05:02@
+esenco [8] 1. {FIL} แก่น, สาระสำคัญ, 2. เนื้อหาหลัก, หัวใจ, 3. หัวน้ำหอม, สารสกัดเข้มข้น, 4. {KRI} พระสาระ (ของตรีเอกภาพ); esenca 1. เป็นแก่นแท้, 2. สำคัญที่สุด, จำเป็น; esencaĵo เรื่องสำคัญที่สุด, หัวใจ; esencismo {FIL} สารัตถนิยม; samesenca {KRI} มีพระสาระเดียวกัน; similesenca {KRI} มีพระสาระคล้ายกัน @13-12-2026 13:05:02@
+eskapi [9] //(x)// //(el)// 1. หนี (จาก), หลบหนี, รอดพ้น, 2. ปลดตัวเองให้หลุดพ้น; eskapo การหลบหนี; eskapismo การหนีความจริง @13-12-2026 13:05:02@
+eskimo [x] ชาวเอสกิโม = inuito; eskima เกี่ยวกับชาวเอสกิโม @13-12-2026 13:05:02@
+Esperanto [8] 1. {ESP} {LIN} ภาษาเอสเปรันโต, 2. {PERS} นามปากกาของซาเมนฮอฟ (ดอกเตอร์เอสเปรันโต); esperanta {ESP} {LIN} เกี่ยวกับเอสเปรันโต; esperante {ESP} {LIN} เป็นภาษาเอสเปรันโต, แบบเอสเปรันโต; esperantido {ESP} {LIN} ภาษาประดิษฐ์ที่แตกมาจากเอสเปรันโต; esperantigo {ESP} {LIN} การแปลงเป็นเอสเปรันโต; esperantismo 1. {ESP} อุดมการณ์เอสเปรันโต, 2. {LIN} สำนวนเฉพาะของเอสเปรันโต; esperantisto {ESP} [8] ผู้ใช้ภาษาเอสเปรันโต = Esperanto-parolanto; esperantistaro ประชาคมเอสเปรันโต; esperantisteco ความเป็นผู้ใช้เอสเปรันโต; Esperantujo {ESP} [w] สถานที่ที่มีคนพูดภาษาเอสเปรันโต, โลกเอสเปรันโต = Esperantio; esperantumi {ESP} //(ntr)// ใช้ภาษาเอสเปรันโตและทำกิจกรรมเอสเปรันโต; praesperanto {ESP} เอสเปรันโตต้นแบบ (ก่อนปี 1887); Esperantologio [w] เอสเปรันโตศึกษา @13-12-2026 13:05:02@
 esperi {UL} [4] //(x)// หวัง; espero [w] ความหวัง; esperanto [w] ผู้ที่มีความหวัง, ผู้ที่กำลังหวัง; espereble หวังว่า, น่าจะ; esperiga อย่างมีความหวัง; malesperi //(x)// หมดหวัง, สิ้นหวัง; malespero ความหมดหวัง, ความสิ้นความ; malespera หมดหวัง, สิ้นหวัง; malesperigi/senesperigi ทำให้หมดหวัง, ทำให้สิ้นหวัง; senespera ไม่มีหวัง, สิ้นหวัง, หมดหวัง @09-01-2025 12:14:27@
-esplori [7] //(tr)// สำรวจ; esploristo [w] นักสำรวจ, นักวิจัย
-esprimi {UL} [7] //(tr)// แสดง, กล่าว
-establi [9] //(tr)// สถาปนา, ก่อตั้ง
-esti {UL} [2] //(ntr)// เป็น, อยู่, คือ; ĉeesti [w] เข้าร่วม; estigi [9] เป็นเหตุ, ทำให้เกิดขึ้น; foresti [w] จากไปไกล
-estimi {UL} [5] //(tr)// เคารพ → respekti
+esplori [7] //(tr)// สำรวจ, ตรวจสอบ, ค้นคว้า, วิจัย; esplora เกี่ยวกับการสำรวจ, เชิงวิจัย; esploro การสำรวจ, การวิจัย; esplorema ช่างสงสัย, ใฝ่รู้; esploristo [w] นักสำรวจ, นักวิจัย; esploro kaj evoluigo/esplorado kaj evoluigo {EKON} //(frazaĵo)// การวิจัยและพัฒนา (R&D) @13-12-2026 13:05:02@
+esprimi {UL} [7] //(tr)// แสดง, กล่าว, แสดงออก; esprimo 1. การแสดงออก, 2. {LIN} สำนวน, วิธีพูด, 3. {MAT} {KOMP} นิพจน์; esprimaĵo 1. สำนวน, 2. {MAT} //(arkaismo)// นิพจน์; esprimiĝi ถูกแสดงออก, ปรากฏ; esprimilo 1. เครื่องมือในการแสดงออก, 2. {LIN} {KOMP} วิธีทางภาษาในการแสดงความหมาย; esprimisma แบบเอ็กซ์เพรสชันนิสม์; esprimismo {BELA} ลัทธิเอ็กซ์เพรสชันนิสม์; dankesprimo คำขอบคุณ; subesprimo {MAT} {KOMP} นิพจน์ย่อย; vizaĝesprimo สีหน้า; sin esprimi แสดงความคิดความรู้สึกของตน @13-12-2026 13:05:02@
+establi [9] //(tr)// 1. สถาปนา, ก่อตั้ง, 2. ทำให้เป็นที่ยอมรับ (บรรทัดฐาน ทฤษฎี); establo 1. การก่อตั้ง, 2. = establaĵo; establaĵo {EKON} {POL} สถาบัน, องค์กร; establejo {EKON} {POL} สถานประกอบการ, ที่ทำการ; establiĝi //(ntr)// ก่อตั้งขึ้น, ตั้งรกราก @13-12-2026 13:05:02@
+esti {UL} [2] //(ntr)// 1. มีอยู่, 2. อยู่ (ในที่ใด สภาพใด), 3. เป็น, คือ, 4. ถูก... (กับกริยาช่อง), 5. (รู้สึกว่า) เป็น; estadi 1. อยู่เรื่อยไป, 2. แวะเวียนไปเป็นประจำ; estaĵo 1. สิ่งที่มีอยู่, 2. แก่นแท้ = esenco, 3. สิ่งมีชีวิต; estigi [9] เป็นเหตุ, ทำให้เกิดขึ้น; estiĝi เกิดขึ้น; estulo สิ่งมีชีวิต (คน สัตว์ วิญญาณ); estanta 1. ที่มีอยู่, ปัจจุบัน, 2. {GRA} ปัจจุบันกาล; estanteco {GRA} ปัจจุบัน, ปัจจุบันกาล; estinta 1. ในอดีต, 2. {GRA} อดีตกาล; estinteco 1. อดีต, 2. {GRA} อดีตกาล; estonta 1. ในอนาคต, 2. {GRA} อนาคตกาล; estonteco 1. อนาคต, 2. {GRA} อนาคตกาล; estonto คนในอนาคต; ĉeesti [w] //(x)// เข้าร่วม; ĉeesto การเข้าร่วม, การอยู่ด้วย; ĉieesto การมีอยู่ทุกหนแห่ง; ekesti //(ntr)// เริ่มมี, เกิดขึ้น; enesti อยู่ใน; foresti [w] //(ntr)// จากไปไกล, ไม่อยู่; foresto การไม่อยู่, การขาด; kunesti //(x)// อยู่ด้วยกัน; malesti //(ntr)// ไม่มี, ขาด; malĉeesti ไม่มาร่วม, ขาด; neesto การไม่มีอยู่; marestaĵo {ZOO} สัตว์ทะเล; ĉeeste de/en ĉeesto de //(prepoziciaĵo)// ต่อหน้า; tio estas (t.e.) กล่าวคือ @13-12-2026 13:05:02@
+estimi {UL} [5] //(tr)// เคารพ, นับถือ → respekti; estimo ความเคารพนับถือ; estiminda น่านับถือ; malestimi //(tr)// ดูถูก, ดูหมิ่น; malestime อย่างดูถูก; malestimigi ทำให้ถูกดูหมิ่น; malestiminda น่ารังเกียจ, น่าดูถูก; malestimo การดูหมิ่น; memestimo {PSI} การเห็นคุณค่าในตนเอง, ความภาคภูมิใจในตนเอง @13-12-2026 13:05:02@
 estingi {UL} [6] //(tr)// ดับ (ไฟ); estingiĝi [w] ไฟดับ, หยุดส่องแสง; brulestingisto/fajroestingisto [w] นักดับเพลิง; fajrestingilo [w] อุปกรณ์ดับเพลิง @25-10-2024 12:03:43@
 -estr- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงการเป็นหัวหน้า: urbo [w] เมือง, urbestro [w] เจ้าเมือง; estro [w] ผู้นำ, หัวหน้า = ĉefo
 -et- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงขนาดที่เล็ก: hundo [w] สุนัข, hundeto [w] สุนัขตัวเล็ก
-etaĝo {UL} [7] ชั้นของอาคาร
-etapo [9] ลำดับ, ขั้น, ระยะการเดินทาง
-etato [9] เอกสารทางการ
-etendi [7] //(tr)// ยื่น, ทำให้...ยาว
-eterna {UL} [7] ตลอดไป, ชั่วนิรันดร์
-etikedo [x] ป้าย, ฉลาก
-etiketo [x] มรรยาท, ข้อปฏิบัติ; ~ etikedo
-etoso [x] บรรยากาศ →medio
-Eŭropo [9] {GEOG} ทวีปยุโรป; eŭropano [w] ชาวยุโรป
-evento [9] งาน, กิจกรรม
-eventuala [x] ที่เป็นไปได้, ที่เกิดขึ้นได้
-evidenta [7] ชัดเจน
-eviti [7] //(tr)// หลีกเลี่ยง; evitinda [w] ควรหลีกเลี่ยง
-evolui [7] //(ntr)// พัฒนา = disvolvi; evoluo [w] การพัฒนา
-ezoko [8] {ZOO} ปลาน้ำจืดขนาดใหญ่ชนิดหนึ่ง
+etaĝo {UL} [7] 1. {ARKI} ชั้นของอาคาร, 2. ชั้น, ระดับ (หนึ่งในหลายระดับ); etaĝareto //(arkaismo)// ชั้นวางของ; etaĝigi //(tr)// จัดเป็นชั้น ๆ; beletaĝo {ARKI} ชั้นหรู (มักเป็นชั้นเหนือชั้นล่าง); interetaĝo/duonetaĝo {ARKI} ชั้นลอย; subteretaĝo/subetaĝo/keletaĝo {ARKI} ชั้นใต้ดิน; teretaĝo {ARKI} ชั้นล่าง @13-12-2026 13:05:02@
+etapo [9] 1. ระยะการเดินทาง, 2. จุดแวะพัก, 3. ลำดับ, ขั้น, ระยะ @13-12-2026 13:05:02@
+etato [9] 1. //(malofte)// เอกสารทางการ (บัญชี ตาราง), 2. {EKON} บัญชีรายชื่อพนักงานประจำ, อัตรากำลัง, 3. //(evitinde)// สถานะ; etata 1. เกี่ยวกับบัญชี, 2. {EKON} อยู่ในอัตรา, เป็นพนักงานประจำ; bienetato {JUR} //(malofte)// ทะเบียนที่ดิน; eksteretata 1. ไม่อยู่ในบัญชี, 2. {EKON} นอกอัตรา, ลูกจ้างภายนอก; plenetata {EKON} เต็มเวลา; riĉaĵetato {JUR} //(malofte)// บัญชีทรัพย์สิน @13-12-2026 13:05:02@
+etendi [7] //(tr)// 1. ยื่น, ทำให้...ยาว, เหยียด, 2. แผ่, กางออก, 3. {TEK} รีด (โลหะ) ให้ยาวบาง, 4. //(f)// แผ่ขยาย; etendiĝi 1. ยืดออก, ทอดยาว, 2. แผ่ออก, 3. ครอบคลุม (พื้นที่ เวลา), 4. //(f)// แพร่ขยาย; etendiĝo การแผ่ขยาย, ขอบเขต; etendaĵo ส่วนที่ยื่นออกไป; etendebla {TEK} ยืดได้, ขยายได้; disetendi แผ่ออก, กางออก; sin etendi 1. เหยียดแขนขา, บิดขี้เกียจ, 2. ทอดยาว @13-12-2026 13:05:02@
+eterna {UL} [7] 1. ตลอดไป, ชั่วนิรันดร์, 2. ไม่มีที่สิ้นสุด, 3. {ESP} ยาวนานไม่รู้จบ; eterne ตลอดกาล; eternigi ทำให้คงอยู่ตลอดไป; Eternulo {BIB} พระยาห์เวห์, องค์พระผู้เป็นเจ้า @13-12-2026 13:05:02@
+etikedo [x] 1. ป้าย, ฉลาก, 2. {KOMP} แท็ก; etikedi 1. ติดป้าย, ติดฉลาก, 2. //(f)// ตีตรา, เหมารวม @13-12-2026 13:05:02@
+etiketo [x] 1. มรรยาท, ข้อปฏิบัติ, 2. ป้าย, ฉลาก = etikedo; retetiketo {KOMP} มารยาทในการใช้อินเตอร์เน็ต (เน็ตติเกต) @13-12-2026 13:05:02@
+etoso [x] 1. บรรยากาศ → medio, 2. {KOMP} ธีม (ของโปรแกรม); bonetosa บรรยากาศดี, อบอุ่น @13-12-2026 13:05:02@
+Eŭropo [9] 1. {GEOG} ทวีปยุโรป, 2. {MIT} ยูโรปา (หญิงสาวในตำนานกรีก), 3. {AST} ยูโรปา (ดวงจันทร์ของดาวพฤหัสบดี); eŭropa แห่งยุโรป, เกี่ยวกับยุโรป; eŭropano [w] ชาวยุโรป; Mez-Eŭropo/Mezeŭropo ยุโรปกลาง @13-12-2026 13:05:02@
+evento [9] งาน, กิจกรรม, เหตุการณ์สำคัญ; misevento เหตุการณ์ไม่พึงประสงค์, เหตุขัดข้อง @13-12-2026 13:05:02@
+eventuala [x] ที่เป็นไปได้, ที่เกิดขึ้นได้; eventuale ถ้าเป็นไปได้, อาจจะ; eventualaĵo/eventualo เหตุที่อาจเกิดขึ้น @13-12-2026 13:05:02@
+evidenta [7] ชัดเจน, เห็นได้ชัด; evidente อย่างแน่นอน, เห็นได้ชัด; evidentaĵo 1. สิ่งที่เห็นได้ชัด, 2. หลักฐาน, สิ่งบ่งชี้; evidenteco ความชัดเจน; evidentigi //(tr)// ทำให้ชัดเจน, แสดงให้เห็น; evidentiĝi //(ntr)// ปรากฏชัด @13-12-2026 13:05:02@
+eviti [7] //(tr)// 1. หลีกเลี่ยง (ไม่ให้พบ), 2. หลบ, เลี่ยง; evitema ชอบหลบเลี่ยง; evitebla หลีกเลี่ยงได้; evitigi //(tr)// ช่วยให้พ้น; evitinda [w] ควรหลีกเลี่ยง; neevitebla หลีกเลี่ยงไม่ได้; neeviteblo/neevitebleco ความหลีกเลี่ยงไม่ได้; maleviti //(tr)// เผชิญหน้า, ท้าทาย @13-12-2026 13:05:02@
+evolui [7] //(ntr)// พัฒนา, วิวัฒน์ = disvolvi; evoluigi //(tr)// พัฒนา (สิ่งใด); evoluo [w] 1. การพัฒนา, วิวัฒนาการ, 2. การเปลี่ยนแปลงทีละน้อย; evoluismo/evoluteorio/teorio de evoluo {BIO} {SCI} ทฤษฎีวิวัฒนาการ @13-12-2026 13:05:02@
+ezoko [8] {ZOO} ปลาไพค์ (ปลาน้ำจืดขนาดใหญ่ชนิดหนึ่ง); ezokoformaj {ZOO} อันดับปลาไพค์ @13-12-2026 13:05:02@
 <!-- F -->
 fabelo [9] นิทาน
 fabo [9] ถั่วชนิดหนึ่ง
@@ -777,78 +776,78 @@ fuŝi [9] //(tr)// ทำ...ผิด, ทำ...ผิดพลาด, ทำ...
 futbalo [x] ฟุตบอล = piedpilko; futbalisto [w] นักฟุตบอล
 futo [x] ฟุต (มาตราวัด) → colo
 <!-- G -->
-gaja {UL} [4] ร่าเริง, เบิกบานใจ; malgaja [w] หดหู่
-gajni {UL} [4] //(tr)// ได้รับ (จากความพยายามหรือจากการเสี่ยงโชค) → akiri, ricevi
-galo [9] น้ำดี; galveziko [w] ถุงน้ำดี; galdukto [w] ท่อน้ำดี
-galoŝo [9] รองเท้ายางกันน้ำ
-gambo [x] ขา
-gamo [x] บันไดเสียง, เสียง, สิ่งทั้งหมด
-ganto {UL} [8] ถุงมือ
-garaĝo [8] โรงรถ
-garantii [8] //(x)// การันตี, รับรอง; garantio [w] การันตี, การรับรอง
-garbo [9] มัด, กอง, ฝ่อน (พืช) → fasko
-gardi {UL} [5] //(tr)// คุ้มครอง, ป้องกัน; gardisto [w] คนคุ้มครอง; singardi [9] รอบคอบ, ระมัดระวัง
-garni [9] //(tr)// ทำให้สมบูรณ์, ตกแต่ง
-gaso [6] แก๊ส, ก๊าซ
-gasto {UL} [6] แขก; gastigi [w] รับเป็นแขก; gastejo [w] โรงแรมขนาดเล็ก; เกสต์เฮาส์
-gastronomio [x] ศิลปะการชิม, ศิลปะการทำอาหาร
-gazeto [4] นิตยสาร → revuo
+gaja {UL} [4] 1. ร่าเริง, เบิกบานใจ, 2. //(f)// (สิ่ง) ที่ทำให้ร่าเริง; gaji //(ntr)// ร่าเริง, สนุกสนาน; gajigi ทำให้ร่าเริง; gajiga น่าขบขัน, ทำให้ร่าเริง; malgaja [w] หดหู่, ไม่สดชื่น, เศร้าซึม; malgaji เศร้าซึม; malgajigi ทำให้หดหู่; malgajo ความหดหู่, ความเศร้าซึม; Gajo {NOM} ไกอุส (ชื่อผู้ชาย) @13-12-2026 12:35:00@
+gajni {UL} [4] //(tr)// 1. {EKON} ได้รับ, หาได้ (จากความพยายาม), 2. ได้รับ, ชนะ (จากการเสี่ยงโชค) → akiri, ricevi; gajno {EKON} 1. การได้รับ, 2. ผลกำไร, รายได้; malgajni {EKON} //(tr)// เสีย, แพ้, ขาดทุน = perdi @13-12-2026 12:35:00@
+galo [9] 1. {ANA} น้ำดี, 2. //(f)// ความโกรธ, ความขมขื่น; galveziko/gala veziko {ANA} [w] ถุงน้ำดี; galdukto {ANA} [w] ท่อน้ำดี @13-12-2026 12:35:00@
+galoŝo [9] 1. {TEKS} รองเท้ายางกันน้ำ (สวมทับรองเท้า), 2. {TEKS} รองเท้าหนังพื้นไม้ = lignoŝuo @13-12-2026 12:35:00@
+gambo [x] {ANA} ขา (ทั้งขา ตั้งแต่ต้นขาถึงเท้า) = kruro @13-12-2026 12:35:00@
+gamo [x] 1. {MUZ} บันไดเสียง, 2. //(f)// ชุด, ลำดับ, สิ่งทั้งหมด (ตั้งแต่ต้นจนจบ); gami //(ntr)// //(malofte)// เรียงลำดับ, แปรผัน (ตั้งแต่...ถึง...) @13-12-2026 12:35:00@
+ganto {UL} [8] {TEKS} ถุงมือ; ganti //(tr)// สวมถุงมือให้; gantisto คนทำหรือขายถุงมือ; ferganto {MIL} {HIS} ถุงมือเหล็ก (ของอัศวิน); duonganto {TEKS} ถุงมือครึ่งนิ้ว; pugnoganto/mufganto {TEKS} ถุงมือแบบนิ้วโป้งแยก, นวม @13-12-2026 12:35:00@
+garaĝo [8] {ARKI} โรงรถ, อู่รถ @13-12-2026 12:35:00@
+garantii [8] //(x)// 1. การันตี, รับประกัน, รับรอง, 2. ยืนยันว่าจริงแน่นอน, 3. ทำให้มั่นใจ, ทำให้แน่นอน; garantio [w] 1. การันตี, การรับประกัน, 2. หลักประกัน = garantiaĵo, 3. //(f)// ความมั่นใจ; garantia ที่รับประกัน; garantiaĵo {JUR} {EKON} หลักทรัพย์ค้ำประกัน, เงินประกัน; garantianto {JUR} {EKON} ผู้ค้ำประกัน; garantiulo {JUR} {MIL} ตัวประกัน = ostaĝo @13-12-2026 12:35:00@
+garbo [9] 1. ฟ่อน (พืช), a) {AGR} ฟ่อนข้าว, b) มัด (ลำต้นพืช), 2. //(f)// มัด, กำ (ของยาว ๆ) → fasko; garbejo {AGR} ยุ้งฉาง; garbigi {AGR} //(tr)// มัดเป็นฟ่อน @13-12-2026 12:35:00@
+gardi {UL} [5] //(tr)// 1. คุ้มครอง, ป้องกัน, a) ปกป้อง (จากอันตราย), b) {MIL} เฝ้า, คุมไว้ (ไม่ให้ก่อเหตุ), c) (สิ่ง) กำบัง, 2. รักษา, a) เก็บไว้ใช้, b) เก็บรักษา; garde 1. เพื่อคุ้มครอง, 2. อย่างระวัง; gardo 1. การเฝ้ายาม, 2. //(evitinde)// หน่วยยาม; gardado การดูแลรักษา; gardilo {ELE} เบรกเกอร์, ฟิวส์; gardisto [w] คนคุ้มครอง, ยาม, ผู้เฝ้า; gardistejo ป้อมยาม; antaŭgarda ป้องกันไว้ก่อน; antaŭgardi {MED} //(tr)// ป้องกันไว้ก่อน; prigardi ปกป้อง; sengardulo/nesingardulo คนประมาท; sin gardi [9] ระวังตัว; singarda/sigarda รอบคอบ, ระมัดระวัง; singardo/singardeco ความระมัดระวัง; singardema ระมัดระวังอยู่เสมอ; arbargardisto เจ้าหน้าที่พิทักษ์ป่า; arestgardisto/karcergardisto ผู้คุมนักโทษ; domgardisto ภารโรง, คนดูแลบ้าน; kampogardisto {AGR} ผู้ดูแลไร่นา; korpogardisto บอดี้การ์ด, ผู้คุ้มกัน; noktogardisto ยามกลางคืน; limgardejo {MIL} ด่านชายแดน; limgardisto {MIL} ทหารรักษาชายแดน; pacgardisto ผู้รักษาสันติภาพ; plaĝogardisto ไลฟ์การ์ด (ชายหาด); pordogardisto คนเฝ้าประตู; relgardisto {FER} คนเฝ้าทางรถไฟ @13-12-2026 12:35:00@
+garni [9] //(tr)// 1. เสริม, เสริมให้แข็งแรง, 2. {KUI} ทำให้สมบูรณ์, เติม (ให้ครบตามหน้าที่), 3. ตกแต่ง, ประดับ, 4. (สิ่ง) ใช้ตกแต่ง; garnaĵo/garnilo {KUI} เครื่องประดับ, เครื่องเคียง, ของตกแต่ง @13-12-2026 12:35:00@
+gaso [6] 1. {FIZ} แก๊ส, ก๊าซ, 2. แก๊สเชื้อเพลิง; gasa {FIZ} เป็นก๊าซ, ใช้แก๊ส; gaseca มีสมบัติเป็นก๊าซ; gasigi //(tr)// ทำให้เป็นก๊าซ; gasujo ถังแก๊ส; brulgaso/lumgaso/hejtgaso แก๊สเชื้อเพลิง; forcejgaso {EKOL} ก๊าซเรือนกระจก; kuirgaso แก๊สหุงต้ม; larmogaso/larmiga gaso แก๊สน้ำตา; mingaso แก๊สในเหมืองถ่านหิน; skistogaso แก๊สจากหินดินดาน; tergaso ก๊าซธรรมชาติ; venengaso/murdgaso แก๊สพิษ; nobla gaso/inerta gaso {KEM} แก๊สเฉื่อย, แก๊สมีตระกูล; mustarda gaso {KEM} แก๊สมัสตาร์ด; gasbeko {TEK} หัวเตาแก๊ส @13-12-2026 12:35:00@
+gasto {UL} [6] 1. แขก, 2. แขก (ของโรงแรม ร้านอาหาร), ลูกค้า; gasti //(ntr)// 1. เป็นแขก, ไปพักกับ, 2. (งาน) จัดขึ้น ณ ที่ซึ่งได้รับเชิญ; gastigi [w] 1. รับเป็นแขก, ต้อนรับ, 2. เป็นเจ้าภาพ (จัดงาน); gastejo [w] โรงแรมขนาดเล็ก, เกสต์เฮาส์; gastiganto 1. เจ้าบ้าน, เจ้าภาพ, 2. {EKOL} ตัวถูกอาศัย (ของปรสิต); gastama/gastigema มีอัธยาศัยดี, ชอบต้อนรับแขก; gastamo/gastameco ความมีอัธยาศัย, การต้อนรับขับสู้; engastiĝi //(ntr)// เข้าพัก; malgastama ไม่ต้อนรับแขก, ไม่น่าอยู่; junulargastejo โฮสเทลเยาวชน @13-12-2026 12:35:00@
+gastronomio [x] {KUI} ศิลปะการชิม, ศิลปะการทำอาหาร, ศาสตร์การกินดื่ม @13-12-2026 12:35:00@
+gazeto [4] {TIP} นิตยสาร, หนังสือพิมพ์, วารสาร → revuo; gazeta เกี่ยวกับหนังสือพิมพ์; gazetaro สื่อสิ่งพิมพ์ (ทั้งหมด); gazetisto นักหนังสือพิมพ์; gazetistaro วงการหนังสือพิมพ์; klaĉgazeto/bulvarda gazeto หนังสือพิมพ์แท็บลอยด์, หนังสือพิมพ์ซุบซิบ; modgazeto นิตยสารแฟชั่น; murgazeto หนังสือพิมพ์ติดผนัง, บอร์ด; taggazeto {TIP} หนังสือพิมพ์รายวัน = ĵurnalo; viva gazeto {TEA} ละครข่าวเสียดสี @13-12-2026 12:35:00@
 ge- {UL} [0] //(pre)// พยางค์เติมหน้าเพื่อแสดงถึงทั้งสองเพศ: gepatroj พ่อแม่, geamikoj เพื่อนชายหญิง
-gelateno [9] {ZOO} เจละติน
-generacio [x] ยุค, ชั่วคน, เจเนอเรชัน
-generalo [x] พลเอก, นายพล
-genio [8] ความอัจฉริยะ, อัจฉริยภาพ; geniulo [w] คนเก่ง, คนอัจฉริยะ
-gento [9] ชนชาติ, เชื้อชาติ
-genuo {UL} [5] หัวเข่า
-geografio [9] ภูมิศาสตร์
-gesto [8] ท่าทาง; gesti [w] //(ntr)// ทำท่าทาง
-giĉeto [x] ช่องขายตั๋ว, เคาน์เตอร์จำหน่ายตั๋ว
-giganto [x] ยักษ์
-girlando [9] พวงดอกไม้, พวงมาลัย
-glacio {UL} [5] น้ำแข็ง; glaciaĵo [w] ไอศกรีม
-gladi [8] //(tr)// รีด(ผ้า); gladilo [w] เตารีด
-glaso {UL} [4] แก้ว, ถ้วยแก้ว
-glata {UL} [7] เรียบ
-glavo {UL} [9] มีดดาบ; glavingo [w] ฝักมีดดาบ
-gliti {UL} [6] //(ntr)// ลื่น, ลื่นไถล
-globo [7] ลูกโลก, โลก
-gloro {UL} [7] การสรรเสริญ, เชิดชู, การสดุดี
-gluo [7], gluaĵo/gluilo [w] กาว; glui [w] //(tr)// ติดกาว
-gluti {UL} [6] //(tr)// กลืน
-gobio [9] {ZOO} ปลาบู่
-golfo [8] อ่าว, {SPO} กอล์ฟ
-golo [x] ประตูฟุตบอล
-gorĝo {UL} [7] ลำคอ
-gracia [7] สวยงาม, งดงาม, นิ่มนวล
-grado [7] ระดับ, เกรด, องศา
-grajno [8] เม็ด (ลักษณะเป็นเม็ด)
-gramatiko [9] {LIN} ไวยากรณ์
-grambli [9] //(ntr)// กรีดร้อง
-gramo [9] กรัม
-granda {UL} [2] ใหญ่; grandeco [w] ความใหญ่; malgranda [w] เล็ก
-grandioza [9] อลังการ; ใหญ่โตมโหฬาร
-graso {UL} [6] ไขมัน, น้ำมัน; grasa [w] เป็นมัน, อ้วน
-grati {UL} [9] //(tr)// ข่วน, เกา; grato [w] รอยข่วน
-gratuli {UL} [8] //(tr)// แสดงความยินดี: Gratulojn! ขอแสดงความยินดีด้วย
-grava {UL} [2] สำคัญ; gravulo [w] บุคคลสำคัญ
-graveda [9] ท้อง, ตั้งครรภ์; gravediĝi [w] ตั้งท้อง, ตั้งครรภ์; gravedulino [w] คนท้อง, หญิงตั้งครรภ์
-grego [9] {ZOO} ฝูงสัตว์
-greno [5] ธัญพืช
-grimaci [9] //(ntr)// ทำหน้าหน้าตาบูด, ทำหน้าบึ้ง
-grimpi [7] (sur) //(ntr)// ปีน
-grinci [9] //(ntr)// เสียงดังเอี๊ยด, เสียงดังครูด
-gripo [9] ไข้หวัดใหญ่
-griza {UL} [5] สีเทา
-groto [9] ถ้ำประดิษฐ์
-grundo [7] ดิน
-gruo [9] {ZOO} นกกระเรียน
-grupo [5] กลุ่ม; grupano [w] สมาชิกในกลุ่ม
-gudro [9] น้ำมันดิน
-gumo [9] ยางไม้, กาวยางไม้; maĉgumo [w] หมากฝรั่ง
-gusto {UL} [7] รสชาติ; gustumi [9] //(tr)// ชิม
-guto {UL} [6] หยด; guti [w] //(ntr)// หยดลงมา
-gvardio [9] ทหารองครักษ์
-gvidi [6] //(tr)// นำทาง, นำเที่ยว, แนะนำ; gvidisto [w] คนนำทาง, คนนำเที่ยว; la plej supera gvidanto [w] ผู้นำสูงสุด
+gelateno [9] 1. {KEM} {ZOO} เจลาติน, 2. {KUI} วุ้น = ĵeleo; gelatenaĵo 1. {KUI} เยลลี่เนื้อสัตว์, 2. {KUI} เยลลี่ผลไม้, วุ้นผลไม้; gelateneca คล้ายเจลาติน, เป็นวุ้น @13-12-2026 12:35:00@
+generacio [x] 1. {GEN} ยุค, ชั่วคน, รุ่น, เจเนอเรชัน, 2. {TEK} //(f)// รุ่น (ของเครื่องมือหรือเทคโนโลยี); generaciaro ลำดับรุ่น, ลำดับวงศ์ตระกูล; samgeneraciano/samgeneraciulo {GEN} คนรุ่นเดียวกัน; transgeneracia ข้ามรุ่น, ส่งต่อจากรุ่นสู่รุ่น @13-12-2026 12:35:00@
+generalo [x] {MIL} พลเอก, นายพล; generala เกี่ยวกับนายพล (อย่าสับสนกับ ĝenerala); ĉefgeneralo {MIL} จอมพล, ผู้บัญชาการทหารสูงสุด @13-12-2026 12:35:00@
+genio [8] 1. ความอัจฉริยะ, อัจฉริยภาพ, 2. อัจฉริยบุคคล = geniulo, 3. {MIT} ภูตผี, เทพารักษ์, a) {MIT} เทพผู้พิทักษ์ (ของโรมันโบราณ); genia อัจฉริยะ, ยอดเยี่ยม; geniaĵo ความคิดอันยอดเยี่ยม; geniulo [w] คนเก่ง, คนอัจฉริยะ @13-12-2026 12:35:00@
+gento [9] 1. เผ่า, ตระกูล (กลุ่มครอบครัวที่สืบจากบรรพบุรุษเดียวกัน), 2. ชนชาติ, เชื้อชาติ, ชาติพันธุ์, 3. {BIO} //(arkaismo)// สกุล = genro; gentestro หัวหน้าเผ่า; aligentulo/aligentano คนต่างเผ่า; samgentano {GEN} คนเผ่าเดียวกัน @13-12-2026 12:35:00@
+genuo {UL} [5] 1. {ANA} หัวเข่า, 2. เข่า (ในความหมายเชิงสัญลักษณ์), a) จุดอ่อน (ที่อ่อนแรงเมื่อเหนื่อยหรือกลัว), b) ตัก, c) สัญลักษณ์อำนาจ, d) สัญลักษณ์การยอมจำนน; genui //(ntr)// คุกเข่า; genuigi //(tr)// ให้คุกเข่า; genuiĝi/ekgenui/surgenuiĝi //(ntr)// คุกเข่าลง; genuiĝilo {KRI} ม้าคุกเข่าสวดมนต์; surgenui คุกเข่า = genui @13-12-2026 12:35:00@
+geografio [9] {GEOG} {SCI} ภูมิศาสตร์; geografiisto {GEOG} นักภูมิศาสตร์; fizika geografio/naturgeografio {GEOG} ภูมิศาสตร์กายภาพ @13-12-2026 12:35:00@
+gesto [8] ท่าทาง; gesti [w] //(ntr)// ทำท่าทาง; gestadi //(ntr)// ทำท่าทางประกอบมาก ๆ; gestema ชอบทำท่าทางประกอบเวลาพูด; forgesti //(tr)// โบกมือไล่ @13-12-2026 12:35:00@
+giĉeto [x] {ARKI} ช่องขายตั๋ว, เคาน์เตอร์จำหน่ายตั๋ว, ช่องหน้าต่างเล็ก (สำหรับพูดคุยหรือส่งของ) @13-12-2026 12:35:00@
+giganto [x] 1. ยักษ์, คนตัวใหญ่ผิดปกติ, 2. {MIT} ยักษ์ (บุตรของไกอาในตำนานกรีก), 3. //(f)// สิ่งที่ใหญ่มาก; giganta ใหญ่โต, มหึมา @13-12-2026 12:35:00@
+girlando [9] พวงดอกไม้, พวงมาลัย @13-12-2026 12:35:00@
+glacio {UL} [5] น้ำแข็ง; glacia 1. เป็นน้ำแข็ง, 2. เย็นเฉียบ; glaciaĵo {KUI} [w] ไอศกรีม; glaciaro {GEOG} //(malofte)// ธารน้ำแข็ง = glaciejo; glaciejo {GEOG} ธารน้ำแข็ง; glaciigi //(tr)// 1. ทำให้แข็งตัว, 2. ทำให้เย็นจัด; glaciiĝi //(ntr)// 1. แข็งตัว, กลายเป็นน้ำแข็ง, 2. //(f)// ตัวแข็งทื่อ (ด้วยความตกใจ); glaciujo 1. ตู้น้ำแข็ง, 2. ถังแช่ขวด; glaciumo {AVI} {MAR} {MET} น้ำแข็งเกาะ (บนผิววัตถุ); glacipluvo {MET} ฝนน้ำแข็ง; glacirivero {GEOG} ธารน้ำแข็งในหุบเขา; glacirompilo 1. {SHI} เรือตัดน้ำแข็ง, 2. {SPO} //(f)// เกมละลายพฤติกรรม; vojglacio {MET} {TRA} น้ำแข็งบนถนน @13-12-2026 12:35:00@
+gladi [8] //(tr)// รีด(ผ้า); gladilo [w] เตารีด; gladisto ช่างรีดผ้า; gladistino ช่างรีดผ้าหญิง; negladenda ไม่ต้องรีด @13-12-2026 12:35:00@
+glaso {UL} [4] 1. แก้ว, ถ้วยแก้ว, 2. ปริมาณหนึ่งแก้ว @13-12-2026 12:35:00@
+glata {UL} [7] 1. เรียบ, ลื่น, 2. //(f)// ราบรื่น, ไม่ติดขัด, 3. //(f)// ง่าย, ลุล่วงไปด้วยดี, 4. //(f)// (คำพูด) ไพเราะ, ประจบ; glataĵo พื้นผิวเรียบ; glatigi ทำให้เรียบ; glatumi //(tr)// ลูบ; malglata ขรุขระ, หยาบ; malglataĵo 1. ส่วนที่ขรุขระ, 2. อุปสรรค, ปัญหา @13-12-2026 12:35:00@
+glavo {UL} [9] 1. {MIL} มีดดาบ, ดาบ, 2. //(f)// อำนาจลงโทษ; glavingo [w] ฝักมีดดาบ @13-12-2026 12:35:00@
+gliti {UL} [6] //(ntr)// 1. ลื่น, ลื่นไถล, a) ไถลไป (โดยทรงตัวได้), b) ลื่นล้ม, 2. //(f)// ผ่านไปอย่างเงียบ ๆ; glito 1. การลื่นไถล, 2. {FON} เสียงเลื่อน, 3. {POE} การใช้โทรคีแทนไอแอมบ์ต้นบาท; glita 1. ลื่น, 2. //(f)// หลบหลีก; glitiga 1. ลื่น (ทำให้ลื่นล้ม), 2. //(f)// เสี่ยง, จับยาก; glitado การลื่นไถล; glitemigi //(tr)// หล่อลื่น = lubriki; glitilo อุปกรณ์เลื่อน, 1. รองเท้าสเก็ต, 2. เลื่อนหิมะ, 3. แผ่นสกี; degliti //(ntr)// ไถลลง; deglitilo {SPO} //(evitinde)// สไลเดอร์ = tobogano; deglitejo {SPO} สไลเดอร์ (ในสนามเด็กเล่น); elgliti/forgliti //(ntr)// 1. หลุดลื่นออกไป, 2. //(f)// หลุดลอยไป; engliti //(ntr)// 1. ลื่นเข้าไป, 2. แอบเข้าไป; pretergliti ไถลผ่าน; terglito {GEOL} ดินถล่ม; glitfali ลื่นล้ม; glitkuri/glitumi {SPO} เล่นสเก็ต; glitpunkta/glitkoma {KOMP} จุดลอยตัว (floating-point); glite-glate/glite kaj glate //(frazaĵo)// ง่ายดาย, ราบรื่น @13-12-2026 12:35:00@
+globo [7] 1. {SPO} {ANA} {TEK} {GEOG} ลูกกลม, วัตถุทรงกลม, ลูกโลก, 2. {MAT} a) บอล (ในปริภูมิอิงระยะทาง), b) ทรงกลมตัน; globa 1. กลม, 2. ทั่วโลก; globeto {MED} ลูกกลมเล็ก, a) {FIZL} เซลล์เม็ดเลือด, b) {SPO} ลูกแก้ว (ของเล่น); ĉielglobo ทรงกลมฟ้า; duonglobo {ANA} {GEOG} ซีกโลก, ครึ่งทรงกลม; ĵetglobo {SPO} ลูกโยน (ในกีฬาเปตอง); kristalglobo/vitroglobo ลูกแก้ว (สำหรับทำนาย); platglobo {GEOG} แผนที่โลก; regnoglobo ลูกโลกประดับกางเขน (เครื่องราชกกุธภัณฑ์); sunglobo ดวงอาทิตย์ (ในฐานะทรงกลม); terglobo {GEOG} โลก, ลูกโลก; blanka globeto เม็ดเลือดขาว; ruĝa globeto เม็ดเลือดแดง; kava globo ทรงกลมกลวง @13-12-2026 12:35:00@
+glori {UL} [7] //(tr)// สรรเสริญ, เชิดชู, สดุดี; gloro 1. เกียรติยศ, ความรุ่งโรจน์, การสรรเสริญ, 2. ความภาคภูมิใจ (บุคคลหรือสิ่งที่นำเกียรติมาให้); sin glori คุยโว, โอ้อวด; glora 1. มีเกียรติ, รุ่งโรจน์, 2. ที่นำเกียรติมาให้; glore อย่างมีเกียรติ; glorigi 1. ทำให้มีชื่อเสียง, 2. ส่งเสริมให้สรรเสริญ; malglori //(tr)// ทำให้เสื่อมเสียชื่อเสียง; malgloro ความอับอาย, ความเสื่อมเสีย; malglora น่าอับอาย; malglorigi/senglorigi ทำให้เสื่อมเสีย; malgloriga น่าอัปยศ @13-12-2026 12:35:00@
+glui [7] //(tr)// 1. ติดกาว, 2. (สิ่ง) ยึดติดเหมือนกาว; gluo [w] 1. กาว = gluilo, 2. การติดกาว; gluaĵo [w] 1. กาว, 2. สารเหนียว, 3. สติกเกอร์; gluilo [w] กาว; gluiĝi 1. ติดด้วยกาว, 2. ติดแน่น; alglui //(tr)// แปะ, ติด; algluiĝi 1. ติดแน่นกับ, 2. //(f)// ติดหนึบ; ĉirkaŭglui //(tr)// ติดรอบ; kunglui //(tr)// 1. ติดกาวเข้าด้วยกัน, 2. //(f)// ยึดไว้ด้วยกัน; malglui //(tr)// แกะออก @13-12-2026 12:35:00@
+gluti {UL} [6] //(tr)// 1. กลืน, 2. //(f)// กลืนหายไป; glut //(sonimito)// เสียงกลืนเอื๊อก; gluto 1. การกลืน, 2. อึกหนึ่ง, คำหนึ่ง; glutema ตะกละ; glutejo 1. {ANA} คอหอย, 2. //(vulgare)// ร้านอาหาร, 3. //(f)// เหว; engluti 1. กลืนเข้าไปทั้งหมด, 2. ใช้จนหมด; forgluti กลืนหาย @13-12-2026 12:35:00@
+gobio [9] {ZOO} ปลากัดเจียน (ปลาน้ำจืดขนาดเล็กในวงศ์ปลาตะเพียน สกุล Gobio) @13-12-2026 12:35:00@
+golfo [8] 1. {GEOG} อ่าว, 2. {SPO} กอล์ฟ = golfludo; golfeto {GEOG} อ่าวเล็ก; Tajlanda Golfo อ่าวไทย; Persa Golfo {GEOG} อ่าวเปอร์เซีย; Meksika Golfo อ่าวเม็กซิโก; Bengala Golfo อ่าวเบงกอล @13-12-2026 12:35:00@
+goli [x] {SPO} //(ntr)// ยิงประตู, ทำประตู; golo {SPO} 1. การยิงประตู, 2. ประตู (คะแนน); golejo {SPO} ประตู (โครงประตู); golejisto {SPO} ผู้รักษาประตู; golulo ผู้รักษาประตู = golejisto @13-12-2026 12:35:00@
+gorĝo {UL} [7] {ANA} ลำคอ; engorĝiĝi //(ntr)// ติดคอ; plengorĝe //(f)// สุดเสียง; blugorĝulo {ZOO} นกคอฟ้า (Luscinia svecica); ruĝgorĝulo {ZOO} นกโรบินยุโรป; tralavi la gorĝon //(frazaĵo)// ดื่มเหล้า @13-12-2026 12:35:00@
+gracia [7] สวยงาม, งดงาม, นิ่มนวล, สง่า; gracie อย่างงดงาม; gracio/gracieco ความงดงาม, ความสง่างาม; malgracia เก้งก้าง, ไม่สง่า; Gracio {MIT} เทพีแห่งความงาม (หนึ่งในสามองค์) @13-12-2026 12:35:00@
+grado [7] 1. {GRA} ระดับ, ขั้น, 2. ยศ, ลำดับชั้น, 3. ขีด (บนมาตรวัด), องศา (อุณหภูมิ), 4. {MAT} a) องศา (มุม), b) ดีกรี (ของพหุนาม), c) ดีกรี (ของสมการพีชคณิต), d) ดีกรี (ของฟีลด์ส่วนขยาย), e) ดีกรี (ของจุดยอดในกราฟ); grada 1. เกี่ยวกับระดับ, 2. ทีละขั้น, ค่อยเป็นค่อยไป; gradaro มาตราส่วน, ระบบระดับ; gradigi 1. จัดลำดับ, 2. แบ่งขีด; laŭgrade ทีละน้อย, ทีละขั้น; elira duongrado {MAT} ดีกรีออก; enira duongrado {MAT} ดีกรีเข้า; iagrade/certagrade ในระดับหนึ่ง; laŭgrade kiel ตามสัดส่วนที่...; n-a-grada {MAT} ดีกรีที่ n; sufiĉagrade พอสมควร; tiagrade ke ถึงขนาดที่... @13-12-2026 12:35:00@
+grajno [8] 1. เม็ด (ลักษณะเป็นเม็ด), a) {AGR} เมล็ดธัญพืช, b) {BOT} เมล็ดพืช, 2. //(f)// นิดหน่อย; grajnaĵo {KUI} ธัญพืชบดหยาบ; grajnigi ทำให้เป็นเม็ด; grajniĝi ออกเมล็ด; grajnumo {BOT} เปลือกผล = perikarpo; disgrajnigi นวด (ข้าว), แยกเมล็ด; belgrajno ไฝเสน่ห์; celgrajno {MIL} ศูนย์หน้า (ของปืน); semgrajno {BOT} เมล็ดพันธุ์ @13-12-2026 12:35:00@
+gramatiko [9] 1. {GRA} {LIN} {SCI} ไวยากรณ์, 2. ตำราไวยากรณ์; gramatika ทางไวยากรณ์; gramatikilo {LIN} คำไวยากรณ์ (เช่น บุพบท สันธาน); gramatikisto นักไวยากรณ์; dependogramatiko {LIN} ไวยากรณ์พึ่งพา; genera gramatiko {LIN} ไวยากรณ์ก่อกำเนิด; ĝenerala gramatiko {LIN} ไวยากรณ์ทั่วไป; kompara gramatiko {LIN} ไวยากรณ์เปรียบเทียบ; historia gramatiko {LIN} ไวยากรณ์เชิงประวัติ; kontraŭgramatika {LIN} ผิดไวยากรณ์; laŭgramatika {LIN} ถูกไวยากรณ์; misgramatikaĵo คำหรือประโยคที่ผิดไวยากรณ์; preskriba gramatiko/norma gramatiko {LIN} ไวยากรณ์เชิงกำหนด; priskriba gramatiko {LIN} ไวยากรณ์เชิงพรรณนา; transforma gramatiko {LIN} ไวยากรณ์ปริวรรต; vortgrupa gramatiko/sintagma gramatiko {LIN} ไวยากรณ์โครงสร้างวลี @13-12-2026 12:35:00@
+gramo [9] กรัม (g) @13-12-2026 12:35:00@
+granda {UL} [2] 1. ใหญ่, 2. มาก, ยิ่งใหญ่, เข้มข้น; grando 1. ขนาด, 2. ความใหญ่, 3. {FIZ} ปริมาณทางฟิสิกส์ = fizika grando; grandeco [w] ความใหญ่; grandigi 1. ขยาย, 2. ทำให้ยิ่งใหญ่; grandiĝi //(ntr)// 1. โตขึ้น, ใหญ่ขึ้น, 2. เพิ่มขึ้น; grandegulo ยักษ์; grandulo ผู้มีอำนาจ, คนใหญ่คนโต; malgranda [w] 1. เล็ก, 2. ไม่สำคัญ, คุณภาพต่ำ; malgrandegulo คนแคระ; mezgranda ขนาดกลาง; pligrandiĝi ใหญ่ขึ้น, เพิ่มขึ้น; pogrande {EKON} ขายส่ง; pomalgrande {EKON} ขายปลีก; trograndigi //(tr)// พูดเกินจริง; fizika grando {FIZ} ปริมาณทางฟิสิกส์ @13-12-2026 12:35:00@
+grandioza [9] อลังการ, ใหญ่โตมโหฬาร, ยิ่งใหญ่ตระการตา; malgrandioza ต่ำต้อย, ขี้เหนียว, ซอมซ่อ @13-12-2026 12:35:00@
+graso {UL} [6] ไขมัน, น้ำมัน; grasa [w] 1. เป็นมัน, มีไขมัน, 2. อ้วน, 3. {AGR} (ดิน) อุดมสมบูรณ์, 4. {TIP} (ตัวอักษร) ตัวหนา; grasaĵo ของมัน ๆ; grasigi 1. ขุนให้อ้วน, 2. ทาไขมัน, 3. {AGR} ใส่ปุ๋ย; grasiĝi อ้วนขึ้น; grasigaĵo {AGR} ปุ๋ยคอก; malgrasa 1. มีไขมันน้อย, ผอม, 2. {AGR} (ดิน) ไม่อุดมสมบูรณ์; malgrasiĝi //(ntr)// ผอมลง; butergraso {KUI} เนยใส (กี) @13-12-2026 12:35:00@
+grati {UL} [9] //(tr)// ข่วน, เกา; grato [w] รอยข่วน, การข่วน @13-12-2026 12:35:00@
+gratuli {UL} [8] //(tr)// แสดงความยินดี: Gratulojn! ขอแสดงความยินดีด้วย; gratulo คำแสดงความยินดี; gratula ที่แสดงความยินดี; gratulinda น่ายินดี, ควรแก่การแสดงความยินดี; malgratuli //(tr)// แสดงความเสียใจ, ตำหนิเบา ๆ @13-12-2026 12:35:00@
+grava {UL} [2] สำคัญ; grave อย่างสำคัญ, อย่างมาก; gravi //(ntr)// สำคัญ, มีความหมาย; gravigi/pligravigi เน้น, ทำให้สำคัญขึ้น; graveco ความสำคัญ; gravulo [w] บุคคลสำคัญ, วีไอพี; malgrava ไม่สำคัญ; malgravaĵo เรื่องเล็กน้อย; malgravigi //(tr)// ลดความสำคัญ; malpligravigi ทำให้สำคัญน้อยลง; plejgravaĵo สิ่งที่สำคัญที่สุด; vivgrava/vivograva สำคัญต่อชีวิต @13-12-2026 12:35:00@
+graveda [9] ท้อง, ตั้งครรภ์; gravedeco การตั้งครรภ์; gravedigi ทำให้ตั้งครรภ์; gravediĝi [w] ตั้งท้อง, ตั้งครรภ์; gravedulo คนท้อง; gravedulino [w] คนท้อง, หญิงตั้งครรภ์ @13-12-2026 12:35:00@
+grego [9] 1. {AGR} {ZOO} ฝูงสัตว์, 2. //(f)// กลุ่มคน (ที่เหมือนฝูงสัตว์), a) (วุ่นวาย), b) (เชื่อฟังผู้นำ), c) (เลียนแบบอย่างงมงาย); grega แบบฝูง; gregano สมาชิกของฝูง; gregejo {AGR} คอกสัตว์, ทุ่งเลี้ยงสัตว์; gregiĝi/kungregiĝi //(ntr)// รวมกลุ่มกันวุ่นวาย @13-12-2026 12:35:00@
+greno [5] {AGR} 1. ธัญพืช (ต้น), 2. {KUI} ธัญพืช (เมล็ด); grenejo {AGR} ยุ้งข้าว; grenventumaĵo/grenventaĵo {AGR} แกลบ @13-12-2026 12:35:00@
+grimaco [9] การทำหน้าบูดบึ้ง, การทำหน้าแปลก ๆ; grimaci //(ntr)// ทำหน้าตาบูด, ทำหน้าบึ้ง; grimacema ชอบทำหน้าแปลก ๆ @13-12-2026 12:35:00@
+grimpi [7] //(sur)// //(ntr)// 1. ปีน, ป่าย, 2. ปีนขึ้นหรือลงอย่างลำบาก, 3. {BOT} (พืช) เลื้อย; grimpema 1. ชอบปีน, 2. {BOT} (พืช) ไม้เลื้อย; grimpiga (ทาง) สูงชัน; grimpulo {ZOO} สัตว์ที่ชอบปีน @13-12-2026 12:35:00@
+grinci [9] //(ntr)// เสียงดังเอี๊ยด, เสียงดังครูด; grinco/grincado เสียงเอี๊ยด, เสียงครูด; grincigi ทำให้ดังเอี๊ยด @13-12-2026 12:35:00@
+gripo [9] {MED} ไข้หวัดใหญ่; hispana gripo {MED} ไข้หวัดใหญ่สเปน @13-12-2026 12:35:00@
+griza {UL} [5] 1. สีเทา, 2. (ผม) หงอก, 3. //(f)// น่าเบื่อ, จืดชืด, 4. //(f)// ก้ำกึ่ง, ไม่ขาวไม่ดำ; grizi //(ntr)// ดูเป็นสีเทา; grizo สีเทา; grizaĵo สิ่งที่เป็นสีเทา; griziĝi //(ntr)// 1. กลายเป็นสีเทา, 2. ผมหงอก; grizulo //(familiare)// คนแก่; grizhara ผมหงอก; griznivelo 1. {TIP} ระดับสีเทา (ในงานพิมพ์), 2. {FOT} {KOMP} ระดับสีเทา (ในภาพดิจิทัล) @13-12-2026 12:35:00@
+groto [9] ถ้ำประดิษฐ์, ถ้ำที่น่าชม @13-12-2026 12:35:00@
+grundo [7] 1. {AGR} {MIN} ดิน, 2. //(arkaismo)// พื้นหลัง = fono; subgrunda 1. ลึก, 2. //(f)// ใต้ดิน (วัฒนธรรมนอกกระแส); subgrundo {AGR} {MIN} ดินชั้นล่าง; surgrundiĝi {AVI} แตะพื้น, ลงจอด; ĉiamfrosta grundo {MET} ชั้นดินเยือกแข็งถาวร = permafrosto; grundoscienco {SCI} ปฐพีวิทยา; grundosciencisto {SCI} นักปฐพีวิทยา @13-12-2026 12:35:00@
+gruo [9] 1. {ZOO} นกกระเรียน, 2. {TEK} ปั้นจั่น, เครน; Gruo {AST} กลุ่มดาวนกกระเรียน; gruformaj {ZOO} อันดับนกกระเรียน @13-12-2026 12:35:00@
+grumbli [9] //(ntr)// บ่น, บ่นพึมพำ, ว่า, กล่าวด้วยความไม่พอใจ; grumblema ขี้บ่น; grumblulo คนขี้บ่น; postgrumbli //(ntr)// ว่าลับหลัง @03-11-2024 12:04:24@ @22-10-2025 10:33:27@ @13-12-2026 12:35:00@
+grupo [5] 1. กลุ่ม, a) กลุ่มคนหรือสิ่งที่มีสิ่งร่วมกัน, b) กลุ่มสิ่งของ, c) {FON} กลุ่มเสียง, 2. {BIO} หมู่, สกุล, 3. {MAT} กรุป; grupano [w] สมาชิกในกลุ่ม; grupaĉo/figrupo แก๊ง, กลุ่มไม่ดี; grupigi จัดกลุ่ม; grupiĝi รวมกลุ่ม; duongrupo {MAT} กึ่งกรุป; subgrupo 1. กลุ่มย่อย, 2. {MAT} กรุปย่อย; diskutgrupo {POL} {RET} กลุ่มสนทนา; laborgrupo {POL} คณะทำงาน; muzikgrupo {MUZ} วงดนตรี; premgrupo {POL} กลุ่มกดดัน, กลุ่มล็อบบี้; riskogrupo {MED} กลุ่มเสี่ยง; sangogrupo {FIZL} หมู่เลือด; studgrupo {POL} กลุ่มศึกษา; vortgrupo {LIN} วลี; kvocienta grupo/faktorgrupo {MAT} กรุปผลหาร; simetria grupo {MAT} กรุปสมมาตร; substantiva grupo {GRA} นามวลี @13-12-2026 12:35:00@
+gudro [9] {KEM} น้ำมันดิน; gudri //(tr)// ทาน้ำมันดิน @13-12-2026 12:35:00@
+gumo [9] {KEM} 1. ยางไม้, กาวยางไม้, 2. ยางวัลคาไนซ์, 3. ยางลบ = skrapgumo; gumi //(tr)// ทายาง; araba gumo กัมอารบิก; lakgumo ครั่ง = ŝelako; maĉgumo [w] หมากฝรั่ง; skrapgumo/frotgumo {TIP} ยางลบ @13-12-2026 12:35:00@
+gusto {UL} [7] 1. รสชาติ, 2. การรับรส, 3. //(f)// รสนิยม (ส่วนตัว), 4. //(f)// รสนิยมทางศิลปะ, สุนทรียะ; gusti 1. //(ntr)// มีรส, 2. //(tr)// //(malofte)// ชิม = gustumi, 3. //(ntr)// //(f)// ถูกใจ, ไม่ถูกใจ; gustigi 1. {KUI} ปรุงรส, 2. //(f)// ทำให้น่าพอใจ; gustumi [9] //(tr)// 1. ชิม, 2. //(f)// ลิ้มลอง, สัมผัส; gustuminda น่าชิม, อร่อย; antaŭgusto รสชาติที่จินตนาการไว้ล่วงหน้า; bongusta 1. อร่อย, 2. //(f)// มีรสนิยม; bongusti //(ntr)// รสดี, อร่อย; kromgusto รสแฝง; postgusto รสที่ค้างอยู่ในปาก; sengusta 1. จืดชืด, ไม่มีรส, 2. ไร้รสนิยม; vingustumado การชิมไวน์ @13-12-2026 12:35:00@
+guto {UL} [6] 1. หยด, 2. น้ำปริมาณเล็กน้อย, 3. //(f)// นิดหน่อย; guti [w] //(ntr)// หยดลงมา; gut //(sonimito)// เสียงหยดติ๋ง; gutigi //(tr)// หยด (ยา ฯลฯ); gute/pogute ทีละหยด, ทีละนิด; deguti //(ntr)// หยดลง; traguti //(x)// ซึมผ่าน @13-12-2026 12:35:00@
+gvardio [9] {MIL} 1. หน่วยรักษาการณ์, กองยาม, 2. ทหารองครักษ์; antaŭgvardio {MIL} กองระวังหน้า; postgvardio {MIL} กองระวังหลัง @13-12-2026 12:35:00@
+gvidi [6] //(tr)// 1. นำทาง, a) นำเที่ยว, พาไป, b) (สิ่ง) ชี้นำ, 2. //(f)// แนะนำ, ชี้แนะ, กำกับ; gvida ที่นำ, ชี้นำ; gvido/gvidado การนำ, การชี้แนะ; gvidilo 1. เครื่องนำทาง, 2. คู่มือ; gvidisto [w] คนนำทาง, a) คนขับ, นักนำร่อง, b) คนนำเที่ยว, ไกด์, c) {POL} ผู้นำ (กลุ่ม); misgvida ที่ชี้นำผิด, หลอกลวง; misgvidi ชี้นำผิด; afergvidanto {EKON} ผู้จัดการ; sin gvidi 1. หาทิศทาง, 2. ปฏิบัติตาม...; la plej supera gvidanto [w] ผู้นำสูงสุด @13-12-2026 12:35:00@
 <!-- Ĝ -->
 ĝangalo [x] ป่าดงดิบ, 1. {GEOG} ป่าดิบชื้น, 2. //(f)// ป่าดงดิบ @20-06-2026 11:03:22@
 ĝardeno {UL} [4] {HOR} สวน; ĝardena เกี่ยวกับสวน; ĝardenisto {HOR} คนสวน, คนทำสวน; ĝardenumi //(ntr)// {HOR} ทำสวน, ดูแลสวน; bestoĝardeno/zoologia ĝardeno สวนสัตว์ = zoo; florĝardeno {HOR} สวนดอกไม้; fruktoĝardeno {HOR} สวนผลไม้; infanĝardeno //(frazaĵo)// {PED} โรงเรียนอนุบาล, ศูนย์เด็กเล็ก; legomĝardeno {HOR} สวนผัก; plezurĝardeno {HOR} อุทยาน, สวนสาธารณะ; publika ĝardeno {HOR} สวนสาธารณะ; studĝardeno/eksperimentĝardeno/botanika ĝardeno {HOR}  สวนพฤกษศาสตร์; vintra ĝardeno/vintroĝardeno {HOR} เรือนกระจก; ĝardenurbo {ARKI} นครอุทยาน @20-06-2026 11:13:40@
@@ -930,105 +929,105 @@ hundo {UL} [4] 1. {ZOO} สุนัขสกุล Canis, 2. สุนัข, �
 ĥoro [9] 1. {MUZ} คณะนักร้องประสานเสียง = koruso, 2. {MUZ} เพลงประสานเสียง = ĥoraĵo, 3. {TEA} นักแสดงรับบทออกความเห็น; ĥoraĵo {MUZ} เพลงประสานเสียง; ĥorano {MUZ} นักร้องประสานเสียง = kurusano; ĥorejo {KON} {KRI} ห้องนักร้องประสานเสียง; ĥorestro {MUZ}หัวหน้าคณะนักร้องประสานเสียง; ĥoristo {MUZ} นักร้องประสานเสียง(อาชีพ) @11-06-2026 13:49:14@
 <!-- I -->
 -i {UL} [0] //(fin)// ตัวลงท้ายของกริยาไม่แสดงกาล (ใช้ต่อจากกริยาที่ผันแล้ว //Mi povas paroli Esperanton ผมสามารถพูดภาษาเอสเปรันโต//, หรือใช้เป็นอาการนามขึ้นต้นประโยค //resti kun leono estas danĝere [w] การอาศัยอยู่กับสิงโตเป็นสิ่งที่อันตราย//)
-ia {UL} [1] //(adj)// บางอย่าง, ชนิดใดชนิดหนึ่ง; iafoje [9] บางครั้ง
-ial [6] //(adv)// บางเหตุผล
-iam {UL} [1] //(adv)// บางเวลา, เคย
+ia {UL} [1] //(adj)// บางอย่าง, ชนิดใดชนิดหนึ่ง; iafoje [9] บางครั้ง; sen ia ปราศจาก...ใด ๆ; sen ia eĉ plej malgranda //(arkaismo)// ปราศจาก...แม้แต่น้อย @13-12-2026 12:46:24@
+ial [6] //(adv)// บางเหตุผล, ด้วยเหตุผลบางอย่าง @13-12-2026 12:46:24@
+iam {UL} [1] //(adv)// 1. บางเวลา, สักครั้ง, 2. เคย, ครั้งหนึ่ง (ในอดีต), 3. สักวันหนึ่ง (ในอนาคต); iama ในอดีต, อดีต...; kelkiam //(malofte)// บางครั้ง, เป็นครั้งคราว @13-12-2026 12:46:24@
 -id- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงว่าเป็นลูก; ido [w] ลูก
-idealo [8] [อุดมคติ, จุดยืน; idealisto [w] นักอุดมคติ
-identa [8] อย่างเดียวกัน, เหมือนกัน; identigilo [w] บัตรประชาชน
-ideo [4] แนวคิด, ไอเดีย
-ideologio [x] แนวคิดอุดมคติ = idearo
-ie {UL} [1] //(adv)// ที่ใดที่หนึ่ง, สักที่หนึ่ง
-iel [6] //(adv)// บางวิธี
-ies {UL} [6] //(pro)// ...ของใครบางคน
+idealo [8] 1. อุดมคติ, จุดยืน, 2. {MAT} อุดมคติ (ของริง); ideala ในอุดมคติ, สมบูรณ์แบบ; idealigi //(tr)// ทำให้เป็นอุดมคติ; idealismo 1. อุดมคตินิยม, 2. {FIL} //(evitinde)// จิตนิยม = ideismo, 3. {BELA} อุดมคตินิยม (ในศิลปะ); idealisto [w] 1. นักอุดมคติ, 2. {FIL} //(evitinde)// นักจิตนิยม = ideisto; ĉefideala {MAT} (ริง) ที่อุดมคติทุกตัวเป็นอุดมคติหลัก; senideala ไม่มีอุดมการณ์, คิดแต่เรื่องวัตถุ @13-12-2026 12:46:24@
+identa [8] 1. อย่างเดียวกัน, เหมือนกัน, 2. คนเดียวกัน, สิ่งเดียวกัน; idento 1. ความเหมือนกัน, a) {MAT} การส่งเอกลักษณ์, b) เอกลักษณ์ (สมการที่เป็นจริงเสมอ), c) {JUR} ตัวตน = identeco, 2. อัตลักษณ์; identaĵo 1. สิ่งที่เหมือนกัน, 2. {MAT} เอกลักษณ์; identeco 1. ความเหมือนกัน, 2. {JUR} ตัวตน (ชื่อ สัญชาติ ฯลฯ), 3. อัตลักษณ์; identigi 1. ถือว่าเหมือนกัน, 2. ระบุ, a) {JUR} พิสูจน์ตัวบุคคล, b) {SCI} จำแนก, c) แยกแยะ; identigilo [w] 1. {JUR} บัตรประจำตัว, บัตรประชาชน, 2. {KOMP} ตัวระบุ (ID); identiĝi เป็นหนึ่งเดียวกับ, ถือตนเป็นส่วนหนึ่งของ @13-12-2026 12:46:24@
+ideo [4] 1. แนวคิด, ความคิด, 2. ไอเดีย, หลักการ, แรงบันดาลใจ; idea 1. มีแต่ในความคิด, ไม่มีจริง, 2. เป็นหลักการภายใน; idearo ระบบความคิด, อุดมการณ์; ideismo {FIL} จิตนิยม; ideisto {FIL} นักจิตนิยม; samideano 1. ผู้มีแนวคิดเดียวกัน, 2. {ESP} สหาย (คำเรียกกันในหมู่ผู้ใช้เอสเปรันโต); fiksa ideo {PSI} ความคิดฝังใจ; interna ideo {ESP} อุดมการณ์ภายใน (ของเอสเปรันโต) @13-12-2026 12:46:24@
+ideologio [x] 1. {FIL} อุดมการณ์วิทยา (ศาสตร์ว่าด้วยกำเนิดของความคิด), 2. อุดมการณ์, แนวคิดอุดมคติ = idearo; ideologia ทางอุดมการณ์; ideologiisto นักอุดมการณ์ @13-12-2026 12:46:24@
+ie {UL} [1] //(adv)// ที่ใดที่หนึ่ง, สักที่หนึ่ง; ien ไปที่ใดที่หนึ่ง @13-12-2026 12:46:24@
+iel [6] //(adv)// บางวิธี, อย่างใดอย่างหนึ่ง; iela ไม่แน่นอน, ไม่ชัดเจน; iele อย่างใดอย่างหนึ่ง (เน้น) @13-12-2026 12:46:24@
+ies {UL} [6] //(pro)// ...ของใครบางคน @13-12-2026 12:46:24@
 -ig- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อบ่งชี้ความเป็นสกรรมมักใช้กับกริยา: manĝigi [w] ทำให้...กิน, ให้อาหาร; lacigi [w] ทำให้...เหนื่อย
-ignori [9] //(tr)// เพิกเฉย, มองข้าม
+ignori [9] //(tr)// เพิกเฉย, มองข้าม; ignorebla เล็กน้อยจนมองข้ามได้; neignorebla สำคัญเกินกว่าจะมองข้าม @13-12-2026 12:46:24@
 -iĝ- {UL} [0] //(suf)// พยางค์เติมท้ายมีความหมายถึงการรับสถานะใหม่: sidi [w] นั่งอยู่; sidiĝi [w] รับสถานะของการนั่ง = นั่งลง; iĝi [w] กลายเป็น = fariĝi
-ikso [x] ตัวอักษร X, x
+ikso [x] {TIP} ตัวอักษร X, x, a) รูปตัว X, b) {MAT} เลขโรมันสิบ, c) {MAT} ตัวแปร x @13-12-2026 12:46:24@
 -il- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงว่าเป็นอุปกรณ์หรือเครื่องมือ: skribilo [w] เครื่องเขียน; muzikilo [w] เครื่องดนตรี; ilo [w] อุปกรณ์, เครื่องมือ
-ili {UL} [1] พวกเขา, พวกมัน; ilia [w] ของพวกเขา, ของพวกมัน
-ilustri [8] //(tr)//ตกแต่ง...ด้วยรูปภาพ
-iluzio [x] ภาพมายา, สิ่งลวงตา
-imagi [6] //(tr)// จินตนาการ; imago [w] จินตนาการ
-imiti [6] //(tr)// เลียนแบบ
-imperio [8] จักรวรรดิ; imperiestro [w] จักรพรรดิ
-impeti [9] //(ntr)// ปะทะ, กระทบ
-impliki [9] //(tr)// ทำให้ยุงเหยิง, ทำให้ติดอยู่(ใน)
-impona [x] น่าประทับใจ, น่าทึ่ง
-importi [8] //(tr)// นำเข้า(สินค้า), อิมพอร์ต
-imposto [8] ภาษี; impostisto [w] คนเก็บภาษี
-impreso [8] ความประทับใจ
-impulso [9] แรงกระตุ้น, แรงพลัก
-imuna [9] มีภูมิคุ้มกัน
+ili {UL} [1] พวกเขา, พวกมัน; ilia [w] ของพวกเขา, ของพวกมัน @13-12-2026 12:46:24@
+ilustri [8] //(tr)// 1. ตกแต่ง...ด้วยรูปภาพ, ใส่ภาพประกอบ, 2. ประดับด้วยภาพ, 3. //(f)// อธิบายด้วยตัวอย่าง; ilustraĵo 1. ภาพประกอบ, 2. ตัวอย่างประกอบ @13-12-2026 12:46:24@
+iluzio [x] ภาพมายา, สิ่งลวงตา, a) ภาพลวงตา (ของประสาทสัมผัส), b) ความหลงผิด, ความเพ้อฝัน; iluzia ลวงตา, ไม่เป็นจริง; iluzii 1. //(ntr)// หลงผิด, 2. //(tr)// ทำให้หลงผิด; iluziisto {TEA} นักมายากล; memiluzio การหลอกตัวเอง; seniluzia ไม่หลงผิด, มองตามความจริง; seniluziigi //(tr)// ทำให้หายหลง, ทำให้ผิดหวัง; seniluziiĝi //(ntr)// หายหลง, ผิดหวัง @13-12-2026 12:46:24@
+imagi [6] //(tr)// จินตนาการ, นึกภาพ, a) นึกภาพสิ่งที่เคยเห็น, b) สร้างภาพในใจ, c) คิดเข้าข้างตัวเอง; imago [w] 1. จินตนาการ, 2. ภาพในจินตนาการ; imaga 1. เกี่ยวกับจินตนาการ, 2. เป็นจินตนาการ, ไม่จริง; imagado การจินตนาการ; imagaĵo ภาพในใจ; imagebla นึกภาพได้; imagema มีจินตนาการสูง; neimagebla เหลือจะจินตนาการได้; imagpovo พลังจินตนาการ @13-12-2026 12:46:24@
+imiti [6] //(tr)// 1. เลียนแบบ, 2. ทำเลียนแบบ, ลอกแบบ; imito/imitado การเลียนแบบ; imitaĵo ของเลียนแบบ, ของปลอม; imitema ชอบเลียนแบบ; imitemo นิสัยชอบเลียนแบบ; imitilo {KOMP} อีมูเลเตอร์; mokimiti //(tr)// ล้อเลียน; sonimito {LIN} คำเลียนเสียง @13-12-2026 12:46:24@
+imperio [8] 1. {POL} จักรวรรดิ, 2. {POL} จักรวรรดิ (รวมอาณานิคม); imperia แห่งจักรวรรดิ; imperii //(tr)// ปกครองแบบจักรวรรดิ; imperiestro [w] จักรพรรดิ; imperiismo 1. หลักการของจักรวรรดิ, 2. จักรวรรดินิยม; imperiisto นักจักรวรรดินิยม; kontraŭimperiismo {POL} การต่อต้านจักรวรรดินิยม; Bizanca Imperio จักรวรรดิไบแซนไทน์; Roma Imperio จักรวรรดิโรมัน; Otomana Imperio/Osmanida Imperio จักรวรรดิออตโตมัน; Ruslanda Imperio/Rusa Imperio {GEOG} {POL} จักรวรรดิรัสเซีย @13-12-2026 12:46:24@
+impeti [9] //(ntr)// 1. พุ่งไปข้างหน้า, ปะทะ, กระทบ, 2. //(f)// มุ่งมั่นอย่างแรงกล้า; impeto 1. การพุ่งไปข้างหน้า, แรงส่ง, 2. //(f)// ความกระตือรือร้น; impeta ห้าวหาญ, ฮึกเหิม; impetega รุนแรง, ดุเดือด @13-12-2026 12:46:24@
+impliki [9] //(tr)// 1. ทำให้ยุ่งเหยิง, ทำให้ติดอยู่(ใน), พันรอบ, 2. ทำให้ยุ่งยาก, ทำให้ซับซ้อน; implikiĝi //(ntr)// ติดพัน, ยุ่งเหยิง; impliko การพัวพัน, ความยุ่งเหยิง; implikaĵo สิ่งที่พันกันยุ่ง; malimpliki //(tr)// แก้ให้หายยุ่ง, สะสาง @13-12-2026 12:46:24@
+imponi [x] //(x)// ทำให้ประทับใจ, ทำให้เกรงขาม; impona น่าประทับใจ, น่าทึ่ง; imponeco ความน่าเกรงขาม; imponemo การอวดโอ่; imponiĝi //(ntr)// ประทับใจ, ทึ่ง @13-12-2026 12:46:24@
+importi [8] //(tr)// 1. {EKON} นำเข้า(สินค้า), 2. {KOMP} อิมพอร์ต (ไฟล์); importa {EKON} เกี่ยวกับการนำเข้า; importo {EKON} 1. การนำเข้า, 2. สินค้านำเข้า; importado {EKON} การนำเข้า; importaĵo {EKON} สินค้านำเข้า; importisto {EKON} ผู้นำเข้า @13-12-2026 12:46:24@
+imposto [8] {EKON} ภาษี; imposta ทางภาษี; imposti {EKON} //(tr)// เก็บภาษี; impostejo สำนักงานภาษี; impostisto {EKON} [w] คนเก็บภาษี; impostdeklaro {EKON} แบบแสดงรายการภาษี; impostpaganto {EKON} ผู้เสียภาษี; aldonvalora imposto {EKON} ภาษีมูลค่าเพิ่ม (VAT); doganimposto/limimposto {EKON} ภาษีศุลกากร; enspezimposto {EKON} ภาษีเงินได้; senimposta {EKON} ปลอดภาษี; terimposto/grundimposto {EKON} ภาษีที่ดิน; vendimposto {EKON} ภาษีการขาย; vojimposto {EKON} ค่าผ่านทาง @13-12-2026 12:46:24@
+impreso [8] 1. ความประทับใจ, 2. {FOT} การรับแสง (ของฟิล์ม); impresi //(tr)// ทำให้ประทับใจ; impresa น่าประทับใจ; impresebla/impresiĝema 1. ประทับใจง่าย, อ่อนไหว, 2. {FOT} ไวแสง; impresismo {BELA} ลัทธิประทับใจ (อิมเพรสชันนิสม์); malbonimpresa/misimpresa สร้างความประทับใจที่ไม่ดี @13-12-2026 12:46:24@
+impulso [9] 1. แรงกระตุ้น, แรงผลัก, a) แรงผลัก (ทางกายภาพ), b) {PSI} แรงกระตุ้น (จากสัญชาตญาณหรืออารมณ์), c) การริเริ่ม, d) {ELE} พัลส์, 2. {FIZ} //(evitinde)// โมเมนตัม; impulsi //(tr)// 1. ผลัก, ขับเคลื่อน, 2. กระตุ้น, 3. ริเริ่มและสนับสนุน; impulsa ที่ขับเคลื่อน; impulsema/impulsiĝema หุนหันพลันแล่น; nervimpulso/nerva impulso {FIZL} กระแสประสาท @13-12-2026 12:46:24@
+imuna [9] 1. {MED} มีภูมิคุ้มกัน, 2. {JUR} มีความคุ้มกัน (ทางกฎหมาย), 3. ทนทาน, ต้านทาน; imuneco 1. {MED} ภูมิคุ้มกัน, 2. {JUR} ความคุ้มกัน; imunigi {MED} //(tr)// สร้างภูมิคุ้มกัน @13-12-2026 12:46:24@
 -in- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงว่าเป็นเพศหญิง: viro [w] ผู้ชาย, virino [w] ผู้หญิง
-inciti [9] //(tr)// ยั่วโมโห
+inciti [9] //(tr)// 1. ยั่วโมโห, 2. (สัตว์) ยั่วให้ดุร้าย, 3. ยุยง, 4. ทำให้ระคายเคือง, 5. //(f)// ปลุกเร้า; incito 1. สิ่งที่ยั่วยุ, 2. //(malofte)// ความหงุดหงิด; incitadi ยั่วอยู่เรื่อย; incitebla/incitiĝema หงุดหงิดง่าย; inciteco ความหงุดหงิด, การระคายเคือง; inciteti แหย่, หยอกเย้า; incitiĝi หงุดหงิด, โมโห @13-12-2026 12:46:24@
 -ind- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงว่าคุณค่าหรือมีความสมควร: aminda [w] น่ารักใคร่; manĝinda [w] น่ากิน
-indiano [x] ชาวอินเดียนแดง
-indiferenta [8] ไม่น่าสนใจ, เฉย ๆ
-indigni [9] //(ntr)// แสดงอาการไม่พอใจ, โกรธแค้น
-indiĝeno [x] ชาวพื้นเมือง
+indiano [x] ชาวอินเดียนแดง, ชนพื้นเมืองอเมริกัน; Indiano {AST} กลุ่มดาวคนอินเดียน; indiana เกี่ยวกับชาวอินเดียนแดง @13-12-2026 12:46:24@
+indiferenta [8] 1. ไม่น่าสนใจ, เฉย ๆ, ไม่แตกต่าง, 2. ไม่สนใจ, เฉยเมย; indiferente 1. เหมือนกัน, อย่างไรก็ได้, 2. อย่างเฉยเมย; indiferenti //(ntr)// 1. ไม่สำคัญ, 2. ไม่ใส่ใจ; indiferente al/indiferente pri โดยไม่สนใจ...; indiferenteco ความเฉยเมย @13-12-2026 12:46:24@
+indigni [9] //(ntr)// แสดงอาการไม่พอใจ, โกรธแค้น, ขุ่นเคือง; indigno ความขุ่นเคือง; indigna ขุ่นเคือง; indigne อย่างขุ่นเคือง; indignigi ทำให้ขุ่นเคือง; indignindaĵo/indignigaĵo เรื่องที่น่าขุ่นเคือง @13-12-2026 12:46:24@
+indiĝeno [x] ชาวพื้นเมือง; indiĝena พื้นเมือง @13-12-2026 12:46:24@
 indiki [9] //(tr)// บ่งชี้, บ่งบอก, แสดง, ระบุ; indiko ข้อบ่งชี้, หลักฐาน, {MED} อาการโรค; indikaĵo ข้อบ่งชี้, หลักฐาน; idikilo อินดิเคเตอร์, เครื่องชี้วัด, ตัวบ่งชี้; uzindiko วิธีการใช้งาน @12-11-2024 22:05:28@
-individuo [9] บุคคล, ปัจเจกชน
-indulgi [9] //(x)// เมตตา, ปราณี
-industrio [6] อุตสาหกรรม
-infano {UL} [2] เด็ก; infaneco [w] วัยเด็ก; infanistino [w] คนเลี้ยงเด็ก
-infekti [9] //(tr)// ทำให้...ติดเชื้อ
-infero [9] นรก
-inflamo [x] การอักเสบ
-influi [8] //(tr)// มีอิธพลต่อ; influo [w] อธิพล;
-informi [6] //(tr)// ประชาสัมพันธ์, ให้ข้อมูล; informo [w] ข้อมูลประชาสัมพันธ์, ข้อมูล
+individuo [9] 1. บุคคล, ปัจเจกชน, ปัจเจก (สิ่งมีชีวิตหนึ่งหน่วย), 2. คนหนึ่ง, หมอนั่น (มักในแง่ลบ); individua เฉพาะตัว, ส่วนบุคคล; individueco ความเป็นปัจเจก; individuismo {POL} ปัจเจกนิยม; individuisto นักปัจเจกนิยม @13-12-2026 12:46:24@
+indulgi [9] //(x)// 1. เมตตา, ปราณี, ให้อภัย, 2. ผ่อนปรน, ถนอมน้ำใจ; indulga ใจดี, ผ่อนปรน; indulgo 1. ความเมตตา, ความผ่อนปรน, 2. การคำนึงถึง; indulgema มีเมตตา, ใจกว้าง; senindulga/malindulga 1. เข้มงวด, ไร้ความปรานี, 2. ไม่เกรงใจ @13-12-2026 12:46:24@
+industrio [6] 1. {EKON} อุตสาหกรรม, 2. อุตสาหกรรม (สาขาหนึ่ง); industria 1. ทางอุตสาหกรรม, 2. ที่มีอุตสาหกรรมพัฒนา; industriigo การพัฒนาอุตสาหกรรม; industriisto/industriulo นักอุตสาหกรรม; antaŭindustria {HIS} ก่อนยุคอุตสาหกรรม; postindustria {EKON} หลังยุคอุตสาหกรรม; malpeza industrio {EKON} อุตสาหกรรมเบา; peza industrio อุตสาหกรรมหนัก; nutraĵindustrio/nutrindustrio อุตสาหกรรมอาหาร; ŝtofindustrio/teksindustrio อุตสาหกรรมสิ่งทอ @13-12-2026 12:46:24@
+infano {UL} [2] 1. เด็ก, 2. {GEN} ลูก = ido; infana 1. ของเด็ก, 2. ไร้เดียงสา, เหมือนเด็ก; infanaĵo การกระทำแบบเด็ก ๆ; infaneco [w] วัยเด็ก, ความเป็นเด็ก; infaneto 1. เด็กเล็ก, ทารก, 2. ทารกในครรภ์; infanistino {PED} [w] คนเลี้ยงเด็ก, พี่เลี้ยง; infanumi {PSI} ทำตัวเป็นเด็ก; mirinfano {PED} เด็กอัจฉริยะ; porinfana {PED} สำหรับเด็ก; seninfana {GEN} ไม่มีลูก; solinfano {GEN} ลูกคนเดียว; suĉinfano ทารกที่ยังกินนมแม่ @13-12-2026 12:46:24@
+infekti [9] //(tr)// 1. {MED} ทำให้...ติดเชื้อ, 2. //(f)// ทำให้เสื่อมเสีย, 3. //(f)// แพร่ (นิสัย ความรู้สึก ความคิด); infekto/infektado {MED} {KOMP} การติดเชื้อ; infekta 1. {MED} ติดต่อ, ติดเชื้อ, 2. //(f)// แพร่กระจายง่าย; infektaĵo {MED} เชื้อโรค; malinfekti/seninfektigi {MED} //(tr)// ฆ่าเชื้อ @13-12-2026 12:46:24@
+infero [9] 1. {REL} ยมโลก, ปรโลก, 2. {KRI} นรก, 3. //(f)// นรก (สถานการณ์ที่ทุกข์ทรมาน); infera 1. แห่งนรก, 2. //(f)// เลวร้าย, ทรมาน @13-12-2026 12:46:24@
+inflamo [x] {MED} การอักเสบ; inflami {MED} //(ntr)// อักเสบ; inflama {MED} อักเสบ; inflamigi {MED} ทำให้อักเสบ; gorĝinflamo คออักเสบ = laringito; okulinflamo ตาอักเสบ; orelinflamo หูอักเสบ; pulminflamo ปอดอักเสบ = pneŭmonio @13-12-2026 12:46:24@
+influi [8] //(x)// มีอิทธิพลต่อ; influa/influhava {ESP} มีอิทธิพล; influo [w] อิทธิพล; influebla ถูกชักจูงได้ง่าย; influiĝi //(ntr)// ได้รับอิทธิพล; influisto {RET} อินฟลูเอนเซอร์; kontraŭinfluo อิทธิพลตรงข้าม; seninflua ไร้อิทธิพล @13-12-2026 12:46:24@
+informi [6] //(x)// ประชาสัมพันธ์, ให้ข้อมูล, แจ้ง; informo [w] 1. ข้อมูลประชาสัมพันธ์, ข่าวสาร, 2. {KOMP} สารสนเทศ, ข้อมูล; informa ให้ข้อมูล; informado การให้ข้อมูล; informejo จุดประชาสัมพันธ์; informero หน่วยข้อมูล, ข้อเท็จจริง; informiĝi //(ntr)// สอบถามข้อมูล, รับข้อมูล; informilo สื่อให้ข้อมูล, แผ่นพับ; informisto ผู้ให้ข่าว, สายข่าว; misinformi //(x)// ให้ข้อมูลผิด; misinformo ข้อมูลเท็จ @13-12-2026 12:46:24@
 -ing- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงด้ามจับหรือปลอกสวม
-inĝeniero [8] วิศวกร
-iniciati [9] //(tr)// ริเริ่ม; iniciatinto [w] ผู้ริเริ่ม
-injekti [9] //(tr)// ฉีด (ยา)
-inklina [8] มีแนวโน้ม
-inko {UL} [5] หมึก
-insekto [5] แมลง
-insidi [9] //(tr)// ลอบทำร้าย; mortinsidi [w] ลอบสังหาร @01-01-2023-w@
-insigno [9] เครื่องหมาย, เครื่องหมายแสดงยศ
-insisti [8] //(ntr)// ยืนยัน, ยืนกราน → aserti [w] ยืนยัน
-inspekti [x] //(tr)// ตรวจสอบ(งาน)
-inspektoro [9] ผู้ตรวจสอบ = inspektisto
-inspiri [9] //(tr)// ให้แรงบันดาลใจ; inspiro [w] แรงบันดาลใจ
-instali [9] //(tr)// ติดตั้ง
-instanco [9] สภา, หน่วยงาน, คณะ (ที่เกี่ยวข้องกับกฎหมาย)
-instigi [8] //(tr)// กระตุ้น, ส่งเสริม
-instinkto [7] สัญชาตญาณ
-institucio [x] สถาบัน
-instituto [x] สถาบัน (ในทางการศึกษา)
-instrui {UL} [5] //(tr)// สอน; instruisto [w] ครู
-instrumento [8] เครื่องมือ, อุปกรณ์
-insulo {UL} [6] เกาะ; insularo [w] หมู่เกาะ
-insulti {UL} [8] //(tr)// ดูถูก
+inĝeniero [8] วิศวกร; inĝenierado วิศวกรรม @13-12-2026 12:46:24@
+iniciati [9] //(tr)// ริเริ่ม; iniciato 1. การริเริ่ม, 2. โครงการ; iniciatema ชอบริเริ่ม, กระตือรือร้น; iniciatemo ความคิดริเริ่ม; iniciatinto [w] ผู้ริเริ่ม @13-12-2026 12:46:24@
+injekti [9] //(tr)// 1. {MED} ฉีด (ยา), 2. {TEK} ฉีด (ของเหลว); injekto 1. {MED} การฉีดยา, 2. {TEK} การฉีด; injektaĵo ยาฉีด; injektilo 1. {MED} เข็มฉีดยา, 2. {TEK} หัวฉีด; envejna injekto {MED} การฉีดเข้าหลอดเลือดดำ @13-12-2026 12:46:24@
+inklina [8] มีแนวโน้ม, โน้มเอียง; inklini //(ntr)// มีแนวโน้ม, โน้มเอียง; inklino 1. ความโน้มเอียง, 2. {MAT} ความชัน; inklinigi //(tr)// ทำให้โน้มเอียง; inkliniĝi เกิดความโน้มเอียง; malinklina ไม่เต็มใจ, ไม่ชอบ; malinklini //(ntr)// ไม่เต็มใจ; malinklino ความไม่เต็มใจ; korinklini มีใจให้; korinklino/kora inklino ความรักใคร่; korinkliniĝi //(ntr)// เกิดความรักใคร่ @13-12-2026 12:46:24@
+inko {UL} [5] 1. หมึก, 2. หมึกพิมพ์ = presinko; inkujo ขวดหมึก; presinko หมึกพิมพ์; ĉina inko/ĥina inko //(arkaismo)// หมึกจีน = tuĉo @13-12-2026 12:46:24@
+insekto [5] แมลง; insektoj {ZOO} ชั้นแมลง (Insecta); fiinsekto/trudinsekto/insektaĉo แมลงศัตรูพืช, แมลงรบกวน @13-12-2026 12:46:24@
+insidi [9] //(x)// 1. ลอบทำร้าย, วางแผนร้าย, 2. //(arkaismo)// ซุ่มโจมตี = embuski; mortinsidi [w] ลอบสังหาร; insido/insidaĵo กับดัก, อุบาย; insida แฝงอันตราย, เล่ห์เหลี่ยม; insidema เจ้าเล่ห์ @01-01-2023-w@ @13-12-2026 12:46:24@
+insigno [9] เครื่องหมาย, เครื่องหมายแสดงยศ, เครื่องหมายสังกัด @13-12-2026 12:46:24@
+insisti [8] //(ntr)// 1. ยืนยัน, ยืนกราน, 2. เน้นย้ำ; insisto การยืนกราน; insista ที่ยืนกราน; insiste อย่างยืนกราน; insistadi ยืนกรานอยู่เรื่อย; insistema 1. ชอบยืนกราน, 2. ยืนกราน → aserti [w] ยืนยัน @13-12-2026 12:46:24@
+inspekti [x] //(tr)// ตรวจสอบ(งาน), ตรวจตรา; inspekto/inspektado 1. การตรวจสอบ, 2. การควบคุมดูแล; inspektanto/inspektisto ผู้ตรวจสอบ = inspektoro @13-12-2026 12:46:24@
+inspektoro [9] ผู้ตรวจสอบ, ผู้ตรวจการ = inspektisto @13-12-2026 12:46:24@
+inspiri [9] //(tr)// 1. ให้แรงบันดาลใจ, ดลใจ, 2. ทำให้เกิด (ความรู้สึก), 3. เป็นแบบอย่าง; inspiro [w] แรงบันดาลใจ; inspiriĝi ได้รับแรงบันดาลใจ @13-12-2026 12:46:24@
+instali [9] //(tr)// 1. {KOMP} ติดตั้ง, 2. จัดวาง, 3. แต่งตั้ง, ให้เข้ารับตำแหน่ง; instalado {KOMP} การติดตั้ง; instalaĵo 1. {KOMP} อุปกรณ์ที่ติดตั้ง, 2. ระบบอุปกรณ์; instaliĝi {KOMP} ถูกติดตั้ง, เข้าประจำที่; instalilo {KOMP} โปรแกรมติดตั้ง; instalisto {TEK} ช่างติดตั้ง; malinstali ถอนการติดตั้ง; malinstalilo {KOMP} โปรแกรมถอนการติดตั้ง @13-12-2026 12:46:24@
+instanco [9] 1. {JUR} ชั้นศาล, 2. {POL} สภา, หน่วยงาน, คณะ (ที่มีอำนาจตัดสิน), 3. //(evitinde)// สถาบัน, 4. {KOMP} อินสแตนซ์; lastinstance 1. ในชั้นสุดท้าย, 2. //(evitinde)// ในที่สุด @13-12-2026 12:46:24@
+instigi [8] //(tr)// กระตุ้น, ส่งเสริม, ยุยง, a) กระตุ้นให้ทำ, b) กระตุ้น (การกระทำ อารมณ์), c) ยุยงให้ต่อต้าน; instigo การกระตุ้น, การยุยง; instigilo สิ่งกระตุ้น; malinstigi ห้ามปราม, ทัดทาน; subinstigi ยุอย่างแนบเนียน; pensinstiga กระตุ้นให้คิด @13-12-2026 12:46:24@
+instinkto [7] สัญชาตญาณ; instinkta ตามสัญชาตญาณ @13-12-2026 12:46:24@
+institucio [x] สถาบัน, องค์กร @13-12-2026 12:46:24@
+instituto [x] 1. {SCI} สถาบัน (ในทางการศึกษา วิทยาศาสตร์ การวิจัย), 2. {PED} สถานศึกษา, โรงเรียนประจำ @13-12-2026 12:46:24@
+instrui {UL} [5] //(x)// 1. {PED} สอน, 2. ฝึก, 3. แนะนำ, สาธิต, 4. //(f)// สอนให้รู้ (ประสบการณ์); instrua 1. ให้ความรู้, 2. เกี่ยวกับการสอน; instruo 1. คำสอน, บทเรียน, 2. การสอน; instruado {PED} การสอน; instruaĵo เนื้อหาการสอน; instruejo {PED} ห้องเรียน, โรงเรียน; instruiĝi //(ntr)// ได้รับการสอน; instruisto {PED} [w] ครู; instruiteco ความรู้; instruitulo ผู้รู้; malinstrui //(x)// ทำให้เลิก, ทำให้ลืม; priinstrua เกี่ยวกับการสอน; meminstruito {PED} ผู้เรียนรู้ด้วยตนเอง; moralinstruo การสั่งสอนศีลธรรม; instruplena/instruoplena ให้ความรู้มาก @13-12-2026 12:46:24@
+instrumento [8] 1. {TEK} เครื่องมือ, อุปกรณ์, 2. เครื่องมือ (วิธีการ); instrumentisto {MUZ} นักดนตรี; arĉinstrumento {MUZ} เครื่องสีที่ใช้คันชัก; blovinstrumento {MUZ} เครื่องเป่า; frapinstrumento {MUZ} เครื่องตี; kordinstrumento {MUZ} เครื่องสาย; muzikinstrumento {MUZ} เครื่องดนตรี @13-12-2026 12:46:24@
+insulo {UL} [6] {GEOG} เกาะ; insula ของเกาะ; insulano ชาวเกาะ; insularo {GEOG} [w] หมู่เกาะ; insuleto {GEOG} เกาะเล็ก; duoninsulo {GEOG} คาบสมุทร; glaciinsulo ภูเขาน้ำแข็ง; Paskinsulo เกาะอีสเตอร์; Korea Duoninsulo คาบสมุทรเกาหลี; Havaja Insularo หมู่เกาะฮาวาย @13-12-2026 12:46:24@
+insulti {UL} [8] //(tr)// ดูถูก, ด่าทอ; insulto คำดูถูก, คำด่า; insultataĵo เป้าการด่าทอ; insultema ชอบด่า @13-12-2026 12:46:24@
 -int- {UL} [0] //(suf)// พยางค์เติมท้ายแสดงลักษณะของกริยาที่ดำเนินไปแล้ว
-intelekto [8] สติปัญญา
-inteligenta [8] ฉลาด, มีสติปัญญา
-intenci {UL} [5] //(tr)// ตั้งใจ; intenco [w] ความตั้งใจ; senintence [w] ไม่ได้ตั้งใจ
-intensa [x] เข้มข้น, หนาแน่น
-inter {UL} [1] //(prep)// อยู่ในระหว่าง, ท่ามกลาง
-interesa [3] น่าสนใจ; intereso [3] ความสนใจ; interesi [w] //(tr)// น่าสนใจสำหรับ //Ŝi tre interesas min เธอน่าสนใจมากสำหรับผม//
-interna {UL} [4] ด้านใน, ภายใน
-interpelacii [9] //(tr)// การตั้งกระทู้ถาม; interpelacio [w] กระทู้ถาม
-interpreti [9] //(tr)// ตีความ, ล่าม; interpretisto [w] ล่าม
-intervjui [x] //(tr)// สัมภาษณ์; intervjuo [w] การสัมภาษณ์
-intesto [9] ลำไส้
-intima [9] คุ้นเคย
-inundi [9] //(tr)//, inundo [w] น้ำท่วม
-invalido [9] คนพิการ, คนป่วย
-inventi [9] //(tr)// สร้าง, ประดิษฐ์
-inversa [x] กลับด้าน
-inviti {UL} [5] //(tr)// เชิญ; invitilo [w] จดหมายเชิญ
-io {UL} [1] //(pro)// อะไรสักอย่างหนึ่ง, บางอย่าง //io interesa [w] บางอย่างที่น่าสนใจ//
-iom {UL} [1] //(adv)// จำนวนหนึ่ง, นิดหน่อย
-ipsilono [x] ตัวอักษร Y, y
+intelekto [8] สติปัญญา, ปัญญา; intelekta ทางปัญญา; intelektulo ปัญญาชน; intelektularo ชนชั้นปัญญาชน; artefarita intelekto {KOMP} ปัญญาประดิษฐ์ (AI) @13-12-2026 12:46:24@
+inteligenta [8] ฉลาด, มีสติปัญญา; inteligento เชาวน์ปัญญา; inteligenteco ความฉลาด; inteligentulo 1. คนฉลาด, 2. //(arkaismo)// ปัญญาชน; malinteligenta ไม่ฉลาด, โง่; arta inteligento/artefarita inteligento {KOMP} ปัญญาประดิษฐ์ @13-12-2026 12:46:24@
+intenci {UL} [5] //(tr)// ตั้งใจ, มีเจตนา; intenco [w] ความตั้งใจ, เจตนา; intenca โดยเจตนา; intence โดยตั้งใจ; bonintenca มีเจตนาดี; bonintenco เจตนาดี; kiel intence/kvazaŭ intence //(frazaĵo)// ราวกับตั้งใจ; malbonintenca มีเจตนาร้าย; malbonintenco เจตนาร้าย; senintenca ไม่ได้ตั้งใจ; senintence [w] ไม่ได้ตั้งใจ @13-12-2026 12:46:24@
+intensa [x] 1. เข้มข้น, หนาแน่น, เต็มที่, 2. รุนแรง, ชัดเจน, 3. ได้ผลสูง; intenseco ความเข้มข้น; intensigi ทำให้เข้มข้นขึ้น; intensiĝi/pliintensiĝi เข้มข้นขึ้น @13-12-2026 12:46:24@
+inter {UL} [1] //(prep)// 1. อยู่ในระหว่าง (ที่), 2. ระหว่าง (เวลา), 3. ท่ามกลาง, ในหมู่, 4. ระหว่าง (ความสัมพันธ์); al inter/inter ...-n ไปยังระหว่าง; de inter จากระหว่าง; el inter/elinter จากในหมู่; intera ที่อยู่ระหว่าง; interaĵo สิ่งที่อยู่ระหว่าง; interulo คนกลาง; inter- อุปสรรค ระหว่าง, ซึ่งกันและกัน @13-12-2026 12:46:24@
+interesi [3] //(tr)// 1. ทำให้สนใจ, a) น่าสนใจสำหรับ //Ŝi tre interesas min เธอน่าสนใจมากสำหรับผม//, b) เกี่ยวข้อง, สำคัญต่อ, c) //(arkaismo)// ทำให้เห็นใจ, 2. ให้ส่วนแบ่งผลประโยชน์; interesa [w] น่าสนใจ; intereso [3] 1. ความน่าสนใจ, 2. ความสนใจ, 3. ผลประโยชน์; interesegi //(tr)// ทำให้หลงใหล; interesigi 1. ทำให้สนใจ, 2. //(malofte)// ทำให้น่าสนใจ; interesiĝi/sin interesi สนใจ; interesiĝo ความสนใจ; neintereso/neinteresiĝo การไม่สนใจ; pliinteresigi ทำให้น่าสนใจขึ้น; seninteresa/neinteresa ไม่น่าสนใจ; seninteresiĝi //(malofte)// หมดความสนใจ @13-12-2026 12:46:24@
+interna {UL} [4] 1. ด้านใน, ภายใน, 2. {POL} ภายในประเทศ, 3. //(f)// ภายในจิตใจ, 4. {MAT} (จุด) ภายใน; interne 1. ข้างใน, 2. ในใจ; interne de ภายใน...; interno 1. ภายใน, ส่วนใน, 2. {MAT} ภายใน (ของเซต); internaĵo สิ่งที่อยู่ข้างใน; internigi 1. ใส่เข้าไปข้างใน, 2. {PED} {MIL} {POL} กักกัน, คุมขัง; internulo 1. คนใน, 2. {PED} นักเรียนประจำ; internulejo {PED} โรงเรียนประจำ; landinterno ดินแดนตอนใน @13-12-2026 12:46:24@
+interpelacii [9] //(tr)// ตั้งกระทู้ถาม = interpelaci; interpelacio/interpelaco {POL} [w] กระทู้ถาม (ในรัฐสภา) @13-12-2026 12:46:24@
+interpreti [9] //(tr)// 1. ตีความ, 2. ให้ความหมาย, 3. {KIN} {MUZ} {TEA} ตีความ (ในการแสดง), 4. {LIN} เป็นล่าม, a) แปลด้วยวาจา, b) แปลเป็นภาษามือ, 5. {KOMP} แปลและดำเนินการ (คำสั่ง); interpreto การตีความ; interpretilo {KOMP} ตัวแปลภาษา (อินเทอร์พรีเตอร์); interpretisto {LIN} [w] ล่าม @13-12-2026 12:46:24@
+intervjui [x] //(tr)// สัมภาษณ์; intervjuo [w] การสัมภาษณ์; intervjuiĝi //(ntr)// ให้สัมภาษณ์; intervjuisto ผู้สัมภาษณ์; dungintervjuo/laborintervjuo การสัมภาษณ์งาน @13-12-2026 12:46:24@
+intesto [9] {ANA} ลำไส้; intestaro {ANA} ระบบลำไส้; dika intesto {ANA} ลำไส้ใหญ่; maldika intesto {ANA} ลำไส้เล็ก; rekta intesto {ANA} ลำไส้ตรง @13-12-2026 12:46:24@
+intima [9] 1. คุ้นเคย, สนิทสนม, 2. ส่วนตัว, ภายใน, เป็นความลับ; intimeco ความสนิทสนม; intimiĝi สนิทสนมกัน; intimismo {BELA} {BELE} แนวนิยมเรื่องส่วนตัว; intimulo คนสนิท; malintima ห่างเหิน, ไม่เป็นส่วนตัว @13-12-2026 12:46:24@
+inundi [9] //(tr)// ท่วม, ทำให้น้ำท่วม; inundo {MET} [w] น้ำท่วม @13-12-2026 12:46:24@
+invalido [9] คนพิการ, คนป่วย (ที่ทำงานไม่ได้); invalideco ความพิการ, ภาวะทุพพลภาพ @13-12-2026 12:46:24@
+inventi [9] {TEK} //(tr)// สร้าง, ประดิษฐ์; invento การประดิษฐ์; inventaĵo {TEK} สิ่งประดิษฐ์; inventema มีความคิดสร้างสรรค์; inventisto นักประดิษฐ์ @13-12-2026 12:46:24@
+inversa [x] 1. กลับด้าน, ตรงข้าม, 2. {MAT} ผกผัน; inverso 1. สิ่งที่กลับด้าน, 2. {MAT} ตัวผกผัน, a) ตัวผกผันการคูณ, b) ฟังก์ชันผกผัน; inverse ในทางกลับกัน; inversigi 1. กลับด้าน, 2. {MAT} หาตัวผกผัน; inversigo 1. การกลับด้าน, 2. {MAT} a) การหาตัวผกผัน, b) การแปลงผกผัน (เทียบกับวงกลม); inversigebla 1. กลับด้านได้, 2. {MAT} มีตัวผกผัน = invershava; neinversigebla 1. กลับด้านไม่ได้, 2. {MAT} ไม่มีตัวผกผัน @13-12-2026 12:46:24@
+inviti {UL} [5] //(tr)// 1. เชิญ, 2. เชิญชวน, ขอให้ (ทำ); invito 1. การเชิญ, คำเชิญ, 2. {KOMP} พรอมต์; invitilo/invitletero [w] จดหมายเชิญ, บัตรเชิญ @13-12-2026 12:46:24@
+io {UL} [1] //(pro)// 1. อะไรสักอย่างหนึ่ง, บางอย่าง //io interesa [w] บางอย่างที่น่าสนใจ//, 2. สิ่งใดก็ได้; io kaj alio นั่นนี่, หลายอย่าง @13-12-2026 12:46:24@
+iom {UL} [1] //(adv)// 1. จำนวนหนึ่ง, นิดหน่อย, 2. ค่อนข้าง, บ้าง (ระดับ); ioma บ้าง, นิดหน่อย; iome ค่อนข้าง = iom; iomete 1. เล็กน้อย, 2. นิดหน่อย; kelkiom //(malofte)// บ้าง; iom post iom/iompostiom //(frazaĵo)// ทีละน้อย, ค่อย ๆ; iom-post-ioma/iompostioma/poioma ทีละน้อย, ค่อยเป็นค่อยไป; postiome หลังจากนั้นไม่นาน; sen ioma ปราศจาก...ใด ๆ @13-12-2026 12:46:24@
+ipsilono [x] {TIP} ตัวอักษร Y, y, a) {KEM} สัญลักษณ์ธาตุอิตเทรียม, b) {FIZ} ยอตตะ (Y), c) {MAT} ตัวแปร y, d) {FIZ} ยอกโต (y) @13-12-2026 12:46:24@
 iri {UL} [2] //(ntr)// ไป, 1. ไป (ด้วย), 2. ไป, เดินทาง (สถานที่), 3. //(f)// ยาว, ทอดตัว (จากที่หนึ่งไปยังที่หนึ่ง[?]), 4. ทำงาน (นาฬิกา, เครื่องจักร), 5. //(f)// ดำเนินไป; iro 1. การไป, การเดินทาง, 2. การเดินทาง, การเดินทัพ, ยกทัพ, การเดินหมาก 1 ตา, 3. //(akr)// ทางเดิน = irejo, 4. การทำงานของนาฬิกาหรือเครื่องจักร, 5. การดำเนินหรือพัฒนาการของเรื่องเรื่องหนึ่ง; irado การเดินทาง, การไป; irantaro กลุ่มคนหรือสัตว์ที่มีการเดินทาง, ฝูงสัตว์อพยพ, กลุ่มทหาร, ฝูงชน; irebla ซึ่งสามารถไปได้; irejo 1. ทางเดิน, 2. //(f)// หนทาง, วิธีการ; irigi 1. ทำให้ไป, ทำให้เดินทาง, 2. สตาร์ท, เดินเครื่อง, 3. ทำให้ไปได้, ทำให้เดินทางได้; irilo ไม้ต่อขาเดิน = stilzo; aliri //(x)// 1. ไปยัง, 2. ไปยัง, เข้าถึง, เข้าใกล้; aliro 1. การไปยัง, การไปถึง, 2. การเข้าถึง = disponebleco, 3. //(f)// วิธีการ(ที่ทำให้เกิดความเข้าใจ); alirebla 1. เข้าถึงได้, 2. //(f)// เข้าใจได้ง่าย; antaŭiri //(x)// 1. ไปข้างหน้า, 2. มีการพัฒนา; antaŭeniri //(ntr)// ไปข้างหน้า, มีพัฒนาการ; ĉirkaŭiri //(x)// 1. ไปรอบ ๆ, โคจรเป็นวงกลม, เดินทางรอบ ๆ, 2. ทำทางเดินรอบ ๆ บางอย่าง, 3. เดินทางไปยังที่ต่าง ๆ (หลายที่); deiri //(ntr)// เริ่มเดินทาง (ออกจาก); disiri //(ntr)// แยกย้าย; ekiri //(ntr)// เริ่มไป, เริ่มออกเดินทาง; eliri [w] //(ntr)// 1. ออกไป, ออกข้างนอก, 2. ออกสู่สาธารณะ; elirejo [w] 1. ทางออก, 2. ทางออก (ของปัญหา); eniri [w] //(x)// 1. เข้ามาใน, เข้าไป, 2. เข้ามาเป็นส่วนหนึ่ง; enirejo [w] ทางเข้า; foriri [w] ออกจาก, จากไปไกล; foriro การจากลา, การจากไป; ĝisiri ไปถึง; kuniri //(ntr)// ไปด้วยกัน, เข้าร่วม; laŭiri //(tr)// ไปตามทางของ; malantaŭeniri //(ntr)// ไปข้างหลัง, เสื่อมถอย; malsupreniri //(tr)// ไปข้างล่าง; nealirebla 1. ไม่สามารถเข้าถึงได้, 2. //(f)// ไม่สามารถเข้าใจได้; postiri //(x)// ตามอยู่ด้านหลัง; preteriri //(tr)// 1. เดินผ่าน, ผ่าน, 2. ผ่านไป; reiri //(ntr)// 1. กลับ, กลับไป, 2. กลับไปอีกครั้ง; senelirejo 1. ที่ที่ไม่มีทางออก, ทางตัน, 2. //(f)// ปัญหาที่ไม่มีทางออก; subiri //(x)// 1. ไปข้างใต้, ลอด, 2. [?]; subeniri ไปข้างใต้, เข้าไปข้างใต้; supreniri //(tr)// ไปข้างบน, ขึ้นไปข้างบน; suriri //(tr)// ไปบน (ภูเขา, หลังคา); trairi //(tr)// 1. เดินผ่า, เตินลัด, เดินตัด, 2. เดินไปเป็นจำนวน (แสดงถึงระยะในการเดินทาง), 3. {MAT} [?]; trairejo ทางผ่าน; transiri //(tr)// 1. ข้าม, เดินตัด, 2. //(f)// ข้าม, ย้าย, 3. //(f)// เปลี่ยน (สถานะ); transira 1. เปลี่ยนข้าม, 2. ไม่ต่อเนื่อง, ไม่ถาวร, ผ่านไปชั่วคราว, 3. {GRA} สกรรม = transitava; transiro 1. การข้ามผ่าน, 2. การเปลี่ยนผ่าน, การเปลี่ยนสถานะอย่างรวดเร็ว; transirejo ทางข้าม; elirvojo 1. ทางออก, 2. //(f)// ทางออก (ในปัญหา); flankeniri //(ntr)// ไปข้างทาง; hejmeniri ไปบ้าน, กลับบ้าน; piediri //(ntr)// เดินเท้า; piediranto {TRA} ผู้เดินเท้า; rondiri //(ntr)// 1. เดินเป็นวงกลม, 2. เดินทางไปยังที่ต่าง ๆ (หลายที่); ŝipiri {MAR} เดินทางด้วยเรือ; ŝteliri //(ntr)// เดินลับ ๆ ล่อ ๆ (อย่างขโมย); vojiri เดินเท้าไปยังที่ที่ห่างไกล @23-08-2025 15:03:58@
-ironio [9] คำเหน็บแนม, คำประชด
+ironio [9] คำเหน็บแนม, คำประชด, การประชดประชัน; ironia ประชดประชัน; ironii //(ntr)// พูดประชด; memironio การประชดตัวเอง @13-12-2026 12:46:24@
 -is {UL} [0] //(fin)// ตัวลงท้ายของกริยารูปอดีตกาล (...แล้ว)
 -ism- [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงระบบความคิด ความเชื่อ: budhismo [w] ศาสนาพุทธ
 -ist- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงว่าเป็นผู้ประกอบอาชีพหรือผู้มีความเชื่อ: instruisto [w] ครู; naciisto [w] นักชาตินิยม
 -it- {UL} [0] //(suf)// พยางค์เติมท้ายแสดงลักษณะของกริยาถูกกระทำที่ดำเนินไปแล้ว
-iu {UL} [1] //(pro)// คนใดคนหนึ่ง, สิ่งใดสิ่งหนึ่ง //(adj)// บาง…
-izoli [9] //(tr)// แยกออก, แยกตัวออก, ทำให้เป็นฉนวน
+iu {UL} [1] //(pro)// 1. คนใดคนหนึ่ง, 2. ใครบางคน, สิ่งใดสิ่งหนึ่ง (ในกลุ่ม), 3. //(adj)// บาง…; kelkiuj //(malofte)// 1. บางคน, 2. จำนวนหนึ่ง; multiuj //(malofte)// หลายคน @13-12-2026 12:46:24@
+izoli [9] //(tr)// แยกออก, แยกตัวออก, a) {ELE} ทำให้เป็นฉนวน, b) {KEM} แยก (สาร); izola 1. ที่แยกออก, 2. โดดเดี่ยว; izolo การแยก, การกักกัน; izolejo ที่กักกัน; izolismo {POL} ลัทธิโดดเดี่ยว; izolita 1. ที่ถูกแยก, โดดเดี่ยว, 2. {MAT} (จุด) โดดเดี่ยว; izoliteco ความโดดเดี่ยว; izolilo {ELE} ฉนวน @13-12-2026 12:46:24@
 <!-- J -->
 -j {UL} [0] {GRA} //(fin)// ตัวลงท้ายแสดงความเป็นพหูพจน์ @19-07-2026 10:27:17@
 ja {UL} [1] อย่างแท้จริง, แน่นนอน @19-07-2026 10:28:42@
@@ -1375,101 +1374,100 @@ kverko [8] ต้นโอ๊ก
 kvieta [6] เงียบสงบ → trankvila
 kvin {UL} [1] ห้า; kvina [w] ที่ห้า
 kvitanco [x] ใบเสร็จรับเงิน, ใบเสร็จ
-<!-- L -->
-la {UL} [1] คำนำหน้านามชี้เฉพาะ
-laboratorio [9] ห้องปฏิบัติการ, แลป
-labori {UL} [2] //(ntr)// ทำงาน; laboro [w] งาน; laborema [w] ขยันทำงาน; mallaborema [w] ขี้เกียจ; laborejo [w] สถานที่ทำงาน; laboristo [w] พนักงาน, คนงาน; senlaborulo [w] คนว่างงาน
-laca {UL} [4] เหนื่อย; laciga [w] ซึ่งทำให้เหนื่อย
-lacerto [9] {ZOO} กิ้งก่า
-laĉo [9] เชือก (ผูกรองเท้า); laĉi [w] ผูกเชือก
-lado [9] โลหะแผ่น
-lago [5] ทะเลสาบ
+<!-- L -->la {UL} [1] {GRA} คำนำหน้านามชี้เฉพาะ (ใช้กับทุกเพศ การก และพจน์; ย่อเป็น l' ได้) @13-12-2026 13:19:03@
+laboratorio [9] ห้องปฏิบัติการ, แลป @13-12-2026 13:19:03@
+labori {UL} [2] //(ntr)// 1. ทำงาน, 2. ทำงาน (อย่างยากลำบาก); laboro [w] 1. งาน, 2. {FIZ} งาน (ทางฟิสิกส์); laboranto ผู้ทำงาน, a) {EKON} ลูกจ้าง, คนงาน, b) {ESP} //(arkaismo)// ผู้ทำงานเพื่อเอสเปรันโต; laborantaro บุคลากร, คณะทำงาน; laborema [w] ขยันทำงาน; laborestro {EKON} หัวหน้างาน, โฟร์แมน; laboraĵo/laboritaĵo {EKON} ผลงาน, ชิ้นงาน; laborigi ให้ทำงาน, ใช้งาน; laborejo [w] สถานที่ทำงาน; laboristo/laborulo [w] พนักงาน, คนงาน, กรรมกร; ellabori //(tr)// ทำอย่างละเอียด, พัฒนา; forlabori ทำ (งานค้าง หนี้) ให้หมดไป; kunlabori //(ntr)// ร่วมมือ, ทำงานร่วมกัน; kunlaboro ความร่วมมือ; mallaborema [w] ขี้เกียจ; perlabori/laborakiri //(tr)// หาได้ด้วยแรงงาน; prilabori //(tr)// 1. แปรรูป, ปรับแต่ง, 2. //(f)// เกลี้ยกล่อม, กล่อมเกลา; prilaborilo ตัวประมวลผล, เครื่องมือแปรรูป; senlabora 1. ว่าง, ไม่มีงานทำ, 2. {EKON} ตกงาน; senlaboreco 1. ความว่าง, 2. {EKON} การว่างงาน; senlaborulo [w] คนว่างงาน; cerbolaboro/cerba laboro งานใช้สมอง; pluslaboro/ekstra laboro {EKON} งานล่วงเวลา; kamplaboristo {EKON} คนงานเกษตร; konstrulaboristo {KON} คนงานก่อสร้าง; konstrulaboro {KON} งานก่อสร้าง; kromlaboro 1. งานเสริม, 2. งานล่วงเวลา; manlaboro {EKON} งานฝีมือ, งานใช้แรง; manlaboristo {EKON} ช่างฝีมือ; peza laboro {EKON} งานหนัก; punlaboro {JUR} การใช้แรงงานลงโทษ; punlaborejo {JUR} ค่ายแรงงาน; retlabori {RET} ทำงานทางไกลผ่านเครือข่าย; taglaboristo ลูกจ้างรายวัน; trudlaboro แรงงานบังคับ; labordonanto {EKON} นายจ้าง; laborkapabla {EKON} มีความสามารถทำงานได้; laborloko {EKON} ตำแหน่งงาน @13-12-2026 13:19:03@
+laca {UL} [4] 1. เหนื่อย, 2. //(f)// เบื่อ, เอือมระอา; lacega เหนื่อยมาก, หมดแรง; laciga [w] ซึ่งทำให้เหนื่อย; lacigi //(tr)// ทำให้เหนื่อย; laciĝi //(ntr)// เหนื่อยล้า; mallaca กระปรี้กระเปร่า, ตื่นตัว; mallacigi ทำให้สดชื่น; mallaciĝi สดชื่นขึ้น; senlaca/nelacigebla ไม่รู้จักเหน็ดเหนื่อย @13-12-2026 13:19:03@
+lacerto [9] {ZOO} กิ้งก่า; Lacerto {AST} กลุ่มดาวกิ้งก่า @13-12-2026 13:19:03@
+laĉo [9] {TEKS} เชือก (ผูกรองเท้า ฯลฯ); laĉi [w] //(tr)// ผูกเชือก @13-12-2026 13:19:03@
+lado [9] {TEK} โลหะแผ่น; ferlado แผ่นเหล็ก; onda lado {TEK} สังกะสีลูกฟูก @13-12-2026 13:19:03@
+lago [5] {GEOG} ทะเลสาบ; lageto {GEOG} [7] สระน้ำ, บึงเล็ก; Asfalta Lago {HIS} ชื่อโบราณของทะเลเดดซี; Grandaj Lagoj {GEOG} ทะเลสาบใหญ่ทั้งห้า (อเมริกาเหนือ); Ĝeneva Lago ทะเลสาบเจนีวา; Konstanca Lago/Bodenlago {GEOG} ทะเลสาบคอนสแตนซ์; soda lago {GEOL} ทะเลสาบโซดา; Tiberiada Lago/Galilea Lago ทะเลกาลิลี @13-12-2026 13:19:03@
 lako [9] {KEM} น้ำยาเคลือบเงาแล็คเกอร์; laki [w] //(tr)// ทาน้ำยาเคลือบเงา; ungolako [w] น้ำยาทาเล็บ @01-01-2023-w@
-lakto {UL} [4] นม
-lama {UL} [7] พิการ (ที่ขาหรือเท้า)
-lameno [8] วัสดุแผ่นบาง
-lampo {UL} [6] โคมไฟ
-lando {UL} [2] ประเทศ; alilando/eksterlando [w] ต่างประเทศ; alilandano [w] ชาวต่างประเทศ = eksterlandano
-lango {UL} [5] ลิ้น
-lano [7] ขนสัตว์
-lanterno {UL} [9] ตะเกียง
-lapo [9] หญ้าเจ้าชู้
-lardo [9] มันหมู
-larĝa {UL} [4] กว้าง, ใหญ่; mallarĝa [w] แคบ, เล็ก
-larmo {UL} [7] น้ำตา; larmi [w] //(ntr)// น้ำตาไหล
-larvo [9] {ZOO} ตัวอ่อน
-lasi {UL} [3] //(tr)// ปล่อย; ellasi [w] //(tr)// ปล่อยออกมา; forlasi [w] //(tr)// จาก, ไปจาก
-lasta {UL} [2] ครั้งสุดท้าย, ครั้งล่าสุด; antaŭlasta [w] ก่อนสุดท้าย
-Latino [x] ภาษาละติน
-latitudo [9] เส้นรุ้ง, ละติจูด → longtitudo
-latuno [9] ทองเหลือง
-laŭ {UL} [1] //(prep)// ตาม, ตามแต่, ที่กำหนดโดย
-laŭbo [9] พุ่มไม้ในสวน
-laŭdi {UL} [7] //(tr)// สรรเสริญ, ชื่นชม; laŭdinda [w] น่าสรรเสริญ, น่าชื่นชม
-laŭta {UL} [7] ดัง (เสียง); laŭtigilo [w] ลำโพง
+lakto {UL} [4] 1. {KUI} นม, 2. {KUI} น้ำที่คล้ายนม; lakti {FIZL} //(ntr)// หลั่งน้ำนม; lakteca/lakta 1. เกี่ยวกับนม, 2. คล้ายนม, สีขาวขุ่น; laktumo น้ำเชื้อปลา; Lakta Vojo/Laktovojo {AST} ทางช้างเผือก @13-12-2026 13:19:03@
+lama {UL} [7] 1. พิการ (ที่ขาหรือเท้า), เดินกะเผลก, 2. //(f)// อ่อน, ไม่น่าเชื่อ; lami //(ntr)// 1. เดินกะเผลก, 2. ทำงานติดขัด; lamulo คนขาพิการ; postlami //(frazaĵo)// ตามหลังไม่ทัน @13-12-2026 13:19:03@
+lameno [8] 1. {TEK} วัสดุแผ่นบาง, แผ่นโลหะบาง, 2. {BIO} แผ่นบาง (ของเห็ด พืช สัตว์); lamenigi //(tr)// 1. รีดเป็นแผ่นบาง, 2. เคลือบลามิเนต @13-12-2026 13:19:03@
+lampo {UL} [6] โคมไฟ; lampingo 1. ฐานโคมไฟ, 2. {ELE} ขั้วหลอดไฟ; halogenlampo/halogena lampo หลอดฮาโลเจน; neonlampo หลอดนีออน; olelampo/oleolampo ตะเกียงน้ำมัน; poŝlampo ไฟฉาย; stratlampo ไฟถนน; tablolampo โคมไฟตั้งโต๊ะ @13-12-2026 13:19:03@
+lando {UL} [2] 1. {GEOG} ประเทศ, ดินแดน, 2. ภูมิภาค, 3. {POL} รัฐ, ประเทศ; landano ชาวประเทศ, ผู้อาศัย; landestro {POL} ผู้ปกครองประเทศ; landido //(malofte)// ชาวพื้นเมือง; landnomo {GEOG} ชื่อประเทศ; alilando/eksterlando [w] ต่างประเทศ; alilandano [w] ชาวต่างประเทศ = eksterlandano; alilandulo ชาวต่างชาติ; altlando {GEOG} ที่สูง; eksterlanda เกี่ยวกับต่างประเทศ; evolulando/evoluanta lando {POL} ประเทศกำลังพัฒนา; hejmlando บ้านเกิด, มาตุภูมิ; industrilando/industria lando {POL} ประเทศอุตสาหกรรม; internlando //(evitinde)// ดินแดนตอนใน; limlando แดนชายแดน; nenieslando {POL} ดินแดนไม่มีเจ้าของ; Novlando {GEOG} เกาะนิวฟันด์แลนด์; samlandano/kunlandano เพื่อนร่วมชาติ; sojlolando {EKON} ประเทศเศรษฐกิจเกิดใหม่; tutlanda/landvasta ทั่วประเทศ @13-12-2026 13:19:03@
+lango {UL} [5] 1. {ANA} ลิ้น, 2. ลิ้น (ในฐานะอวัยวะในการพูด), 3. //(f)// สิ่งที่คล้ายลิ้น; langa {ANA} {KUI} {FON} เกี่ยวกับลิ้น; langeto 1. ลิ้นเล็ก, 2. {KOMP} แท็บ (ในหน้าต่างโปรแกรม); sonorillango ลูกตุ้มกระดิ่ง; langtrinki //(tr)// เลียกิน (แบบสุนัข) @13-12-2026 13:19:03@
+lano [7] {TEKS} ขนสัตว์, ขนแกะ; lanero ปุยขนสัตว์; senlanigi //(tr)// ตัดขนแกะ @13-12-2026 13:19:03@
+lanterno {UL} [9] 1. {FER} ตะเกียง, โคม, 2. {ARKI} ช่องรับแสงบนหลังคาโดม; lanternisto คนจุดตะเกียงถนน; magia lanterno {KIN} เครื่องฉายภาพโบราณ; strata lanterno/stratolanterno {TRA} โคมไฟถนน; ŝtormlanterno ตะเกียงพายุ @13-12-2026 13:19:03@
+lapo [9] 1. {BOT} หญ้าเจ้าชู้, ต้นเบอร์ด็อก, 2. ผลที่ติดเสื้อผ้า (ของต้นนี้), 3. {TEKS} เทปตีนตุ๊กแก = lapfermilo @13-12-2026 13:19:03@
+lardo [9] {FIZL} มันหมู, เบคอน; lardi {KUI} //(tr)// สอดมันหมูในเนื้อ @13-12-2026 13:19:03@
+larĝa {UL} [4] 1. กว้าง, ใหญ่, 2. //(f)// กว้างขวาง, ครอบคลุม; larĝe อย่างกว้างขวาง, อย่างเหลือเฟือ; larĝo ความกว้าง; larĝeco 1. ความกว้าง, 2. //(arkaismo)// = larĝo; laŭlarĝa ตามขวาง; laŭlarĝe ตามขวาง; mallarĝa [w] แคบ, เล็ก @13-12-2026 13:19:03@
+larmo {UL} [7] น้ำตา; larmi [w] //(ntr)// น้ำตาไหล; larmigi ทำให้น้ำตาไหล; larmiga gaso แก๊สน้ำตา @13-12-2026 13:19:03@
+larvo [9] {ZOO} ตัวอ่อน, หนอน, ลูกน้ำ @13-12-2026 13:19:03@
+lasi {UL} [3] //(tr)// 1. ปล่อย, ทิ้ง, a) ทิ้งไว้, b) ปล่อยมือ, ละทิ้ง, c) มอบไว้ให้, 2. ปล่อยให้, ไม่ขัดขวาง, a) ไม่รบกวน, b) ปล่อยให้ผ่าน, c) ยอมให้เกิด, d) ปล่อยให้ทำตามใจ; laso การปล่อย; lasema ปล่อยปละละเลย; allasi //(tr)// 1. ปล่อยให้เข้ามา, 2. อนุญาต, ยอมให้; delasi //(tr)// ปล่อยลง, วางลง; ellasi [w] //(tr)// 1. ปล่อยออกมา, 2. ละไว้, เว้นไว้; enlasi //(tr)// ให้เข้า; forlasi [w] //(tr)// จาก, ไปจาก, ละทิ้ง; forlasebla ละได้, ไม่บังคับ; postlasi //(tr)// ทิ้งไว้เบื้องหลัง; preterlasi //(tr)// มองข้าม, ข้ามไป; relasi {TEK} //(tr)// ปล่อย (ปุ่ม คันโยก); sinallaso {PSI} การมอบตัวอย่างไว้วางใจ; tralasi //(tr)// ปล่อยให้ผ่าน; tralasema {TEK} ซึมผ่านได้; translasi ยกให้, โอนให้; flanklasi/flankelasi พักไว้ก่อน, ไม่สนใจไปก่อน; sangellaso {MED} การปล่อยเลือด (รักษาแบบโบราณ) @13-12-2026 13:19:03@
+lasta {UL} [2] 1. ครั้งสุดท้าย, ครั้งล่าสุด, 2. ลำดับสุดท้าย, 3. สุดท้าย (ไม่มีอีกแล้ว); lastaĵo สิ่งสุดท้าย, ส่วนที่เหลือ; antaŭlasta [w] ก่อนสุดท้าย @13-12-2026 13:19:03@
+Latino [x] {HIS} {LIN} ภาษาละติน; latina เกี่ยวกับภาษาละติน; latinidaj lingvoj/romidaj lingvoj {LIN} ภาษากลุ่มโรมานซ์ @13-12-2026 13:19:03@
+latitudo [9] 1. {GEOG} {AST} เส้นรุ้ง, ละติจูด, 2. {MAT} มุมละติจูด → longitudo; astronomia latitudo/geografia latitudo {GEOG} {AST} ละติจูดทางดาราศาสตร์; geodezia latitudo {AST} ละติจูดทางภูมิมาตร; tercentra latitudo {GEOG} ละติจูดจีโอเซนทริก; cirklo de latitudo {GEOG} เส้นขนาน @13-12-2026 13:19:03@
+latuno [9] {KEM} ทองเหลือง; latuna ทำจากทองเหลือง, เกี่ยวกับทองเหลือง @13-12-2026 13:19:03@
+laŭ {UL} [1] //(prep)// 1. ไปตาม, เลียบ, 2. ตาม (คำสั่ง กฎ), 3. ตามแต่, ขึ้นอยู่กับ, 4. ตามที่ (แหล่งข้อมูล), ที่กำหนดโดย; mallaŭ //(malofte)// ขัดกับ; laŭa สอดคล้อง, ที่ตาม; laŭi //(tr)// ทอดไปตาม, เลียบ; laŭigi //(tr)// ปรับให้สอดคล้อง; laŭ tio ĉu //(dependiga konjunkcio)// ขึ้นอยู่กับว่า; laŭ- //(pre)// 1. ไปตาม-, 2. ตาม- @13-12-2026 13:19:03@
+laŭbo [9] {HOR} ซุ้มไม้ในสวน, ซุ้มไม้เลื้อย @13-12-2026 13:19:03@
+laŭdi {UL} [7] //(tr)// สรรเสริญ, ชื่นชม; laŭdo คำสรรเสริญ, คำชม; laŭdinda [w] น่าสรรเสริญ, น่าชื่นชม; mallaŭdi //(tr)// ตำหนิ, ติเตียน; mallaŭdinda น่าตำหนิ @13-12-2026 13:19:03@
+laŭta {UL} [7] 1. {MUZ} ดัง (เสียง), 2. //(f)// เด่น, เน้นย้ำ; laŭte เสียงดัง, อย่างดัง; laŭteco ความดัง, ระดับเสียง; laŭtigi //(tr)// ทำให้ดังขึ้น, เพิ่มเสียง; laŭtigilo [w] ลำโพง; laŭtilo/laŭtparolilo {MUZ} ลำโพง, เครื่องขยายเสียง; mallaŭta 1. {MUZ} เบา, แผ่ว, 2. //(f)// ไม่โดดเด่น, สุภาพ; mallaŭtigi //(tr)// ลดเสียง, ทำให้เบาลง; mallaŭtiĝi //(ntr)// เบาลง @13-12-2026 13:19:03@
 lavango [x] หิมะถล่ม, หินถล่ม, ดินถล่ม @27-10-2024 13:37:08@
-lavi {UL} [4] //(tr)// ล้าง
-leciono {UL} [6] บทเรียน
-ledo [7] หนังสัตว์
-legi {UL} [2] //(tr)// อ่าน; legado [w] การอ่าน; legolibro [w] หนังสือฝึกหัดอ่าน
-legomo [6] ผัก
-leĝo {UL} [5] กฎหมาย, ข้อบังคับ → juro; kontraŭleĝa [w] ผิดกฎหมาย; laŭleĝa [w] ตามกฎหมาย
-lekcio [9] การบรรยาย, เลคเชอร์, ปาฐกถา → prelego
-leki [8] //(tr)// เลีย
+lavi {UL} [4] //(tr)// ล้าง, ซัก; lavo/lavado 1. การล้าง, การซัก, 2. //(f)// การเทศนา, การดุ; lavejo ห้องซักล้าง, ร้านซักรีด; lavilo 1. อุปกรณ์ซักล้าง, 2. ผงซักฟอก, น้ำยาล้าง; lavistino/lavisto คนซักผ้า; lavotaĵo ผ้าที่ต้องซัก; lavujo อ่างล้าง; lavumi {BELA} //(tr)// ระบายสีน้ำแบบเกลี่ยบาง; ĉirkaŭlavi //(tr)// (คลื่น) ซัดรอบ; ellavi 1. ล้างออก, 2. ล้างข้างใน; forlavi //(tr)// ล้างออก, ชะล้าง; cerbolavo/cerbolavado //(frazaĵo)// การล้างสมอง; monolavado {JUR} {EKON} การฟอกเงิน; vazlavisto คนล้างจาน @13-12-2026 13:19:03@
+leciono {UL} [6] 1. {PED} บทเรียน, a) สิ่งที่ครูสอน, b) การบ้าน, 2. //(f)// บทเรียน (จากประสบการณ์), 3. //(evitinde)// = lego; lecioni สอน, ให้บทเรียน @13-12-2026 13:19:03@
+ledo [7] หนังสัตว์ (ฟอกแล้ว), หนัง; grajnoledo หนังผิวขรุขระ, หนังชากรีน @13-12-2026 13:19:03@
+legi {UL} [2] //(tr)// 1. อ่าน, 2. //(f)// อ่าน (ความคิด ลาง), a) อ่านใจ, b) อ่านลาง, 3. {KOMP} อ่านข้อมูล, 4. {KOMP} แสดงข้อมูล (ให้คนอ่านได้); lego 1. {TEK} สิ่งที่อ่าน, ค่าที่อ่านได้, 2. การอ่านตีความ (ต้นฉบับ); legado [w] การอ่าน; legaĵo สิ่งที่ใช้อ่าน, บทอ่าน; legilo 1. {KOMP} เครื่องอ่าน, 2. {KOMP} โปรแกรมอ่าน; antaŭlegi //(tr)// อ่านให้ฟัง; tralegi //(tr)// อ่านตลอด; finlegi //(tr)// อ่านจบ; laŭtlegi //(tr)// อ่านออกเสียงดัง; provlegi {TIP} //(tr)// พิสูจน์อักษร; voĉlegi //(tr)// อ่านออกเสียง; legopova/legipova {TIP} อ่านออก; legopovo/legipovo การอ่านออก; nelegopova/nelegipova {TIP} อ่านไม่ออก; legolibro [w] หนังสือฝึกหัดอ่าน @13-12-2026 13:19:03@
+legomo [6] {KUI} ผัก @13-12-2026 13:19:03@
+leĝo {UL} [5] 1. {JUR} กฎหมาย, 2. ข้อบังคับ, กฎ, 3. {SCI} กฎ (ธรรมชาติ) → juro; leĝa 1. เกี่ยวกับกฎหมาย, 2. ถูกกฎหมาย; leĝaro {JUR} ประมวลกฎหมาย; leĝisto {JUR} นักกฎหมาย; leĝigi //(tr)// 1. ออกกฎหมายให้, 2. ทำให้ถูกกฎหมาย; kontraŭleĝa {JUR} [w] ผิดกฎหมาย; laŭleĝa {JUR} [w] ตามกฎหมาย; laŭleĝigi //(tr)// ทำให้ถูกกฎหมาย; leĝdona {POL} ทางนิติบัญญัติ; leĝoforta มีผลบังคับเท่ากฎหมาย; leĝoscienco {JUR} นิติศาสตร์; kepleraj leĝoj {AST} {MAT} กฎของเคปเลอร์; naturleĝo/natura leĝo {FIL} {SCI} กฎธรรมชาติ @13-12-2026 13:19:03@
+lekcio [9] {PED} การบรรยาย, เลคเชอร์, ปาฐกถา → prelego; lekcii //(ntr)// บรรยาย @13-12-2026 13:19:03@
+leki [8] //(tr)// 1. เลีย, 2. //(f)// แตะเบา ๆ ผ่านไป; ĉirkaŭleki //(tr)// เลียรอบ ๆ; forleki เลียออก @13-12-2026 13:19:03@
 lenso [x] เลนส์; zomlenso {FOT} เลนซ์ชนิดที่เปลี่ยนความยาวโฟกัสได้ @24-03-2024 14:10:57@
-leono {UL} [7] {ZOO} สิงโต
-leporo [7] {ZOO} กระต่ายป่า
-lerni {UL} [7] //(tr)// เรียน; lernanto [w] นักเรียน; ellerni [w] เรียนจนชำนาญ; lernejo [w] โรงเรียน
-lerta {UL} [5] ฉลาด, มีทักษะ → saĝa
-lesivo [9] ฝงซักฝอก, น้ำยาทำความสะอาด
-letero {UL} [3] จดหมาย
-leŭtenanto [9] ร้อยโท (ทหารบก)
-levi {UL} [2] //(tr)// ยก (บางอย่าง); leviĝi [w] ลุกขึ้น, ขึ้น; sunleviĝo [w] พระอาทิตย์ขึ้น
-li {UL} [1] เขา (ผู้ชาย); lia [w] ของเขา (ผู้ชาย)
-libera {UL} [2] อิสระ; liberulo [w] พวกเสรีนิยม; mallibera [w] ไม่มีอิสระ; malliberejo [w] คุก
-libro {UL} [3] หนังสือ; librejo [w] ร้านขายหนังสือ; libreto [w] หนังสือเล่มเล็ก; lernolibro [w] หนังสือเรียน
-licenco [9] การอนุญาตอย่างเป็นทางการ, ใบอนุญาต
-liceo [9] โรงเรียนมัธยมปลาย → gimnazio
-lifto [8] ลิฟต์
-ligi {UL} [4] //(tr)// ผูก; ligo [w] สหพันธ์; ligilo [w] ลิงก์
-ligno {UL} [4] ไม้
-likva [9] ของเหลว
-lilio [9] ดอกลิลลี่
-limako [9] {ZOO} ทาก → heliko
+leono {UL} [7] {ZOO} สิงโต; Leono 1. {AST} กลุ่มดาวสิงโต, ราศีสิงห์, 2. {NOM} ลีโอ (ชื่อผู้ชาย); Malgranda Leono {AST} กลุ่มดาวสิงโตเล็ก; leonfaŭko {BOT} ดอกลิ้นมังกร @13-12-2026 13:19:03@
+leporo [7] {ZOO} กระต่ายป่า; Leporo {AST} กลุ่มดาวกระต่าย; leporuloj {ZOO} อันดับกระต่าย @13-12-2026 13:19:03@
+lerni {UL} [7] //(tr)// 1. {PED} เรียน, 2. เรียนรู้ (จากประสบการณ์); lernaĵo สิ่งที่เรียน, เนื้อหาบทเรียน; lernanto [w] นักเรียน; lernantaĉo นักเรียนขี้เกียจ; lernebleco {PED} ความง่ายในการเรียนรู้; lernejo [w] 1. {PED} โรงเรียน, 2. //(f)// โรงเรียน (ชีวิต); lernejano นักเรียน (มัธยม); lernema ใฝ่เรียน; lernigi //(tr)// 1. {PED} สอน (สิ่งใด), 2. สอน (ใคร); lernilo สื่อการเรียน; ellerni [w] //(tr)// เรียนจนชำนาญ; finlerni //(tr)// เรียนจบ; mallerni //(tr)// 1. ลืม (สิ่งที่เคยเรียน), 2. เลิกนิสัยที่ไม่ดี; altlernejo {PED} สถาบันอุดมศึกษา; bazlernejo/bazgrada lernejo/elementa lernejo {PED} โรงเรียนประถม; loĝlernejo {PED} โรงเรียนประจำ; mezlernejo/mezgrada lernejo {PED} โรงเรียนมัธยม; memlernanto {PED} ผู้เรียนด้วยตนเอง; memlerninto {PED} ผู้ที่เรียนด้วยตนเองมา; memlernilo หนังสือเรียนด้วยตนเอง; samlernejano เพื่อนร่วมโรงเรียน; tutlerni //(tr)// เรียนอย่างทะลุปรุโปร่ง; lernoservo {PED} การฝึกงาน @13-12-2026 13:19:03@
+lerta {UL} [5] 1. คล่องแคล่ว, ว่องไว, 2. ฉลาด, มีทักษะ, 3. (ทำ) อย่างมีฝีมือ → saĝa; lertaĵo การแสดงฝีมือ, กลเม็ด; lerteco ความคล่องแคล่ว, ทักษะ; lertiĝi //(ntr)// ชำนาญขึ้น; lertulo ผู้เชี่ยวชาญ, ผู้มีฝีมือ; mallerta 1. งุ่มง่าม, 2. ไม่เฉลียวฉลาด, 3. ไม่ประณีต; manlerta มือไว, มือคล่อง @13-12-2026 13:19:03@
+lesivo [9] 1. น้ำยาซักฟอก, น้ำยาทำความสะอาด, 2. {KEM} น้ำด่าง; lesivi //(tr)// 1. ซักด้วยน้ำยา, 2. {KEM} {GEOL} {EKOL} ชะล้าง; vazlesivo น้ำยาล้างจาน @13-12-2026 13:19:03@
+letero {UL} [3] {POSX} จดหมาย; leteri เขียนจดหมายส่งถึง; leteristo บุรุษไปรษณีย์; frajtletero {EKON} ใบตราส่งสินค้า; informletero/novaĵletero {EKON} จดหมายข่าว; rekomendletero จดหมายแนะนำตัว; retletero {RET} อีเมล; publika letero/nefermita letero/malfermita letero {BELE} จดหมายเปิดผนึก; registrita letero {POSX} จดหมายลงทะเบียน @13-12-2026 13:19:03@
+leŭtenanto [9] {MIL} ร้อยโท (ทหารบก ทหารอากาศ); subleŭtenanto/vicleŭtenanto {MIL} ร้อยตรี; veselleŭtenanto {MIL} เรือเอก; vicsubleŭtenanto {MIL} พันจ่า @13-12-2026 13:19:03@
+levi {UL} [2] //(tr)// 1. ยก (บางอย่าง), ยกขึ้น, 2. ยกให้ตั้งขึ้น, 3. //(f)// ริเริ่ม, ยกขึ้นมา (ประเด็น), 4. //(f)// เพิ่ม, ยกระดับ, 5. //(f)// ยกฐานะ, ยกย่อง; levo การยก; leviĝi [w] 1. ลุกขึ้น, ขึ้น, 2. ยืนขึ้น, 3. เริ่มขึ้น, 4. เพิ่มขึ้น, 5. สูงขึ้น (จิตใจ ฐานะ), 6. ลุกขึ้นโจมตี, 7. ก่อกบฏ; leviĝo การลุกขึ้น, การขึ้น; levilo 1. คานงัด, 2. เครื่องยก, ปั้นจั่น; mallevi //(tr)// 1. ลดลง, ทำให้ต่ำลง, 2. ทำให้เบาลง, 3. ลดฐานะ, ดูหมิ่น; malleviĝi //(ntr)// 1. ลดต่ำลง, 2. อ่อนลง, 3. ตกต่ำ; malleviĝo การลดต่ำลง; relevi //(tr)// 1. ยกขึ้นอีก, 2. {BIB} {REL} ทำให้ฟื้นจากความตาย; releviĝi //(ntr)// 1. ลุกขึ้นอีก, 2. {BIB} {REL} ฟื้นจากความตาย; releviĝo การกลับคืนสภาพ, การฟื้นคืนชีพ; sunleviĝo {KAL} [w] พระอาทิตย์ขึ้น; popolleviĝo {POL} การลุกฮือของประชาชน; puŝlevo {SPO} วิดพื้น @13-12-2026 13:19:03@
+li {UL} [1] 1. เขา (ผู้ชาย), 2. เขา (บุคคลทั่วไปที่ไม่ระบุเพศ); lia [w] 1. ของเขา (ผู้ชาย), 2. ของเขา (บุคคลทั่วไป) @13-12-2026 13:19:03@
+libera {UL} [2] 1. อิสระ, เสรี, a) ไม่มีสิ่งกีดขวาง, b) {POL} {JUR} เป็นอิสระ, ไม่ขึ้นกับใคร, c) ไม่มีเงื่อนไข, d) ว่าง, e) ปราศจาก, พ้นจาก, 2. {MAT} อิสระเชิงเส้น; libere อย่างอิสระ; libero/libereco อิสรภาพ, เสรีภาพ; liberigi //(tr)// ปลดปล่อย; liberiĝi //(ntr)// เป็นอิสระ, หลุดพ้น; liberulo [w] พวกเสรีนิยม; forliberigi ปล่อยตัว, ให้ออก; mallibera [w] ไม่มีอิสระ; malliberejo [w] คุก; malliberigi //(tr)// จำคุก, กักขัง; malliberulo นักโทษ; parollibereco/esprimlibereco {POL} เสรีภาพในการแสดงความคิดเห็น @13-12-2026 13:19:03@
+libro {UL} [3] 1. {TIP} หนังสือ, 2. สมุด, 3. เล่ม, ภาค (ของวรรณกรรม); libra 1. เกี่ยวกับหนังสือ, 2. ตามตำรา (ไม่ใช่จากประสบการณ์จริง); librejo [w] 1. {ESP} ร้านขายหนังสือ, 2. //(arkaismo)// ห้องสมุด; libreto [w] 1. หนังสือเล่มเล็ก, 2. {MUZ} บทร้องอุปรากร, 3. {MUZ} เนื้อร้อง; librumi อ่านหนังสือเล่น, พลิกดูหนังสือ; abocolibro แบบเรียน ก ข ค; bildolibro {TIP} หนังสือภาพ; bitlibro/elektronika libro/e-libro {KOMP} หนังสืออิเล็กทรอนิกส์; blanka libro {POL} สมุดปกขาว; deponlibreto {EKON} สมุดบัญชีเงินฝาก; festlibro {TIP} หนังสือที่ระลึก; frazlibro หนังสือสนทนาสำหรับนักเดินทาง; gastlibro สมุดเยี่ยม; gvidlibro หนังสือนำเที่ยว, คู่มือ; jarlibro หนังสือรายปี; klaslibro {PED} สมุดคะแนนประจำชั้น; kontlibro/ĉeflibro {EKON} สมุดบัญชีแยกประเภท; Kvinlibro {BIB} เบญจบรรณ (หนังสือห้าเล่มของโมเสส); lernolibro/instrulibro {PED} [w] หนังสือเรียน; manlibro {TEK} {PED} คู่มือ; memorlibro {BELE} บันทึกความทรงจำ; meslibro {KAT} หนังสือมิสซา; notlibro สมุดบันทึก; preĝolibro {REL} หนังสือสวดมนต์; poŝlibro {TIP} หนังสือฉบับกระเป๋า; sonlibro {TIP} หนังสือเสียง; spezlibro {EKON} สมุดรายรับรายจ่าย; taglibro/tagolibro ไดอารี่, สมุดบันทึกประจำวัน; telefonlibro {TEL} สมุดโทรศัพท์; Unua Libro {ESP} หนังสือเล่มแรก (เปิดตัวเอสเปรันโต 1887); Dua Libro {ESP} หนังสือเล่มที่สอง (1888); librotenado {EKON} การทำบัญชี; librotenisto/librotenanto {EKON} พนักงานบัญชี; librovendejo ร้านขายหนังสือ @13-12-2026 13:19:03@
+licenco [9] 1. {BELE} ข้อยกเว้นทางฉันทลักษณ์, 2. {POL} การอนุญาตอย่างเป็นทางการ, ใบอนุญาต @13-12-2026 13:19:03@
+liceo [9] {PED} โรงเรียนมัธยมปลาย → gimnazio; liceano {PED} นักเรียนมัธยมปลาย @13-12-2026 13:19:03@
+lifto [8] 1. {ARKI} ลิฟต์, 2. {SPO} กระเช้า, ลิฟต์สกี; lifti ขึ้นลงลิฟต์; ŝiplifto {MAR} ลิฟต์ยกเรือ; ŝtuparlifto ลิฟต์ขึ้นบันได @13-12-2026 13:19:03@
+ligi {UL} [4] //(tr)// 1. ผูก, มัด, 2. //(f)// ผูกมัด (ด้วยพันธะ), 3. //(f)// เชื่อมโยง, a) เชื่อมโยง (เหตุผล ลำดับ), b) ผูกพัน (บุคคล), c) เชื่อมต่อ (สถานที่); ligo [w] 1. ความเชื่อมโยง, ความผูกพัน, 2. สหพันธ์, สมาคม, 3. {KEM} {FIZ} พันธะเคมี; ligano สมาชิกสหพันธ์, พันธมิตร; ligiĝi //(ntr)// 1. {KEM} ยึดติด, จับกัน, 2. ผูกมัดตัวเอง, 3. เกี่ยวพัน; ligilo [w] 1. เชือก, สิ่งที่ใช้ผูก, 2. //(f)// เครื่องผูกมัด, สายสัมพันธ์, 3. {KOMP} ลิงก์, 4. {MAT} ตัวเชื่อมทางตรรกะ; lige kun //(prepoziciaĵo)// เกี่ยวกับ, เนื่องใน; alligi //(tr)// 1. ผูกติดกับ, 2. เชื่อมโยงกับ, 3. ผูกใจ; alligiĝi ผูกติด, ยึดติด; amligo ความสัมพันธ์เชิงชู้สาว; ĉirkaŭligi //(tr)// พันรอบ; interligi เชื่อมเข้าด้วยกัน; interligo 1. ความเชื่อมโยงกัน, 2. {POL} พันธมิตร, สนธิสัญญา, 3. {BIB} พันธสัญญา; kunligi //(tr)// ผูกเข้าด้วยกัน; kunligo 1. การเชื่อมต่อ, 2. {MAT} การประกอบ (ฟังก์ชัน); kunligaĵo 1. มัด, ช่อ, 2. {MAT} ฟังก์ชันประกอบ, ความสัมพันธ์ประกอบ; kunligano พันธมิตร, สหาย; malligi/disligi //(tr)// แก้มัด; malligiĝi/disligiĝi //(ntr)// 1. หลุดจากพันธะ, 2. ตัดความสัมพันธ์; transligo {MUZ} เครื่องหมายโยงเสียง; korligo ความผูกพันทางใจ; korligita ผูกพันทางใจ; piedligi //(tr)// ผูกขา (สัตว์); ligverbo {LIN} {GRA} กริยาเชื่อม @13-12-2026 13:19:03@
+ligno {UL} [4] 1. ไม้, เนื้อไม้, 2. ท่อนไม้, 3. ฟืน (ที่สะสมไว้); ligna ทำด้วยไม้; lignaĵo งานไม้, สิ่งที่ทำจากไม้; lignaro กองฟืน; lignero เศษไม้, เสี้ยนไม้; lignaĵisto ช่างไม้; brulligno/bruloligno ฟืน; kernligno {BOT} {KON} แก่นไม้; konstruligno {KON} ไม้ก่อสร้าง @13-12-2026 13:19:03@
+likvo [9] {FIZ} ของเหลว; likva {FIZ} เป็นของเหลว; likvaĵo //(arkaismo)// = likvo; likvigi //(tr)// ทำให้เป็นของเหลว @13-12-2026 13:19:03@
+lilio [9] {BOT} ดอกลิลลี่; akvolilio {BOT} บัวสายดอกเหลือง; tagolilio/taglilio {BOT} ดอกเดย์ลิลลี่ @13-12-2026 13:19:03@
+limako [9] 1. หอยทาก (ทั่วไป), 2. {ZOO} ทาก → heliko; marlimakoj {ZOO} ทากทะเล; paskala limako {MAT} ลิมาซงของปาสกาล @13-12-2026 13:19:03@
 limo [5] เขต; limigi [w] จำกัด, ทำให้มีขอบเขต; senlima [w] ไร้พรมแดน; akvodislimo {GEOG} สันปันน้ำ @09-04-2024 20:19:17@
-limonado [x] น้ำมะนาว
-lingvo {UL} [3] {LIN} ภาษา; lingvisto [w] นักภาษาศาสตร์
+limonado [x] {KUI} น้ำมะนาว @13-12-2026 13:19:03@
+lingvo {UL} [3] 1. {LIN} ภาษา, 2. ภาษาเฉพาะกลุ่ม, ศัพท์เฉพาะ, 3. ภาษา (ทุกอย่างที่ใช้สื่อความคิด), 4. {MAT} {KOMP} ภาษาฟอร์มอล; lingva ทางภาษา; lingvaĵo 1. ลักษณะทางภาษา, สำนวน, 2. วิธีพูด, ภาษาที่ใช้; lingvano {LIN} ผู้พูดภาษา (นั้น); lingvemulo ผู้รักการเรียนภาษา; lingvisto/lingvosciencisto [w] นักภาษาศาสตร์; bonlingvismo {ESP} สำนักภาษาบริสุทธิ์ (ในเอสเปรันโต); cellingvo ภาษาเป้าหมาย; homlingvo/homa lingvo ภาษามนุษย์; faklingvo ภาษาเฉพาะทาง; fontolingvo 1. ภาษาต้นทาง (ในการแปล), 2. ภาษาต้นกำเนิด (คำยืม); gestolingvo/signolingvo {LIN} ภาษามือ; interlingvo 1. {LIN} ภาษากลาง, 2. = pontolingvo; marklingvo {KOMP} ภาษามาร์กอัป; maŝinlingvo {KOMP} ภาษาเครื่อง; mortinta lingvo {LIN} ภาษาตาย; planlingvo {LIN} ภาษาประดิษฐ์; plurlingveco/multlingveco 1. ความสามารถหลายภาษา, 2. {LIN} = plurlingvismo; plurlingvismo {LIN} การใช้หลายภาษา (ในสังคม); plurlingvulo {LIN} ผู้รู้หลายภาษา; pontolingvo {KOMP} ภาษาสะพาน (ในการแปล); pralingvo {LIN} ภาษาดั้งเดิม; programlingvo {KOMP} ภาษาโปรแกรม; tonlingvo {LIN} ภาษาที่มีวรรณยุกต์; translingvigi //(malofte)// แปล; unulingveco {LIN} 1. การรู้ภาษาเดียว, 2. การใช้ภาษาเดียว; unulingvismo {LIN} การใช้ภาษาเดียว (ในสังคม); unulingvulo {LIN} ผู้รู้ภาษาเดียว; lingvoscienco {LIN} {SCI} ภาษาศาสตร์; lingvoscienca ทางภาษาศาสตร์; planlingvoscienco {LIN} ภาษาประดิษฐ์ศึกษา; formala lingvo {MAT} {KOMP} ภาษาฟอร์มอล @13-12-2026 13:19:03@
 linio [4] เส้น, สาย, {TIP} บรรทัด @07-07-2024 19:03:23@
-lino [9] ปอ, ป่าน
-lipo {UL} [6] ริมฝีปาก
-listo [8] ลิสต์, รายการ; vortlisto [w] รายการคำศัพท์
-literaturo [8] วรรณกรรม
-litero {UL} [6] ตัวอักษร → alfabeto; literumi [w] สะกด; transliterumi [w] ถ่ายตัวอักษร, ทับศัพท์
-lito {UL} [3] เตียงนอน; ellitiĝi [w] ลุกจากเตียง; enlitiĝi [w] ไปนอนบนเตียง
-litro [7] ลิตร
-liveri [9] //(tr)// ขน, ขนส่ง
-logi [7] //(tr)// ล่อ, ดึงดูด; logo [w] สิ่งล่อใจ, สิ่งน่าดึงดูด; allogi [w] //(tr)// ล่อ, ดึงดูด
-logiko [9] ตรรกะ
-loĝi {UL} [2] //(ntr)// อาศัยอยู่; loĝejo [w] ที่อยู่อาศัย; transloĝiĝi [w] //(ntr)// ย้ายที่อยู่
-lojala [9] จงรักภัคดี, ซื่อสัตย์
-loko {UL} [2] สถานที่
-lokomotivo [9] หัวรถจักร, หัวรถไฟ
-Londono [x] กรุงลอนดอน
-longa {UL} [2] ยาว; mallonga [w] สั้น
-loto [9] ฉลาก, การจับฉลาก; loti [w] //(tr)// จับฉลาก
-lotuso [9] ดอกบัว
-lubriki [9] //(tr)// ทำให้ลื่น, หล่อลื่น
-ludi {UL} [4] //(ntr)// เล่น; ludo [w] การละเล่น; ludema [w] ขี้เล่น; ludilo [w] ของเล่น; videoludo [w] วิดีโอเกม
-lui [7] //(tr)// เช่า
-luko [9] หน้าต่างหรือประตูขนาดไม่ใหญ่ มักอยู่ที่เรือ ห้องใต้หลังคา
-lukso [7] หรูหรา
-lukti [9] //(tr)// สู้, ต่อสู้
-luli [9] //(tr)// กล่อม (ให้หลับ); lulilo [w] เปลไกวสำหรับเด็ก
-lumo {UL} [3] แสงไฟ; lumi [w] //(ntr)// ปล่อยแสง, เปล่งแสงออกมา
-lunĉi [x] //(tr)// อาหารกลางวันแบบด่วน
-lundo {UL} [5] วันจันทร์
-luno {UL} [5] ดวงจันทร์
-lupo [8] {ZOO} สุนัขป่า
+lino [9] 1. {BOT} ต้นแฟลกซ์, ปอ, ป่าน, 2. เส้นใยลินิน; linoleo น้ำมันลินสีด; linolea tolo/linoleumo {TEKS} เสื่อน้ำมัน (ลิโนเลียม) @13-12-2026 13:19:03@
+lipo {UL} [6] 1. {ANA} ริมฝีปาก, 2. //(f)// ปาก (ในฐานะที่ใช้พูด); lipa 1. {FON} เกี่ยวกับริมฝีปาก, 2. //(f)// แค่ปาก, ไม่จริงใจ; lipsono {FON} เสียงริมฝีปาก; lipa konsonanto {FON} พยัญชนะริมฝีปาก; lip-lipa konsonanto {FON} พยัญชนะริมฝีปากทั้งสอง; lip-denta konsonanto {FON} พยัญชนะริมฝีปากกับฟัน; lipa vokalo {FON} สระห่อปาก; leporlipo {MED} ปากแหว่ง; dika lipo //(f)// 1. การคุยโว, 2. การทำปากยื่น (งอน) @13-12-2026 13:19:03@
+listo [8] 1. ลิสต์, รายการ, 2. {KOMP} ลิสต์ (โครงสร้างข้อมูล); listano ผู้มีชื่อในรายการ; listero รายการย่อย, ข้อในรายการ; listigi //(tr)// ทำรายการ; enlistigi //(tr)// ใส่ในรายการ; atendolisto รายชื่อผู้รอ; dissendolisto {KOMP} รายชื่ออีเมลกลุ่ม (เมลลิงลิสต์); ligillisto {KOMP} ลิงก์ลิสต์; nigra listo บัญชีดำ; vortlisto [w] รายการคำศัพท์ @13-12-2026 13:19:03@
+literaturo [8] วรรณกรรม; literaturisto นักวรรณกรรม, นักเขียน; bela literaturo {BELE} //(arkaismo)// วรรณคดี = beletro; griza literaturo {TIP} //(frazaĵo)// เอกสารที่ไม่ได้ตีพิมพ์เชิงพาณิชย์; literaturscienco {SCI} วรรณคดีศึกษา @13-12-2026 13:19:03@
+litero {UL} [6] 1. {TIP} ตัวอักษร, a) ตัวอักษร (ในตัวอักษรของภาษา), b) ตัวเขียน (หน่วยเขียน), 2. //(f)// ตัวบท, ถ้อยคำตามตัวอักษร → alfabeto; literumi [w] //(tr)// สะกด, a) สะกดทีละตัว, b) เขียนสะกด; literumado การสะกด, อักขรวิธี; literumo 1. การสะกด, 2. รูปสะกด; literumilo {KOMP} {TIP} โปรแกรมตรวจคำสะกด; ĉiuliteraĵo {TIP} ประโยคที่มีตัวอักษรครบทุกตัว (แพนแกรม); duliteraĵo {TIP} ทวิอักษร; granda litero/ĉeflitero {TIP} ตัวพิมพ์ใหญ่; kvarliteraĵo {TIP} จตุรอักษร; laŭlitera //(f)// ตามตัวอักษร, ตรงตัว; malgranda litero/etlitero {TIP} ตัวพิมพ์เล็ก; preslitero {TIP} 1. ตัวพิมพ์, 2. //(evitinde)// = prestipo; plurliteraĵo {TIP} พหุอักษร; transliteri/transliterigi/transliterumi [w] //(tr)// ถ่ายตัวอักษร, ทับศัพท์; triliteraĵo {TIP} ไตรอักษร @13-12-2026 13:19:03@
+lito {UL} [3] เตียงนอน; litaĵo เครื่องนอน; ellitiĝi [w] //(ntr)// ลุกจากเตียง; enlitiĝi [w] //(ntr)// ไปนอนบนเตียง, เข้านอน; briklito เตียงอิฐ (แบบจีนเหนือ); pendlito เปล; tabullito เตียงไม้กระดาน; litkadro โครงเตียง; mortolito เตียงที่สิ้นใจ, วาระสุดท้าย @13-12-2026 13:19:03@
+litro [7] ลิตร (l); litrujo ภาชนะความจุหนึ่งลิตร @13-12-2026 13:19:03@
+liveri [9] //(tr)// 1. {EKON} ส่งมอบ, ขน, ขนส่ง, 2. จัดหาให้; liveranto {EKON} ผู้ส่งมอบสินค้า, ซัพพลายเออร์ @13-12-2026 13:19:03@
+logi [7] //(tr)// 1. ล่อ, 2. ดึงดูด; logo [w] สิ่งล่อใจ, สิ่งน่าดึงดูด, การล่อ; logaĵo/logilo เหยื่อล่อ, สิ่งดึงดูด; alloga น่าดึงดูด; allogi [w] //(tr)// ล่อ, ดึงดูด; delogi/forlogi //(tr)// ล่อลวง, ชักจูงให้หลง; deloga ยั่วยวน; ellogi //(tr)// ล่อออกมา; enlogi //(tr)// ล่อเข้ามา; mallogi //(tr)// ทำให้รังเกียจ; seksalloga เซ็กซี่; tromplogi ล่อลวง @13-12-2026 13:19:03@
+logiko [9] 1. {FIL} ตรรกศาสตร์, 2. ตรรกะ, ความสมเหตุสมผล; logika มีตรรกะ, สมเหตุสมผล; logikeco ความสมเหตุสมผล; logikisto นักตรรกศาสตร์; matematika logiko {MAT} ตรรกศาสตร์เชิงคณิตศาสตร์; formala logiko 1. {FIL} {MAT} ตรรกศาสตร์รูปนัย, 2. {MAT} = simbola logiko; simbola logiko {MAT} ตรรกศาสตร์สัญลักษณ์; laŭvera logiko {FIL} ตรรกศาสตร์ดั้งเดิม; svaga logiko {FIL} {MAT} ตรรกศาสตร์คลุมเครือ (ฟัซซี); neta logiko {FIL} ตรรกศาสตร์สองค่า @13-12-2026 13:19:03@
+loĝi {UL} [2] //(x)// 1. อาศัยอยู่, 2. พักอาศัย (ชั่วคราว); loĝanto ผู้อยู่อาศัย; loĝantaro {POL} ประชากร; loĝebla อยู่อาศัยได้; loĝejo [w] ที่อยู่อาศัย; loĝigi //(tr)// ให้ที่พัก; amasloĝejo {ARKI} ที่พักรวม, a) {ESP} ห้องนอนรวม (ในงานประชุม); ekloĝi เข้าอยู่, ตั้งรกราก; enloĝiĝi ย้ายเข้า; kunloĝanto รูมเมต, ผู้อยู่ร่วม; pasloĝanto ผู้พักชั่วคราว; praloĝanto ชนพื้นเมืองดั้งเดิม; priloĝi //(tr)// อาศัยอยู่ใน; transloĝiĝi [w] //(ntr)// ย้ายที่อยู่ @13-12-2026 13:19:03@
+lojala [9] จงรักภักดี, ซื่อสัตย์; lojaleco ความจงรักภักดี; lojalismo {POL} ความภักดีต่อผู้มีอำนาจ; mallojala/nelojala ไม่ซื่อสัตย์, ทรยศ @13-12-2026 13:19:03@
+loko {UL} [2] 1. สถานที่, ที่, 2. ท้องถิ่น, บริเวณ, 3. //(f)// ตำแหน่ง, ฐานะ, 4. อันดับ (ในการแข่งขัน), 5. {MAT} {KOMP} ตำแหน่งอาร์กิวเมนต์; loka 1. เฉพาะที่, 2. ท้องถิ่น, 3. เฉพาะถิ่น, 4. เกี่ยวกับสถานที่; loki //(tr)// 1. วาง, 2. จัดวางในสถานการณ์, 3. จัดหาที่ให้; lokaĵo {KOMP} ค่าท้องถิ่น (โลแคล); lokaĵaro {KOMP} ชุดค่าท้องถิ่น (โลแคล); lokaro 1. กลุ่มสถานที่, 2. {MAT} //(arkaismo)// โลคัส, ทางเดินของจุด; lokumi 1. {EKON} จัดตำแหน่งงาน, ลงทุน, 2. ระบุตำแหน่ง; deloki ย้ายที่; delokigo 1. การย้ายที่, 2. {MAT} การเคลื่อนที่ (ไอโซเมตรีเชิงบวก); disloki //(tr)// กระจายไปวาง; duloka 1. มีสองที่นั่ง, 2. {MAT} {KOMP} มีสองอาร์กิวเมนต์; enlokigi วาง, ติดตั้ง; ĝustaloka 1. อยู่ถูกที่, 2. //(f)// เหมาะสม; havi lokon //(arkaismo)// //(frazaĵo)// เกิดขึ้น; hejmloko ถิ่นเกิด, บ้านเกิด; malĝustaloka 1. ผิดที่, 2. //(f)// ไม่เหมาะสม; malloka {KOMP} {MAT} ทั่วไป, ระดับโลก; misloka ผิดที่ผิดทาง; misloki วางผิดที่; surloke ณ ที่นั้น, ในพื้นที่; transloki //(tr)// ย้ายไปที่อื่น; translokiĝi ย้ายที่; sidloko {TRA} ที่นั่ง; unuloka {MAT} {KOMP} มีหนึ่งอาร์กิวเมนต์; loknombro {MAT} {KOMP} จำนวนอาร์กิวเมนต์ @13-12-2026 13:19:03@
+lokomotivo [9] {FER} หัวรถจักร, หัวรถไฟ @13-12-2026 13:19:03@
+Londono [x] {GEOG} กรุงลอนดอน; londona {EKON} แห่งลอนดอน @13-12-2026 13:19:03@
+longa {UL} [2] 1. ยาว, 2. นาน, 3. {FON} {POE} (พยางค์) ยาว; longe 1. เป็นเวลานาน, 2. นานมาแล้ว, 3. ตามยาว; longo 1. ความยาว, 2. {FIZ} ความยาว (ปริมาณพื้นฐาน); longeco 1. ความยาว, 2. = longo; antaŭlonge นานมาแล้ว; antaŭ ne longe/antaŭnelonge เมื่อไม่นานมานี้; delonga มีมานาน; delonge ตั้งนานแล้ว; laŭlonge ตามยาว; laŭlonge de/laŭlonge ...-n //(prepoziciaĵo)// ตามแนว, เลียบ; laŭlongi //(tr)// ทอดยาวตาม, ขนาบ; mallonga [w] 1. สั้น, 2. สั้น (เวลา), กระชับ, 3. {FON} {POE} (พยางค์) สั้น; mallongigi //(tr)// 1. ทำให้สั้นลง, 2. ย่นเวลา; mallongigo 1. การทำให้สั้นลง, 2. {GRA} คำย่อ; nelonge ชั่วครู่; postnelonge ไม่นานหลังจากนั้น; taglonge ตลอดวัน @13-12-2026 13:19:03@
+loti [9] //(x)// จับฉลาก; loto [w] 1. การจับฉลาก, 2. ส่วนที่ได้จากการจับฉลาก, 3. //(f)// โชคชะตา, 4. //(f)// สลาก, ฉลาก; lotado การจับฉลาก; lotaĵo ส่วนที่ได้จากการจับฉลาก; lotilo สลาก, ลูกเต๋า (สิ่งที่ใช้จับฉลาก); lotujo หีบจับฉลาก; lotumi //(tr)// แบ่งโดยการจับฉลาก; loteca สุ่ม, ตามโชค; lotmaŝino เครื่องจับฉลาก @13-12-2026 13:19:03@
+lotuso [9] 1. ดอกบัว, 2. {HIS} ต้นโลตัส (ในตำนาน ผลกินแล้วลืมบ้าน), 3. {BOT} หญ้าตีนนก (สกุล Lotus); lotusefiko ปรากฏการณ์ใบบัว @13-12-2026 13:19:03@
+lubriki [9] {TEK} //(tr)// ทำให้ลื่น, หล่อลื่น; lubriko การหล่อลื่น; lubrikaĵo สารหล่อลื่น; lubrikilo กาน้ำมันหล่อลื่น @13-12-2026 13:19:03@
+ludi {UL} [4] 1. {SPO} //(x)// เล่น, 2. แสดง, a) {MUZ} //(x)// เล่น (ดนตรี), b) {TEA} //(tr)// แสดง (ละคร), 3. //(tr)// เสแสร้ง, 4. //(tr)// เล่นพนัน; ludo [w] 1. การละเล่น, เกม, 2. วิธีเล่น, 3. ไพ่ในมือ; ludema [w] ขี้เล่น; ludilo {SPO} [w] ของเล่น; antaŭludi //(tr)// //(malofte)// แสดงต่อหน้าผู้ชม; antaŭludo //(malofte)// บทนำ; forludi เล่นจนหมด, ผลาญ; baskulludo 1. {SPO} ไม้กระดก, 2. {POL} การเล่นเกมสองหน้า; ĉampionludo การแข่งขันชิงแชมป์; finludo {SPO} รอบชิงชนะเลิศ; flugludilo {SPO} ว่าว; glitŝtonludo {SPO} เคิร์ลลิง; hazardludo/hazarda ludo {SPO} การพนันเสี่ยงโชค; ĵetludo {SPO} เกมขว้างปา; kartludi เล่นไพ่; paciencludo/paciencoludo 1. //(f)// งานที่ต้องอดทน, 2. {SPO} ไพ่โซลิแทร์; provludi {TEA} {MUZ} ซ้อม; rolludo {SPO} เกมสวมบทบาท; seksludi //(ntr)// เล่นทางเพศ; seksludilo ของเล่นทางเพศ; serioza ludo {SPO} เกมเพื่อการเรียนรู้; sportludo {SPO} กีฬาประเภทเกม; strategiludo/strategia ludo {SPO} เกมวางแผน; tabloludo/surtabla ludo {SPO} เกมกระดาน, บอร์ดเกม; tabulludo {SPO} เกมกระดาน; vetludi //(x)// พนัน, เดิมพัน; vetludo/monludo {SPO} การพนัน; videludo/videoludo {KIN} {SPO} [w] วิดีโอเกม; vortludo 1. {SPO} เกมทายคำ, 2. {LIN} การเล่นคำ @13-12-2026 13:19:03@
+lui [7] {EKON} //(tr)// เช่า; luigi {EKON} //(tr)// ให้เช่า; luprenanto/luanto {EKON} ผู้เช่า; ludonanto/luiganto {EKON} ผู้ให้เช่า; luprezo/lupago {EKON} ค่าเช่า; subluigi/vicluigi {EKON} //(tr)// ให้เช่าช่วง; sublui/viclui {EKON} //(tr)// เช่าช่วง @13-12-2026 13:19:03@
+luko [9] {ARKI} {SHI} หน้าต่างหรือประตูขนาดไม่ใหญ่ มักอยู่ที่เรือ ห้องใต้ดิน ห้องใต้หลังคา, ช่องแสง, ช่องหน้าต่างเรือ; kelluko หน้าต่างห้องใต้ดิน @13-12-2026 13:19:03@
+lukso [7] ความหรูหรา, ความฟุ่มเฟือย; luksa หรูหรา; senluksa/neluksa เรียบง่าย; malluksa ซอมซ่อ, สมถะ @13-12-2026 13:19:03@
+lukti [9] //(ntr)// 1. สู้, ต่อสู้, ปล้ำ, 2. //(f)// ต่อสู้ (กับอุปสรรค), ดิ้นรน; lukto 1. การต่อสู้, 2. {SPO} มวยปล้ำ; interlukti //(ntr)// ต่อสู้กัน; klasikstila lukto/grekromia lukto {SPO} มวยปล้ำกรีก-โรมัน @13-12-2026 13:19:03@
+luli [9] //(tr)// 1. กล่อม (ให้หลับ), ไกว, 2. แกว่งเบา ๆ, 3. //(f)// ทำให้สงบ; lulado การกล่อม; lulilo [w] 1. เปลไกวสำหรับเด็ก, 2. //(f)// แหล่งกำเนิด @13-12-2026 13:19:03@
+lumi {UL} [3] //(ntr)// 1. ปล่อยแสง, เปล่งแสงออกมา, ส่องแสง, 2. //(f)// (หน้าตา ดวงตา) เปล่งประกาย; lumo [w] 1. {FIZ} แสง, แสงไฟ, 2. ดวงไฟ, 3. //(f)// ความกระจ่าง, 4. {REL} แสงสว่าง (ความดี ความจริง พระเจ้า), 5. //(f)// ความหวัง, ความสุข, 6. //(f)// การมองเห็น; luma 1. ส่องแสง, 2. เกี่ยวกับแสง, 3. สว่าง, 4. //(f)// สดใส, 5. //(f)// เปล่งประกาย; lumaĵo วัตถุที่ส่องแสง, ดวงดาว; lumero แสงวาบ; lumigi 1. ให้แสงสว่าง, ส่องสว่าง, 2. //(f)// อธิบายให้กระจ่าง, 3. //(f)// ทำให้สดชื่น; lumigilo/lumilo {BIB} โคมไฟ, ดวงไฟ; lumingo ที่วางโคมไฟ; ĉirkaŭlumi //(tr)// ส่องสว่างรอบ ๆ; duonlumo 1. แสงสลัว, 2. {AUT} ไฟต่ำ (ไฟหน้ารถ); eklumigi 1. จุดไฟ, เปิดไฟ, 2. //(f)// ตาเป็นประกาย; enlumiĝo {REL} การตรัสรู้, การรู้แจ้ง; malluma 1. มืด, 2. //(f)// หม่นหมอง, สิ้นหวัง; mallumigi ทำให้มืด; mallumo 1. ความมืด, 2. //(f)// ความสิ้นหวัง; prilumi //(tr)// 1. ส่องแสงไปที่, 2. พิจารณา, อภิปราย; postlumo 1. แสงสนธยา, 2. {AUT} ไฟท้าย; tralumi ส่องทะลุ; bremsolumo/bremslumo {AUT} ไฟเบรก; ĝirlumo //(evitinde)// ไฟเลี้ยว; nebullumo {AUT} ไฟตัดหมอก; nordlumo {AST} {MET} แสงเหนือ; parklumo/parkadlumoj {AUT} ไฟจอด; plenlumo 1. แสงสว่างจ้า, 2. {AUT} ไฟสูง; vaglumo/erarlumo ผีกระสือ, แสงไฟผีในหนองน้ำ; polusa lumo {AST} {MET} แสงออโรรา; lumtago {AST} วันแสง; lumhoro {AST} ชั่วโมงแสง; lumminuto {AST} นาทีแสง; lumsekundo {AST} วินาทีแสง @13-12-2026 13:19:03@
+lunĉo [x] {KUI} อาหารกลางวันแบบด่วน, อาหารว่างมื้อกลางวัน; lunĉi กินอาหารกลางวันแบบด่วน @13-12-2026 13:19:03@
+lundo {UL} [5] {KAL} วันจันทร์ @13-12-2026 13:19:03@
+luno {UL} [5] 1. {AST} ดวงจันทร์, 2. {AST} ดาวบริวาร; luna เกี่ยวกับดวงจันทร์; duonluno พระจันทร์ครึ่งดวง; kreska luno/kreskanta luno {AST} {KAL} ข้างขึ้น; malkreska luno/malkreskanta luno {AST} {KAL} ข้างแรม; mielluno //(frazaĵo)// ฮันนีมูน; novluno/nova luno/malplena luno {AST} เดือนดับ; plenluno/plena luno {AST} {KAL} เดือนเพ็ญ; lundaŭro/lunperiodo {KAL} รอบเดือนจันทรคติ @13-12-2026 13:19:03@
+lupo [8] {ZOO} สุนัขป่า, หมาป่า; Lupo {AST} กลุ่มดาวหมาป่า; virlupo 1. {ZOO} //(malofte)// หมาป่าตัวผู้, 2. = lupfantomo; lupino {ZOO} หมาป่าตัวเมีย; lupfantomo มนุษย์หมาป่า; tasmania lupo {ZOO} เสือแทสเมเนีย; lupido 1. {ZOO} ลูกหมาป่า, 2. {SPO} ลูกเสือสำรอง @13-12-2026 13:19:03@
 <!-- M -->
 maĉi {UL} [8] //(tr)// เคี้ยว, 1. เคี้ยว, 2. โต้เถียงมากเกินไป, หมกหมุ่นมากเกินไป; maĉ //(sonimito)// เสียงเคี้ยว; remaĉi //(tr)// 1. เคี้ยวซ้ำอีก, 2. สำรอกอาหารออกมาเคี้ยวอีกครั้ง (พวกวัว, อูฐ), 3. //(f)// โต้เถียงอีกครั้ง; remaĉuloj {ZOO} สัตว์เคี้ยวเอื้อง; krakmaĉi กัดบางอย่างแล้วเกิดเสียงกรอบ @12-10-2025 19:17:44@
 magazeno {UL} [7] ห้างสรรพสินค้า
@@ -1633,67 +1631,67 @@ muzeo [9] พิพิธภัณฑ์
 muziko [5] ดนตรี; muzikilo [w] เครื่องดนตรี; muzikisto [w] นักดนตรี
 <!-- N -->
 -n {UL} [0] //(fin)// ตัวลงท้ายใช้แสดงกรรมตรง, แสดงการเคลื่อนที่เข้าไป, แทน je, แทน al
-nacio [2] ชาติ; nacieco [w] สัญชาติ; sennacieca [w] ไร้สัญชาติ; internacia [w] ระหว่างประเทศ
-nadlo [8] เข็มชี้, เข็มหน้าปัด
-naĝi {UL} [6] //(ntr)// ว่ายน้ำ; naĝejo [w] สระว่ายน้ำ; naĝilo {ZOO} ครีบ
-naiva [8] ซื่อ, ไม่รู้ประสา
-najbaro {UL} [6] เพื่อนบ้าน
-najlo [7] ตะปู
-najtingalo [9] {ZOO} นกไนติงเกล
-naski {UL} [3] //(tr)// ให้กำเนิด; naskiĝi [w] //(ntr)// เกิด, กำเนิด
-naturo [4] ธรรมชาติ
-naŭ {UL} [1] เก้า; naŭa [w] ลำดับที่เก้า
-naŭzi [8] //(tr)// ทำให้...อยากอาเจียน
-nazo {UL} [4] จมูก
-ne {UL} [1] ไม่, ไม่ใช่ → nek
-nebulo {UL} [7] หมอก
-necesa {UL} [3] จำเป็น → bezoni; necesejo [w] ห้องน้ำ
-neglekti [9] //(tr)// พิเฉย, ละเลย
-neĝo {UL} [4] หิมะ; neĝi [w] //(ntr)// หิมะตก
-nek… nek {UL} [1] //(kon)// ไม่... และไม่
-nenia {UL} [1] //(adj)// ไม่มีชนิดใดเลย
-nenial {UL} [9] //(adv)// ไม่มีสักเหตุผล
-neniam {UL} [1] //(adv)// ไม่เคย
-nenie {UL} [1] //(adv)// ไม่มีที่ไหนเลย, ไม่มีสักที่
-neniel {UL} [9] //(adv)// ไม่มีสักวิธีเลย
-nenies {UL} [8] //(pro)// ไม่เป็นของใครเลย
-nenio {UL} [1] //(pro)// ไม่มีสิ่งใด
-neniom {UL} [8] ไม่มีเลยสักจำนวน
-neniu {UL} [1] //(pro)// ไม่มีใครเลย, ไม่มีสิ่งใดเลย, //(adj)// ไม่ใช่สัก...
-nepo {UL} [6] หลานชาย (ลูกชายของลูก); nepino [w] หลานสาว → nevo
-nepra/nepre [6] จริงแท้, แน่นอน
-nervo [8] เส้นประสาท
-nervoza [9] กระวนกระวาย, ประสาท
-nesto [7] รังนก
-neto [8] ต้นฉบับ ; malneto [w] แบบร่าง (หนังสือ, เอกสาร)
-neŭtrala [x] มีความเป็นกลาง, เป็นกลาง; neŭtraleco [w] ความเป็นกลาง
-nevo {UL} [6] หลานชาย (ลูกชายของพี่หรือน้อง) → nepo; nevino [w] หลานสาว
-ni {UL} [1] พวกเรา; nia [w] ของพวกเรา
-nigra {UL} [3] สีดำ; nigrulo [w] คนนิโกร
-nilono [9] ไนลอน
-nivelo [8] ระดับ
+nacio [2] {HIS} {POL} 1. ชาติ, ประชาชาติ (กลุ่มชนที่มีภาษา ประเพณี ประวัติศาสตร์ร่วมกัน), 2. {JUR} ประชาชาติในฐานะผู้ถืออำนาจอธิปไตย, 3. {POL} //(evitinde)// ประเทศ, รัฐ = regno; nacia 1. แห่งชาติ, เกี่ยวกับชาติ, 2. //(evitinde)// เกี่ยวกับรัฐ; naciaĵo ลักษณะเฉพาะของชาติ; naciano 1. คนในชาติ, 2. //(evitinde)// พลเมือง, 3. {BIB} คนต่างชาติ (ที่ไม่ใช่ยิว); nacianigi 1. ทำให้กลืนเข้ากับชาติ, 2. {JUR} {POL} แปลงสัญชาติ; nacieco [w] 1. ความเป็นชาติ, สัญชาติ, 2. {POL} //(malnova)// ชาติพันธุ์ = etno; naciismo/nacianismo 1. {POL} ชาตินิยม, 2. {LIN} สำนวนเฉพาะของภาษาหนึ่ง; naciisto/nacianisto {POL} นักชาตินิยม; alinaciano คนต่างชาติ; internacia [w] 1. นานาชาติ, ระหว่างชาติ, 2. ระหว่างประเทศ; internaciismo 1. {POL} สากลนิยม, 2. {JUR} ระบบที่มุ่งสร้างสันติภาพระหว่างชาติโดยรักษาภาษาและวัฒนธรรมของแต่ละชาติ, 3. {ESP} {LIN} คำสากล (คำที่มีรูปและความหมายคล้ายกันในหลายภาษา); samnaciano คนชาติเดียวกัน; sennaciismo {POL} ลัทธิไร้ชาติ; sennacieca [w] ไร้สัญชาติ; transnacia ข้ามชาติ; tutnacia ทั่วทั้งชาติ, ทั่วประเทศ; Ligo de Nacioj {HIS} {POL} สันนิบาตชาติ; Unuiĝintaj Nacioj {POL} สหประชาชาติ @13-12-2026 12:27:58@
+nadlo [8] {TEK} เข็มชี้, เข็มหน้าปัด, เข็มวัด @13-12-2026 12:27:58@
+naĝi {UL} [6] //(ntr)// 1. a) ว่ายน้ำ, b) ลอยน้ำ, ลอยไปตามน้ำ, c) ลอยไปในของเหลวหรือก๊าซ, 2. //(f)// (ความคิด ความรู้สึก) ล่องลอย, 3. //(f)// จมอยู่ในสิ่งที่มีมากมาย; naĝejo {SPO} [w] สระว่ายน้ำ; naĝilo 1. {ZOO} ครีบ, 2. {SPO} ตีนกบ; ĉirkaŭnaĝi //(tr)// ว่ายรอบ; elnaĝi ว่ายโผล่ขึ้นมา; subnaĝi 1. ว่ายลอดใต้, 2. ดำน้ำ @13-12-2026 12:27:58@
+naiva [8] ซื่อ, ไม่รู้ประสา, ไร้เดียงสา, หลงเชื่อง่าย; naive อย่างซื่อ ๆ; naivi ทำตัวไร้เดียงสา; naiveco ความไร้เดียงสา, ความซื่อ; naivega ซื่อบื้อ, หลงเชื่อง่ายเกินไป; naivulo คนซื่อ, คนหลงเชื่อง่าย; naivismo {BELA} ศิลปะแบบนาอีฟ @13-12-2026 12:27:58@
+najbaro {UL} [6] 1. a) เพื่อนบ้าน, b) ประเทศเพื่อนบ้าน, ชนชาติข้างเคียง, 2. คนที่ยืนหรือนั่งอยู่ข้าง ๆ; najbara 1. เกี่ยวกับเพื่อนบ้าน, 2. ใกล้เคียง, ติดกัน, 3. {MAT} a) (สมาชิกของเซตอันดับ) ติดกัน, b) (จุดยอดหรือเส้นเชื่อมในกราฟ) ประชิดกัน; najbare de/najbare kun ใกล้ ๆ, ติดกับ; najbaraĵo ละแวกบ้าน, บริเวณใกล้เคียง @13-12-2026 12:27:58@
+najlo [7] ตะปู; najli //(tr)// ตอกตะปู; alnajli 1. ตอกตะปูติด, 2. //(f)// ตรึงให้อยู่กับที่; lignonajlo หมุดไม้, เดือยไม้ @13-12-2026 12:27:58@
+najtingalo [9] {ZOO} นกไนติงเกล (สกุล Luscinia) @13-12-2026 12:27:58@
+naski {UL} [3] //(tr)// 1. คลอด, ให้กำเนิด, 2. //(f)// ก่อให้เกิด, 3. {MAT} ก่อกำเนิด (เซต); nasko การคลอด, การเกิด; naskantino หญิงที่กำลังคลอด; naskanto {MAT} ตัวก่อกำเนิด; naskema มีลูกดก; naskigi 1. (เพศผู้) ทำให้มีลูก, เป็นพ่อของ, 2. //(f)// ก่อให้เกิด; naskiĝi [w] //(ntr)// 1. เกิด, กำเนิด, 2. //(f)// เกิดขึ้น; naskito ลูก, บุตร; naskitaro {GEN} ลูกหลาน; denaska/kunnaskita 1. แต่กำเนิด, 2. ที่ได้มาตั้งแต่เด็ก (เช่น ภาษาแม่); denaskulo ผู้ที่มีหรือรู้สิ่งใดมาแต่กำเนิด, a) {ESP} ผู้พูดเอสเปรันโตเป็นภาษาแม่; dunaskito {GEN} ลูกแฝด = ĝemelo; trinaskito แฝดสาม; plurnaskito ลูกแฝด (หลายคน); unuenaskito/unuanaskito {GEN} ลูกคนแรก; duenaskito/duanaskito {GEN} ลูกคนที่สอง; frunaskito {MED} ทารกคลอดก่อนกำหนด; misnaski แท้ง, คลอดทารกที่ตายหรือพิการ; mortnaskita คลอดออกมาตายแล้ว; malvive naskita 1. {MED} คลอดออกมาตายแล้ว, 2. //(f)// (โครงการ) ล้มเหลวตั้งแต่เริ่ม; novnaskito ทารกแรกเกิด; peknaskito ลูกนอกสมรส; solenaskito {BIB} บุตรคนเดียว; Renaskiĝo {HIS} ยุคฟื้นฟูศิลปวิทยา = Renesanco @13-12-2026 12:27:58@
+naturo [4] 1. ธรรมชาติ, 2. ธรรมชาติ, นิสัยโดยกำเนิด, แก่นแท้, a) {KRI} สภาวะ (ความเป็นมนุษย์และความเป็นพระเจ้าของพระเยซู); natura 1. {MAT} ตามธรรมชาติ, ทางธรรมชาติ, 2. เป็นธรรมชาติ, ไม่เสแสร้ง, 3. เป็นธรรมดา, แน่นอนอยู่แล้ว, 4. {MUZ} (โน้ต) เนเชอรัล; nature 1. ตามธรรมชาติ, 2. โดยธรรมชาติ, โดยกำเนิด, 3. อย่างเป็นธรรมชาติ, 4. แน่นอน, เป็นธรรมดา; naturaĵo 1. สิ่งมีชีวิต, วัตถุธรรมชาติ, 2. ผลผลิตจากธรรมชาติ; natureca เหมือนธรรมชาติ; natureco ความเป็นธรรมชาติ; naturisto 1. {SCI} นักธรรมชาติวิทยา, 2. ผู้นิยมเปลือยกาย; kontraŭnatura/eksternatura ผิดธรรมชาติ; malnatura 1. ประดิษฐ์, ไม่ใช่ของธรรมชาติ, 2. ไม่เป็นธรรมชาติ, เสแสร้ง; malnatureco ความไม่เป็นธรรมชาติ; nenatura 1. เหนือธรรมชาติ, ผิดปกติ, 2. มนุษย์สร้างขึ้น; samnatura มีธรรมชาติเดียวกัน, คล้ายกัน; supernatura เหนือธรรมชาติ @13-12-2026 12:27:58@
+naŭ {UL} [1] เก้า (9); naŭa [w] ลำดับที่เก้า, ที่เก้า; naŭe ประการที่เก้า @13-12-2026 12:27:58@
+naŭzi [8] //(x)// 1. ทำให้คลื่นไส้, ทำให้...อยากอาเจียน, 2. //(f)// ทำให้รังเกียจ, ทำให้เบื่อหน่าย; naŭza น่าคลื่นไส้, น่ารังเกียจ; naŭzo อาการคลื่นไส้, ความรังเกียจ @13-12-2026 12:27:58@
+nazo {UL} [4] 1. {ANA} จมูก, 2. //(f)// ส่วนหัวที่ยื่นออกมา (ของวัตถุ); naza 1. {ANA} เกี่ยวกับจมูก, 2. {FON} (เสียง) นาสิก; nazego จมูกสัตว์, ปากและจมูกสัตว์; nazumo {FOT} แว่นหนีบจมูก; mannazumo {FOT} แว่นมีด้ามถือ; altnaza //(frazaĵo)// หยิ่ง, จองหอง; kuspnaza จมูกเชิด, จมูกรั้น = stumpnaza //(evitinde)//; naz-alnaze ประจันหน้ากัน; nazsono {FON} เสียงนาสิก; naza konsonanto {FON} พยัญชนะนาสิก; naza vokalo {FON} สระนาสิก @13-12-2026 12:27:58@
+ne {UL} [1] 1. ไม่, 2. ไม่ใช่ (ปฏิเสธ คัดค้าน) → nek; nea 1. ปฏิเสธ, ไม่เห็นด้วย, 2. {GRA} (รูป) ปฏิเสธ; nei //(tr)// 1. ตอบว่าไม่, 2. ปฏิเสธ = negi; neo การปฏิเสธ, คำว่าไม่; neigi //(tr)// ปฏิเสธ = negi; neulo คนที่ชอบปฏิเสธ, a) ผู้คัดค้าน, ผู้ลงคะแนนไม่เห็นด้วย, b) คนที่ชอบค้านและวิจารณ์; fornei ไม่ยอมรับ, ปฏิเสธว่าไม่รู้จัก; kapnei //(ntr)// ส่ายหน้า; ne- อุปสรรคแสดงความปฏิเสธ (neebla, necerta …) @13-12-2026 12:27:58@
+nebulo {UL} [7] 1. {MET} หมอก, 2. สิ่งที่คล้ายหมอก บดบังการมองเห็น, 3. //(f)// ความคลุมเครือ, ความไม่แน่นอน; nebula 1. มีหมอก, 2. //(f)// คลุมเครือ; nebuli ปกคลุมด้วยหมอก; nebuleto หมอกบาง ๆ; nebuligi 1. ทำให้มัว, 2. //(f)// ทำให้สับสน; nebuliĝi //(f)// มัวลง, สับสน; fumnebulo {MET} หมอกควัน @13-12-2026 12:27:58@
+necesa {UL} [3] 1. จำเป็น, 2. {FIL} (ตามเหตุผล) จำเป็นต้องเป็นเช่นนั้น, หลีกเลี่ยงไม่ได้ → bezoni; necesi จำเป็น, ต้องการ; neceso 1. ความจำเป็น, 2. สิ่งที่สถานการณ์บังคับ; necesaĵo 1. สิ่งจำเป็น, 2. อุจจาระ, ปัสสาวะ; neceseco ความจำเป็น, ภาวะจำยอม; necesejo [w] ห้องน้ำ, ห้องส้วม; necesigi ทำให้จำเป็น, ต้องการ; necesujo 1. กล่องใส่ของใช้จำเป็น, 2. โถส้วม = necesseĝo; laŭnecese ตามความจำเป็น; nenecesa/sennecesa ไม่จำเป็น; malnecesa ไม่จำเป็นและอาจเป็นผลเสีย; necesseĝo/neceseja seĝo โถส้วม; vivnecesa จำเป็นต่อชีวิต; vivnecesaĵo สิ่งจำเป็นต่อการดำรงชีวิต @13-12-2026 12:27:58@
+neglekti [9] //(tr)// เพิกเฉย, ละเลย; neglekto การละเลย, ความประมาท; neglektema ชอบละเลย, สะเพร่า; neglektinda เล็กน้อยจนไม่ต้องสนใจ @13-12-2026 12:27:58@
+neĝo {UL} [4] {MET} หิมะ; neĝi [w] //(ntr)// หิมะตก; neĝero {MET} เกล็ดหิมะ; neĝulo 1. ตุ๊กตาหิมะ, 2. มนุษย์หิมะ = jetio; Neĝulino {PERS} สโนว์ไวต์; neĝblovo/neĝblovado {MET} พายุหิมะ; neĝbulo ก้อนหิมะ; eterna neĝo/ĉiama neĝo {GEOG} หิมะคงตัว (ไม่ละลายตลอดปี); pluvneĝo {MET} หิมะปนฝน @13-12-2026 12:27:58@
+nek {UL} [1] //(kon)// และไม่, ไม่...ด้วย; nek… nek ไม่... และไม่, ทั้ง...และ...ก็ไม่ @13-12-2026 12:27:58@
+nenia {UL} [1] //(adj)// ไม่มีชนิดใดเลย, ไม่มีลักษณะใดเลย @13-12-2026 12:27:58@
+nenial {UL} [9] //(adv)// ไม่มีสักเหตุผล, โดยไม่มีเหตุผล @13-12-2026 12:27:58@
+neniam {UL} [1] //(adv)// ไม่เคย, ไม่มีวัน @13-12-2026 12:27:58@
+nenie {UL} [1] //(adv)// ไม่มีที่ไหนเลย, ไม่มีสักที่; nenien ไม่ไปที่ใดเลย @13-12-2026 12:27:58@
+neniel {UL} [9] //(adv)// 1. ไม่มีสักวิธีเลย, 2. {GRA} ไม่เลย (คำปฏิเสธแบบเน้น) = ne @13-12-2026 12:27:58@
+nenies {UL} [8] //(pro)// ไม่เป็นของใครเลย @13-12-2026 12:27:58@
+nenio {UL} [1] //(pro)// ไม่มีสิ่งใด; nenio/neniaĵo 1. ความว่างเปล่า, 2. สิ่งไร้ค่า; nenieco ความว่างเปล่า, ความไร้สาระ; neniigi //(tr)// 1. ทำลายจนสิ้น, 2. ทำให้เป็นโมฆะ, ทำให้ไร้ผล @13-12-2026 12:27:58@
+neniom {UL} [8] ไม่มีเลยสักจำนวน; nenioma ไม่มีอยู่เลย @13-12-2026 12:27:58@
+neniu {UL} [1] //(pro)// 1. ไม่มีใครเลย, ไม่มีสิ่งใดเลย, 2. //(adj)// ไม่ใช่สัก... @13-12-2026 12:27:58@
+nepo {UL} [6] {GEN} หลานชาย (ลูกชายของลูก); nepino {GEN} [w] หลานสาว (ลูกสาวของลูก); genepoj หลาน ๆ (ทั้งชายและหญิง); genepo {GEN} //(malofte)// หลาน (ไม่ระบุเพศ); pranepo/postnepo {GEN} เหลนชาย; pranepino/postnepino {GEN} เหลนสาว → nevo @13-12-2026 12:27:58@
+nepra [6] จริงแท้, แน่นอน, จำเป็นอย่างยิ่ง, หลีกเลี่ยงไม่ได้; nepre อย่างแน่นอน, จำเป็นต้อง; nepri ต้อง, จำเป็น; nepro/nepreco ความจำเป็นอย่างยิ่ง; nepraĵo สิ่งที่หลีกเลี่ยงไม่ได้, สิ่งจำเป็น; neprigi ทำให้จำเป็นอย่างยิ่ง, บังคับ; malnepra ไม่จำเป็น, จะมีหรือไม่ก็ได้ @13-12-2026 12:27:58@
+nervo [8] {ANA} เส้นประสาท; nerva 1. เกี่ยวกับประสาท, 2. น่ารำคาญ, ทำให้เครียด, 3. {PSI} ประสาทเสีย, ใจร้อน; nervaro {ANA} ระบบประสาท; nervema/nerveca {PSI} ประสาทอ่อน, หงุดหงิดง่าย; nervemo/nerveco {PSI} ความกระวนกระวาย, ความเครียด; nervigi กวนประสาท, ทำให้หงุดหงิด; vidnervo/vidnervaro/optika nervo {ANA} เส้นประสาทตา @13-12-2026 12:27:58@
+nervoza [9] กระวนกระวาย, ประสาท, หงุดหงิด = nerva; nervozeco ความกระวนกระวาย; nervoziga ที่ทำให้กังวล, น่ารำคาญ; nervozigi //(tr)// ทำให้กระวนกระวาย, กวนประสาท @13-12-2026 12:27:58@
+nesto [7] 1. รังนก, รัง (ของนก แมลง ปลา), 2. //(f)// บ้าน, ที่พักพิง; nesti //(ntr)// ทำรัง; nestego รังสัตว์ขนาดใหญ่, ถ้ำ; nestiĝi 1. {ZOO} เข้ารัง, 2. //(f)// ตั้งรกราก, ฝังตัว; nestita {KOMP} //(evitinde)// ซ้อนใน = ingita; ennestigi ใส่ไว้ในรัง; ennestiĝi 1. เข้าไปอยู่ในรัง, 2. //(f)// ซุกตัวในที่ปลอดภัย @13-12-2026 12:27:58@
+neta [8] 1. ชัดเจน, เรียบร้อย, 2. สุทธิ (ไม่รวมภาชนะหรือส่วนเพิ่ม); neto ต้นฉบับ (ที่คัดลอกเรียบร้อยแล้ว); malneto [w] แบบร่าง (หนังสือ, เอกสาร); malneta 1. เป็นแบบร่าง, ยังไม่เสร็จ, 2. {EKON} รวม (น้ำหนักรวมภาชนะ, ราคารวมค่าใช้จ่าย) = bruta @13-12-2026 12:27:58@
+neŭtrala [x] มีความเป็นกลาง, เป็นกลาง, ไม่เข้าข้างฝ่ายใด = neŭtra; neŭtraleco [w] ความเป็นกลาง; neŭtraligi {POL} {MED} ทำให้เป็นกลาง, ทำให้หมดฤทธิ์; neŭtraligo 1. {POL} การทำให้เป็นกลาง, 2. {LIN} การกลายเป็นกลาง (การหายไปของความต่างระหว่างหน่วยเสียง); neŭtralismo 1. {POL} นโยบายความเป็นกลาง, 2. {ESP} แนวคิดความเป็นกลาง (ในขบวนการเอสเปรันโต) @13-12-2026 12:27:58@
+nevo {UL} [6] {GEN} หลานชาย (ลูกชายของพี่หรือน้อง) → nepo; nevino {GEN} [w] หลานสาว (ลูกสาวของพี่หรือน้อง); bonevo {GEN} สามีของหลานสาว, หลานชายของสามีหรือภรรยา; bonevino {GEN} ภรรยาของหลานชาย, หลานสาวของสามีหรือภรรยา @13-12-2026 12:27:58@
+ni {UL} [1] พวกเรา; nia [w] ของพวกเรา @13-12-2026 12:27:58@
+nigra {UL} [3] 1. สีดำ, 2. มืด, 3. //(f)// เศร้า, หม่นหมอง, มองโลกในแง่ร้าย, 4. //(f)// ชั่วร้าย, น่ารังเกียจ; nigro 1. สีดำ, 2. {SPO} ฝ่ายดำ (ในหมากรุก โกะ ฯลฯ); nigraĵo สิ่งที่เป็นสีดำ, ส่วนที่ดำ; nigrigi //(tr)// 1. ทำให้ดำ, 2. //(f)// ทำให้เศร้า, 3. //(f)// ใส่ร้าย; nigrulo [w] คนผิวดำ (เชื้อสายแอฟริกาใต้สะฮารา); nigrumi //(x)// ทำให้มืดสนิท; nigrumo {MIL} {ELE} การดับไฟทั้งหมด, ไฟดับ @13-12-2026 12:27:58@
+nilono [9] {TEKS} ไนลอน @13-12-2026 12:27:58@
+nivelo [8] 1. ระดับ, ระนาบแนวนอน, ความสูงของระนาบ, 2. //(f)// ระดับ (เทียบกับสิ่งอื่น); niveli //(tr)// 1. {GEOD} วัดระดับ, 2. ปรับให้ได้ระดับ, ปรับให้เรียบ; nivelilo เครื่องวัดระดับน้ำ (ลูกน้ำ); alniveligi //(tr)// ปรับให้ได้ระดับ; altnivela //(f)// ระดับสูง, คุณภาพสูง; samnivela 1. อยู่ระดับเดียวกัน, 2. //(f)// มีฐานะเท่ากัน; akvonivelo ระดับน้ำ; marnivelo/oceannivelo {GEOG} ระดับน้ำทะเล; vivnivelo {EKON} มาตรฐานการครองชีพ @13-12-2026 12:27:58@
 -nj- {UL} [9] //(suf)// พยางค์เติมท้ายแสดงรูปแบบของชื่อเล่นเพศหญิง:
-nobelo [x] ชนชั้นสูง
-nobla {UL} [8] มีศีลธรรม
-nodo [8] ปมเงื่อน, นอต (หน่วยความเร็วภาคพื้นดิน)
-nokto {UL} [4] กลางคืน; tranokti [w] //(ntr)// ค้างคืน; tranoktejo [w] ที่พักค้างคืน
-nombro {UL} [4] จำนวน; nombri [w] นับ (จำนวน)
-nomo {UL} [2] ชื่อ; nomi [w] //(tr)// ตั้งชื่อ; nomiĝi [w] //(ntr)// มีชื่อว่า; nomumi [w] //(tr)// เสนอชื่อ
-nordo [6] ทิศเหนือ
-normala [8] ปกติ → ordinara
-noto [6] บันทึกโน้ต; muziknoto [w] โน้ตดนตรี
-nova {UL} [2] ใหม่; denove [w] อีกครั้ง; novaĵo [w] ข่าว; novulo [w] คนมาใหม่, สมาชิกใหม่; malnova [w] เก่า
-Novembro [5] เดือนพฤศจิกายน
-nu {UL} [1] //(ekkrio)// ดีละ!, ถ้าอย่างนั้น!
-nubo {UL} [4] เมฆ; nuba [w] ครึ้มเมฆ
-nuda {UL} [7] เปลือย
-nuko [9] ต้นคอ, หลังคอ
-nukso {UL} [9] ถั่ว
-nul/nulo [4] จำนวนศูนย์
-numero [5] เลข (ที่บอกจำนวน) → cifero, numeralo
-nun {UL} [1] //(adv)// เดี๋ยวนี้, ตอนนี้
-nur {UL} [1] //(adv)// เท่านั้น, เพียงแต่
-nutri {UL} [7] //(tr)// ให้อาหาร, หล่อเลี้ยง
+nobelo [x] {POL} ขุนนาง, ชนชั้นสูง; nobela เกี่ยวกับขุนนาง, สูงศักดิ์; nobeleco ฐานะขุนนาง; nobelaro ชนชั้นขุนนาง = aristokratio @13-12-2026 12:27:58@
+nobla {UL} [8] 1. มีศีลธรรม, มีคุณธรรมสูง, 2. (ความคิด การกระทำ) สูงส่ง, ประเสริฐ, 3. มีคุณภาพดีเลิศ, 4. {KEM} //(f)// (ก๊าซ, โลหะ) มีปฏิกิริยาน้อย, เฉื่อย; noblaĵo การกระทำอันดีงาม; nobligi //(tr)// ทำให้สูงส่ง; noblulo คนดี, ผู้มีคุณธรรม; malnobla ต่ำช้า, น่าละอาย; malnoblaĵo การกระทำอันต่ำช้า; malnobligi //(tr)// ทำให้เสื่อมทราม; malnoblulo คนต่ำช้า, คนชั่ว @13-12-2026 12:27:58@
+nodo [8] 1. ปมเงื่อน, 2. //(f)// เรื่องยุ่งยาก, ปมปัญหา, 3. ปุ่ม, ตุ่มบวม, 4. ทางแยกใหญ่ = vojnodo, 5. จุดศูนย์กลาง, 6. {MAR} นอต (หน่วยความเร็ว 1 ไมล์ทะเลต่อชั่วโมง = 1.85 กม./ชม.); nodi //(tr)// 1. ผูกปม, 2. //(f)// ผูกโยง; malnodi //(tr)// 1. แก้ปม, 2. //(f)// คลี่คลาย; ennodiĝo {BELE} {TEA} จุดเริ่มต้นของปมเรื่อง; elnodiĝo 1. {BELE} {TEA} จุดคลี่คลายของเรื่อง, 2. //(f)// บทสรุป, ผลลัพธ์สุดท้าย; gordia nodo 1. {MIT} ปมกอร์เดียน, 2. //(frazaĵo)// ปัญหายุ่งยากที่แก้ได้ด้วยวิธีเด็ดขาดเท่านั้น; limfonodo {ANA} ต่อมน้ำเหลือง; vojnodo {TRA} ชุมทางถนน, ทางแยกต่างระดับ @13-12-2026 12:27:58@
+nokto {UL} [4] 1. {KAL} กลางคืน, 2. //(f)// ความมืด; nokte ในเวลากลางคืน; nokti 1. เป็นเวลากลางคืน, 2. //(arkaismo)// ค้างคืน = tranokti; noktiĝi ค่ำลง, เข้าสู่กลางคืน; tranokti/noktumi [w] //(ntr)// ค้างคืน; tranoktejo [w] ที่พักค้างคืน; lastnokte เมื่อคืนนี้; tagnokto/tagonokto {KAL} หนึ่งวัน (24 ชั่วโมง); noktmezo เที่ยงคืน; blankaj noktoj คืนสีขาว (คืนฤดูร้อนใกล้ขั้วโลกที่ฟ้าไม่มืด) @13-12-2026 12:27:58@
+nombro {UL} [4] 1. {MAT} จำนวน, 2. กลุ่มคนจำนวนหนึ่ง, 3. จำนวนที่ไม่แน่นอน, 4. {GRA} พจน์; nombra 1. เกี่ยวกับจำนวน, 2. //(evitinde)// มีจำนวน..., 3. //(evitinde)// จำนวนมาก; nombri [w] //(tr)// 1. นับ (จำนวน), 2. มีจำนวน...; nombrebla 1. นับได้, 2. {GRA} (คำนาม) นับได้, 3. {MAT} นับได้ = numerebla; nombrilo 1. {KOMP} ตัวนับ, 2. {TEK} มาตร, มิเตอร์; nombristo 1. ผู้นับ, 2. เจ้าหน้าที่สำมะโนประชากร; nombrono เศษส่วน; dunombro {GRA} ทวิพจน์; grandnombra/multnombra/multenombra มีจำนวนมาก, มากมาย; meznombro/mezonombro {MAT} ค่าเฉลี่ย; multnombri/multenombri //(ntr)// มีจำนวนมาก; multenombro/plurnombro {GRA} พหูพจน์; natura nombro {MAT} จำนวนนับ; nenombrebla 1. นับไม่ถ้วน = sennombra, 2. {GRA} (คำนาม) นับไม่ได้; sennombra //(f)// นับไม่ถ้วน; trinombro {GRA} ไตรพจน์; ununombro {GRA} เอกพจน์; ununombra {GRA} เป็นเอกพจน์; popolnombrado {POL} การสำมะโนประชากร; nombronomo {GRA} คำบอกจำนวน = numeralo; nombrosistemo {MAT} {KOMP} ระบบเลข @13-12-2026 12:27:58@
+nomo {UL} [2] 1. ชื่อ, คำเรียก, 2. {GEN} ชื่อเฉพาะ, 3. คำที่ใช้เป็นชื่อบุคคล, 4. ชื่อเสียง, 5. {LIN} นามคำ (คำนาม คุณศัพท์ และคำบอกจำนวน); nomi [w] //(tr)// 1. ตั้งชื่อ, 2. เรียกชื่อ, เรียกว่า; nome 1. ในนาม, 2. กล่าวคือ, ได้แก่, 3. อันที่จริง; nomiĝi [w] //(ntr)// มีชื่อว่า; nomado การตั้งชื่อ, การเรียกชื่อ; nomaro รายชื่อ, บัญชีชื่อ; nomumi {POL} [w] //(tr)// เสนอชื่อ, แต่งตั้ง; alnomo/kromnomo {GEN} ฉายา, ชื่อเพิ่มเติม; alinomo {KOMP} ชื่ออื่น, ชื่อแฝง; antaŭnomo {GEN} ชื่อต้น; baptonomo 1. {GEN} {HIS} {KRI} ชื่อที่ได้รับเมื่อรับศีลล้างบาป, 2. ชื่อต้น = antaŭnomo; familinomo/familia nomo {GEN} นามสกุล; fornomi //(tr)// ไม่ยอมรับ, ปฏิเสธ; misnomi เรียกชื่อผิด; laŭnoma 1. ตามชื่อ, 2. ในนาม; laŭnome 1. โดยระบุชื่อ, 2. ในนาม (ไม่ใช่ตามจริง); karesnomo {GEN} ชื่อเล่น (ชื่อเรียกด้วยความรัก); kaŝnomo นามแฝง; loknomo {GEOG} ชื่อสถานที่; moknomo {GEN} ฉายาล้อเลียน; plumnomo {BELE} นามปากกา; retnomo {RET} 1. ชื่อโดเมน, 2. ชื่อในโซเชียลมีเดีย; samnomulo ผู้มีชื่อเดียวกัน; uzantnomo ชื่อผู้ใช้; nome de/en la nomo de/je la nomo de ในนามของ; karakteriza nomo {LIN} ชื่อที่บ่งบอกลักษณะของตัวละคร; persona nomo {GEN} ชื่อตัว; bona nomo 1. ชื่อที่เหมาะสม, 2. //(frazaĵo)// ชื่อเสียงดี; honesta nomo //(frazaĵo)// ชื่อเสียงดี = bona nomo; komuna nomo 1. ชื่อรวม, 2. {GRA} สามานยนาม; propra nomo {GRA} วิสามานยนาม @13-12-2026 12:27:58@
+nordo [6] {GEOG} 1. ทิศเหนือ, 2. ภาคเหนือ (ของประเทศ); norde ทางทิศเหนือ; norda ทางเหนือ, ที่อยู่ทางเหนือ; norde de 1. ทางเหนือของ, 2. ในภาคเหนือของ; nordorienta ทางตะวันออกเฉียงเหนือ; nordoriento ทิศตะวันออกเฉียงเหนือ @13-12-2026 12:27:58@
+normala [8] 1. ปกติ, ธรรมดา → ordinara, 2. {MAT} //(evitinde)// a) ตั้งฉาก = orta, b) ไม่แปรเปลี่ยน = invarianta; normalo 1. สภาพปกติ, 2. {MAT} //(evitinde)// เส้นตั้งฉาก = ortanto; normalulo คนธรรมดา; normaligi //(tr)// ทำให้เป็นปกติ; normaliĝi //(ntr)// กลับเป็นปกติ; nenormala/malnormala ผิดปกติ; renormaligi //(tr)// ทำให้กลับเป็นปกติ; renormaliĝi //(ntr)// กลับคืนสู่ปกติ @13-12-2026 12:27:58@
+noti [6] //(tr)// 1. จดบันทึก, จดโน้ต, 2. //(f)// สังเกตและจดจำ; noto 1. บันทึกโน้ต, หมายเหตุ, 2. {MUZ} ตัวโน้ต, a) เสียงโน้ต, b) //(f)// ลักษณะ, น้ำเสียง, 3. {PED} คะแนน, เกรด; notoj {MUZ} โน้ตเพลง; muziknoto [w] โน้ตดนตรี; antaŭnoto คำนำ; postnoto ปัจฉิมลิขิต, บทส่งท้าย; prinoto {TIP} หมายเหตุอธิบาย; piednoto {TIP} เชิงอรรถ; piednoti //(x)// ใส่เชิงอรรถ; banknoto {EKON} //(evitinde)// ธนบัตร = monbileto; diplomatia noto {POL} บันทึกทางการทูต; kurznoto {EKON} อัตราแลกเปลี่ยนประจำวัน (ในตลาดหลักทรัพย์) @13-12-2026 12:27:58@
+nova {UL} [2] 1. ใหม่ (ไม่เคยมีหรือรู้จักมาก่อน), 2. ใหม่ (มาแทนของเดิม), 3. ใหม่, สด, ยังไม่ได้ใช้; novaĵo [w] 1. ข่าว, เหตุการณ์ล่าสุด, 2. ข่าวสาร, 3. สิ่งใหม่; novaĵisto นักข่าว; noveca ทันสมัย, แบบใหม่; novigi ปรับปรุงใหม่, ทำให้ทันสมัย; novismo 1. {LIN} คำใหม่ = neologismo, 2. {BELA} ลัทธิสมัยใหม่ (ในศิลปะ); novulo [w] คนมาใหม่, สมาชิกใหม่, มือใหม่; denove [w] 1. อีกครั้ง, 2. (ในคำถาม) อีกที (ถามสิ่งที่ลืมไป); ennovaĵo นวัตกรรม; malnova [w] 1. เก่า, เก่าแก่, 2. เดิม, ก่อน, 3. //(evitinde)// เก่า (ใช้มานาน, ชำรุด); malnovaĵo ของเก่า; malnoveca ล้าสมัย; renovigi //(tr)// ปรับปรุงใหม่, ซ่อมแซม; renoviĝi //(ntr)// กลับเป็นของใหม่; trompnovaĵo ข่าวปลอม; falsa novaĵo ข่าวเท็จ @13-12-2026 12:27:58@
+Novembro/novembro [5] {KAL} เดือนพฤศจิกายน; novembra ในเดือนพฤศจิกายน @13-12-2026 12:27:58@
+nu {UL} [1] //(ekkrio)// 1. ดีละ!, ถ้าอย่างนั้น!, เอาละ!, 2. //(kon)// ทีนี้, ดังนั้น (นำข้อเท็จจริงใหม่หรือข้ออ้างที่สองในตรรกบท) @13-12-2026 12:27:58@
+nubo {UL} [4] 1. {MET} เมฆ, 2. {KOMP} {RET} กลุ่มก้อนที่บดบังการมองเห็น, คลาวด์, 3. //(f)// สิ่งที่ทำให้หม่นหมอง กังวล; nuba [w] 1. {MET} ครึ้มเมฆ, มีเมฆมาก, 2. //(f)// คลุมเครือ, 3. //(f)// หม่นหมอง, ไม่สบายใจ; sennuba 1. {MET} ไม่มีเมฆ, ฟ้าโปร่ง, 2. //(f)// สงบ, ไม่มีอะไรกวนใจ @13-12-2026 12:27:58@
+nuda {UL} [7] 1. เปลือย, 2. //(f)// โล่ง, ไม่มีสิ่งปกคลุม, 3. //(f)// เรียบ ๆ, ไม่มีการตกแต่ง; nudigi //(tr)// 1. ทำให้เปลือย, 2. //(f)// เปิดเผย; nudiĝi //(ntr)// เปลือยกาย, ถอดเสื้อผ้า; nudismo ลัทธิเปลือยกาย; nudisto ผู้นิยมเปลือยกาย @13-12-2026 12:27:58@
+nuko [9] {ANA} 1. ต้นคอ, หลังคอ, 2. ท้ายทอย; malmolnuka/rigidnuka ดื้อรั้น, หัวแข็ง @13-12-2026 12:27:58@
+nukso {UL} [9] 1. {BOT} ผลเปลือกแข็ง, 2. {KUI} ถั่ว (เมล็ดที่กินได้ มีเปลือกแข็ง); brazila nukso {KUI} ถั่วบราซิล; brazilnuksarbo/brazila nuksarbo {BOT} ต้นถั่วบราซิล; vomnukso {BOT} เมล็ดแสลงใจ; vomnuksarbo {BOT} ต้นแสลงใจ @13-12-2026 12:27:58@
+nul [4] 1. ศูนย์ (0), จำนวนศูนย์, 2. ศูนย์ (ใช้อ่านตัวเลข 0); nulo 1. ตัวเลขศูนย์ (0), 2. //(f)// สิ่งไร้ค่า, คนไร้ความสามารถ, 3. {MAT} สมาชิกศูนย์ (เอกลักษณ์การบวก); nula 1. ที่หมายเลขศูนย์, 2. มีค่าเป็นศูนย์, 3. //(f)// ไร้ผล, ไร้ค่า, 4. {MAT} เป็นศูนย์; nuli 1. เป็นศูนย์, 2. {MAT} กลายเป็นศูนย์ = nuliĝi; nuligi 1. ยกเลิก, ทำให้เป็นโมฆะ, 2. {MAT} ทำให้เป็นศูนย์; nuliganto {MAT} ราก (ของฟังก์ชัน), ตัวทำลาย; nulejo {MAT} = nuliganto; nuliĝi 1. กลายเป็นโมฆะ, กลายเป็นศูนย์, 2. {MAT} มีค่าเป็นศูนย์; ekde nulo //(frazaĵo)// เริ่มจากศูนย์ @13-12-2026 12:27:58@
+numero [5] 1. เลข, หมายเลข (ที่บอกลำดับ), 2. สิ่งที่มีหมายเลขกำกับ (เช่น ฉบับของนิตยสาร) → cifero, numeralo; numeri //(tr)// ใส่หมายเลข; numerebla 1. ใส่หมายเลขได้, 2. {MAT} นับได้; provnumero ฉบับทดลอง (ของวารสาร); signonumero {KOMP} รหัสอักขระ @13-12-2026 12:27:58@
+nun {UL} [1] //(adv)// a) เดี๋ยวนี้, ตอนนี้, b) ปัจจุบัน, สมัยนี้, c) ทีนี้, ต่อจากนั้น; nuna ปัจจุบัน, ในขณะนี้; nune ตอนนี้ (เน้น); nunnune เดี๋ยวนี้เลย, ทันที; nunaĵo สิ่งที่เป็นอยู่ตอนนี้, ปัจจุบัน; de nun/denun ตั้งแต่นี้ไป; ĝisnuna ที่ผ่านมาจนถึงปัจจุบัน; nuntempe ทุกวันนี้, ในปัจจุบัน @13-12-2026 12:27:58@
+nur {UL} [1] //(adv)// 1. เท่านั้น, เพียงแต่, 2. ไม่อื่นใดนอกจาก, 3. เพิ่ง (ช้ากว่าที่คาด), 4. ไม่ช้ากว่า; nura เพียง, แค่, ล้วน ๆ; nurnura เพียงอย่างเดียวจริง ๆ; ununura หนึ่งเดียว, เพียงหนึ่งเดียว @13-12-2026 12:27:58@
+nutri {UL} [7] //(tr)// 1. ให้อาหาร, เลี้ยงดู, 2. //(f)// หล่อเลี้ยง (ความรู้สึก ความหวัง); nutro การให้อาหาร, โภชนาการ; nutra มีคุณค่าทางอาหาร; nutraĵo อาหาร; nutrejo {AGR} ที่ให้อาหาร (สัตว์); nutristino แม่นม, พี่เลี้ยงเด็ก; mamnutri //(tr)// ให้นมแม่; mamnutro/mamnutrado การให้นมแม่; mamnutristino แม่นม; misnutrado ภาวะทุพโภชนาการ; subnutrado ภาวะขาดอาหาร @13-12-2026 12:27:58@
 <!-- O -->
 -o {UL} [0] //(fin)// ตัวลงท้ายของคำนาม
 obei {UL} [6] //(x)// เชื่อฟัง, ปฏิบัติตาม (คำสั่ง, กฎ); obeado การเชื่อฟัง; obeema [w] ว่านอนสอนง่าย, เชื่อฟัง; obeigi //(tr)// ทำให้เชื่อฟัง, ปราบให้ยอม; malobei ไม่เชื่อฟัง, ฝ่าฝืน; malobeema [w] ดื้อ, ไม่เชื่อฟัง; obee al //(prepoziciaĵo)// ตาม, สอดคล้องกับ = laŭ @13-12-2026 12:11:20@
@@ -2037,129 +2035,129 @@ puso [9] หนอง; pusi [w] //(ntr)// หนองไหล
 puŝi {UL} [5] //(tr)// ผลัก, ดัน
 puto [7] บ่อน้ำบาดาล
 putri {UL} [8] //(tr)// เน่า
-<!-- R -->
-rabato [9] ส่วนลด
-rabi [8] //(tr)// ขโมย → ŝteli
-racio [9] ความมีเหตุผล, ความมีตรรกะ
-radiatoro [9] เครื่องนำความร้อน, หม้อน้ำรถยนต์
-radiko {UL} [7] ราก, รากศัพท์; elradikigi [w] ลบล้าง, ถอนรากถอนโคน?; enradikiĝi [w] ตั้งรกราก, ฝังราก?
-radio {UL} [5] รังสี, สถานีวิทยุ; radioaparato [w] เครื่องรับวิทยุ
-rado {UL} [6] ล้อรถ
-rafano [9] หัวไชเท้า
-rajdi [7] //(tr)// ขี่
-rajto [3] สิทธิ; rajti [w] //(tr)// มีสิทธิ
-rakonti {UL} [3] //(tr)// เล่า, บอก rakonto [w] เรื่องเล่า
-rampi {UL} [8] //(ntr)// เลื้อย; rampulo [w] สัตว์เลื้อยคลาน
-rando {UL} [6] ขอบ, ชาย, ริม (ตามความยาว)
-rango [8] ระดับ, ลำดับ
-rano [9] {ZOO} กบ
-rapida {UL} [6] เร็ว; rapideco [w] ความเร็ว; malrapida [w] ช้า
-raporti [8] //(x)// รายงาน; raporto [w] รายงาน; raportisto [w] ผู้รายงาน
-rasti [x] //(tr)// คราด; rastilo [w] คราด
-rato [8] {ZOO} หนูบ้าน → muso
-raŭka [9] เสียงแหบ
-raŭpo [9] {ZOO} หนอนผีเสื้อ
-ravi [8] //(tr)// ทำให้...ลุ่มหลง
-razi {UL} [7] //(tr)// โกน; razilo [w] มีดโกน
+<!-- R -->rabato [9] {EKON} ส่วนลด; rabati {EKON} //(tr)// ลดราคา @13-12-2026 13:49:41@
+rabi [8] //(tr)// 1. ปล้น, ชิง, ขโมย → ŝteli, 2. //(evitinde)// = prirabi; rabaĵo ของที่ปล้นมา; rabejo ซ่องโจร; rabisto โจร; disrabi //(tr)// 1. รุมปล้น, 2. ปล้นสะดม; forrabi //(tr)// ชิงตัวไป, ลักพา; prirabi //(tr)// ปล้น (ใคร); temporaba กินเวลามาก @13-12-2026 13:49:41@
+racio [9] ความมีเหตุผล, ความมีตรรกะ, สติปัญญา; racia 1. มีเหตุผล, 2. ตามหลักเหตุผล; racieco ความมีเหตุผล; raciigi 1. ทำให้มีเหตุผล, 2. ปรับปรุงให้มีประสิทธิภาพ; raciismo {FIL} เหตุผลนิยม; kontraŭracia ไร้เหตุผล; kontraŭraciismo {FIL} อเหตุผลนิยม @13-12-2026 13:49:41@
+radiatoro [9] เครื่องนำความร้อน, เครื่องทำความร้อน, หม้อน้ำรถยนต์ @13-12-2026 13:49:41@
+radiko {UL} [7] 1. {BOT} ราก, 2. โคน (ของอวัยวะ), 3. //(f)// รากฐาน, ต้นเหตุ, 4. {GRA} {ESP} รากศัพท์, 5. //(evitinde)// {GRA} = radikalo, 6. {MAT} a) รากของพหุนาม, b) รากของสมการ, คำตอบ, c) รากที่ n, d) ราก (ของกราฟ); radika 1. {LIN} เกี่ยวกับราก, 2. //(f)// ถึงราก, ถอนรากถอนโคน; radiki 1. //(ntr)// มีราก, 2. {MAT} //(tr)// = radikigi; radikigi {MAT} หาราก, ถอดราก; radikaro 1. {BOT} ระบบราก, 2. {LIN} ชุดรากศัพท์; radikilo/radiksigno {MAT} เครื่องหมายราก; elradiki //(evitinde)// = elradikigi; elradikigi [w] 1. ถอนราก, 2. //(f)// ถอนรากถอนโคน, ลบล้าง; enradiki //(evitinde)// //(arkaismo)// = enradikigi; enradikigi 1. ปลูกให้ฝังราก, 2. //(f)// ปลูกฝัง; enradikiĝi [w] 1. ฝังราก, 2. //(f)// ตั้งรกราก, หยั่งราก; senradika //(f)// ไร้ราก, ไม่มั่นคง; n-a radiko {MAT} รากที่ n; nazradiko ดั้งจมูก @13-12-2026 13:49:41@
+radio {UL} [5] 1. ลำแสง, 2. {RAD} รังสี (การแผ่พลังงาน), 3. //(f)// สิ่งที่แผ่ออกจากจุดศูนย์กลาง, 4. //(f)// ประกายแห่งความสุข, 5. //(arkaismo)// {MAT} รัศมี, 6. {MAT} รังสี (ครึ่งเส้นตรง); radii 1. //(x)// แผ่รังสี, เปล่งแสง, 2. //(ntr)// แผ่ออกจากจุดศูนย์กลาง, 3. //(f)// เปล่งประกาย; radiado การแผ่รังสี; elradii 1. //(ntr)// แผ่ออกมา, 2. //(tr)// ปล่อย (พลังงาน); radio (radiofonio) 1. วิทยุ, การกระจายเสียง, สถานีวิทยุ, 2. เครื่องรับวิทยุ; radioaparato [w] เครื่องรับวิทยุ @13-12-2026 13:49:41@
+rado {UL} [6] {TEK} ล้อ, ล้อรถ; radaro {TEK} ชุดล้อ, a) {FER} {AUT} ล้อรถทั้งชุด, b) ชุดเฟือง; radumi //(tr)// ทรมานด้วยวงล้อ; radradio {TEK} ซี่ล้อ; radrondo {TEK} ขอบล้อ; dentrado {TEK} เฟือง; inertorado/inercirado {TEK} ล้อตุนกำลัง; padelrado {TEK} ล้อใบพัด; spektoradego {SPO} ชิงช้าสวรรค์; spindelrado {TEK} เฟืองแกนหมุน; ŝpinrado {TEKS} ล้อปั่นด้าย @13-12-2026 13:49:41@
+rafano [9] {BOT} {KUI} หัวไชเท้า; rafaneto {KUI} แรดิช (หัวไชเท้าแดงเล็ก) @13-12-2026 13:49:41@
+rajdi [7] //(x)// 1. ขี่ (สัตว์ จักรยาน), 2. //(f)// ทรงตัวไปบน; rajde ในท่าขี่, คร่อม; rajdanto ผู้ขี่; rajdantaro กลุ่มผู้ขี่ม้า; antaŭrajdanto ผู้ขี่ม้านำขบวน; ĉirkaŭrajdi //(tr)// ขี่รอบ; forrajdi ขี่จากไป; postrajdi //(tr)// ขี่ไล่ตาม @13-12-2026 13:49:41@
+rajto [3] {JUR} สิทธิ; rajte โดยชอบธรรม; rajti [w] //(ntr)// 1. {JUR} มีสิทธิ, 2. ได้รับอนุญาต; rajtigi //(tr)// 1. {JUR} ให้สิทธิ, มอบอำนาจ, 2. {JUR} รับรอง; rajtigilo {JUR} ใบอนุญาต; aŭtorrajto/kopirajto {JUR} ลิขสิทธิ์; azilrajto/rifuĝrajto {JUR} สิทธิลี้ภัย; egalrajta มีสิทธิเท่าเทียม; egalrajtigi ให้สิทธิเท่าเทียม; ekzistorajto 1. สิทธิในการดำรงอยู่, 2. เหตุผลของการมีอยู่; homrajto/homa rajto {JUR} สิทธิมนุษยชน; voĉdonrajto/balotrajto {POL} สิทธิเลือกตั้ง @13-12-2026 13:49:41@
+rakonti {UL} [3] //(tr)// เล่า, บอก; rakonto [w] เรื่องเล่า; rakontema ช่างเล่า; rakontero ตอน (ของเรื่อง); rakontinda น่าเล่า; rakontisto นักเล่าเรื่อง; antaŭrakonti //(tr)// เล่าล่วงหน้า; bildrakonto การ์ตูน; mirrakonto {BELE} เทพนิยาย; popolrakonto นิทานพื้นบ้าน; tio estas alia rakonto //(frazaĵo)// นั่นเป็นอีกเรื่องหนึ่ง @13-12-2026 13:49:41@
+rampi {UL} [8] //(ntr)// 1. เลื้อย, คลาน, 2. คืบคลาน (ช้า ๆ อย่างยากลำบาก), 3. (พืช) เลื้อย, 4. //(f)// ประจบสอพลอ; rampaĵo 1. {BIB} สัตว์เลื้อยคลาน, 2. พืชเลื้อย; rampulo [w] //(evitinde)// สัตว์เลื้อยคลาน = reptilio; suprenrampi ปีนขึ้นไป @13-12-2026 13:49:41@
+rando {UL} [6] 1. ขอบ, ชาย, ริม (ตามความยาว), 2. {MAT} a) ขอบ (ของรูปเรขาคณิต), b) จุดปลาย (ของช่วง), c) จุดปลาย (ของเส้นเชื่อมในกราฟ), d) ลิมิตของการอินทิเกรต, e) //(evitinde)// = baro, f) ขอบ (ในปริภูมิเชิงทอพอโลยี); randa 1. อยู่ริม, 2. {MAT} (จุด) ขอบ; randi //(tr)// 1. อยู่ที่ขอบ, 2. {MAT} เป็นขอบของ; randaĵo ชายขอบ (ผ้า); rande de ที่ขอบของ @13-12-2026 13:49:41@
+rango [8] 1. ยศ, ตำแหน่ง, ระดับ, a) {MIL} ยศทหาร, b) {REL} ตำแหน่งทางศาสนา, c) {SPO} อันดับ, 2. ลำดับความสำคัญ, 3. {MAT} แรงก์; rangi //(ntr)// อยู่ในอันดับ; rangulo {MIL} นายทหาร; antaŭrangi //(x)// มีศักดิ์สูงกว่า; altranga มีตำแหน่งสูง; altrangulo ผู้มีตำแหน่งสูง; duaranga รอง, ไม่สำคัญ; laŭrange ตามลำดับยศ; plirangigi //(tr)// เลื่อนตำแหน่ง; plirangigo/rangaltigo การเลื่อนตำแหน่ง; plirangiĝi/rangaltiĝi //(ntr)// ได้เลื่อนตำแหน่ง; samranga/egalranga มีระดับเท่ากัน; samrangulo ผู้มีระดับเท่ากัน; senrangulo {MIL} พลทหาร; unuaranga ชั้นหนึ่ง, สำคัญที่สุด @13-12-2026 13:49:41@
+rano [9] {ZOO} กบ; rana เกี่ยวกับกบ @13-12-2026 13:49:41@
+rapida {UL} [6] 1. เร็ว, 2. รวดเร็ว, ฉับพลัน; rapide อย่างรวดเร็ว; rapido 1. ความเร็ว, 2. {FIZ} อัตราเร็ว; rapidi //(ntr)// รีบ; rapideco [w] ความเร็ว; rapidigi/plirapidigi //(tr)// เร่ง; rapidiĝi //(ntr)// เร็วขึ้น; rapidumo {TEK} เกียร์; malrapida [w] ช้า; malrapidi //(ntr)// ทำช้า ๆ; rapidega/flugrapida/ventrapida/fulmrapida/sagrapida เร็วมาก, เร็วปานลม; lumrapido/lumrapideco {AST} ความเร็วแสง @13-12-2026 13:49:41@
+raporti [8] //(x)// รายงาน, a) เล่าให้ฟัง, b) รายงาน (อย่างเป็นทางการ); raporto [w] รายงาน, a) การเล่า, b) เอกสารรายงาน; raporteto รายงานสั้น; raportisto [w] ผู้สื่อข่าว, นักข่าว; misraporto รายงานเท็จ; mallongraporto/kurtraporto รายงานย่อ @13-12-2026 13:49:41@
+rasti [x] {AGR} {HOR} //(tr)// คราด; rastilo {AGR} {HOR} [w] คราด; folirastilo/foliorastilo {HOR} คราดกวาดใบไม้ @13-12-2026 13:49:41@
+rato [8] 1. {ZOO} หนู (สกุล Rattus), หนูบ้าน → muso, 2. สัตว์ฟันแทะคล้ายหนู, 3. //(f)// คนทรยศ, คนชั่ว; provrato/kolorrato/hejma rato/laboratoria rato หนูทดลอง, หนูเลี้ยง @13-12-2026 13:49:41@
+raŭka [9] เสียงแหบ; raŭkiĝi //(ntr)// เสียงแหบ @13-12-2026 13:49:41@
+raŭpo [9] {BIO} {ZOO} หนอนผีเสื้อ, บุ้ง; raŭpaĵo/raŭpveturilo {AUT} รถตีนตะขาบ; silkraŭpo {TEKS} {ZOO} หนอนไหม @13-12-2026 13:49:41@
+ravi [8] //(tr)// ทำให้...ลุ่มหลง, ทำให้หลงใหล; rava 1. น่าหลงใหล, 2. หลงใหล; raviĝi หลงใหล; raviteco ความหลงใหล @13-12-2026 13:49:41@
+razi {UL} [7] //(tr)// โกน, 1. (ผม หนวด), 2. (ส่วนที่มีขน), 3. ตัด (หญ้า); razilo [w] มีดโกน, เครื่องโกนหนวด; razisto ช่างตัดผม @13-12-2026 13:49:41@
 re- {UL} [0] //(pre)// พยางค์เติมหน้าเพื่อแสดงถึงการทำซ้ำหรือการย้อนกลับไปอีกครั้ง: reveni [w] กลับมา; relerni [w] เรียนอีกครั้ง
-reakcio [9] ปฏิกิริยา
-reala [9] เป็นจริง → vera
-recenzi [9] //(tr)// วิจารณ์; recenzo [w] บทวิจารณ์
-recepto [8] วิธีปรุงอาหาร, สูตรยา
-reciproka [8] เท่ากัน, เสมอกัน
-redakti [9] //(tr)// แก้ไข; redaktisto [w] บรรณาธิการ
+reakcio [9] 1. ปฏิกิริยา, การตอบโต้, 2. {POL} ลัทธิปฏิกิริยา (ฝ่ายถอยหลังเข้าคลอง), 3. {KEM} ปฏิกิริยาเคมี, 4. {FIZ} ปฏิกิริยานิวเคลียร์; reakcia 1. หัวเก่า, ถอยหลังเข้าคลอง, 2. เกี่ยวกับปฏิกิริยา; reakciilo {KEM} สารทำปฏิกิริยา; reakciismo {POL} ลัทธิปฏิกิริยา; reakciulo ผู้นิยมลัทธิปฏิกิริยา; ĉenreakcio {SCI} ปฏิกิริยาลูกโซ่ @13-12-2026 13:49:41@
+reala [9] เป็นจริง, มีอยู่จริง → vera; realo 1. ความจริง, ความเป็นจริง, 2. //(arkaismo)// {MAT} = reelo; realaĵo 1. //(arkaismo)// = realo, 2. ข้อเท็จจริง; realigi //(tr)// ทำให้เป็นจริง; realigo {KOMP} การทำให้เป็นจริง, การนำไปใช้; realiĝi //(ntr)// เป็นจริง; realisma สมจริง, เป็นไปได้; realismo 1. {FIL} สัจนิยม, 2. {BELA} สัจนิยม (ศิลปะ); realisto นักสัจนิยม; nereala/malreala ไม่จริง, เป็นภาพลวง; surrealismo //(evitinde)// = superrealismo; superrealisma แบบเหนือจริง; superrealismo {BELA} {BELE} ลัทธิเหนือจริง; magia realismo {BELA} {BELE} สัจนิยมมหัศจรรย์; pliigita realo {KOMP} ความเป็นจริงเสริม (AR); socialisma realismo {ARKI} {BELA} {BELE} สัจนิยมสังคมนิยม; virtuala realo/virtuala realeco {KOMP} ความเป็นจริงเสมือน (VR) @13-12-2026 13:49:41@
+recenzi [9] //(tr)// วิจารณ์; recenzo [w] บทวิจารณ์; recenzisto นักวิจารณ์ @13-12-2026 13:49:41@
+recepto [8] 1. {KUI} สูตรอาหาร, วิธีปรุงอาหาร, 2. {MED} ใบสั่งยา, สูตรยา, 3. //(f)// วิธีการ, เคล็ดลับ @13-12-2026 13:49:41@
+reciproka [8] ซึ่งกันและกัน, เท่ากัน, เสมอกัน; reciproke ซึ่งกันและกัน; reciproki //(tr)// ตอบแทนกัน; reciproko/reciprokeco ความเป็นซึ่งกันและกัน @13-12-2026 13:49:41@
+redakti [9] //(tr)// 1. เรียบเรียง, 2. ทำหน้าที่บรรณาธิการ, 3. {KOMP} แก้ไข (ข้อความ ภาพ); redakto 1. การแก้ไข, 2. ฉบับแก้ไข; redaktejo กองบรรณาธิการ; redaktilo {KOMP} โปรแกรมแก้ไขข้อความ; redaktisto [w] บรรณาธิการ @13-12-2026 13:49:41@
 redukti [9] //(tr)// ลด (ขนาด, จำนวน); reduktebla [w] ลดได้; reduktismo {FIL} คตินิยมลดทอน; nereduktabla [w] ไม่สามารถลดได้ @18-03-2024 23:14:29@
-reflekso [x] ปฏิกิริยาโต้ตอบที่ไม่เจตนาต่อสิ่งกระตุ้น [{GRA} คำที่ย้อนกลับไปหาประธาน, {MAT} ความสัมพันธ์สะท้อน?]
-reflekti [9] //(tr)// สะท้อนกลับ
-reformi [9] //(tr)// ปฏิรูป
-regali [8] //(tr)// เลี้ยง (อาหาร)
-regi {UL} [3] //(ntr)// มีอำนาจ, //(tr)// ควบคุม, ปกครอง; registaro [w] รัฐบาล
-regimento [9] กรมทหาร
-regiono [5] ภูมิภาค
-registro [7] การลงทะเบียน, รายการลงทะเบียน
-regno {UL} [6] อาณาจักร
-regulo {UL} [6] กฎ
-reĝimo [9] ระบบการปกครอง
-reĝo {UL} [5] ราชา, กษัตริย์; reĝino [w] ราชินี
-reklami [8] //(tr)// โฆษณา; reklamo [w] โฆษณา
-rekomendi [6] //(tr)// แนะนำ → sugesti
-rekompenco {UL} [8] รางวัล, สิ่งของตอบแทน; rekompenci [w] //(tr)// ตอบแทน, ให้
-rekordo [8] บันทึกสถิติในการแข่งกีฬา
-rekta {UL} [5] โดยตรง, ทางตรง
-relativa [9] ค่อนข้าง
-religio [5] ศาสนา
-relo [x] รางรถไฟ
-remi [8] พายเรือ; remilo [w] ไม้พาย
-rendevuo [9] การนัดพบ
-renkonti {UL} [3] //(tr)// พบเจอ (บางอย่าง); renkontiĝi kun นัดพบเจอกับ, พบเจอกับ
-reno [9] ไต
-rento [9] ดอกเบี้ย
-renversi {UL} [7] //(tr)// ทำให้...ล้ม, พัง
-reprezenti [7] //(tr)// เป็นตัวแทน; reprezentanto [w] ตัวแทน, ผู้แทน
-respekti [6] //(tr)// เคารพ
+reflekso [x] {BIO} ปฏิกิริยาตอบสนอง (โดยอัตโนมัติ), ปฏิกิริยาโต้ตอบที่ไม่เจตนาต่อสิ่งกระตุ้น @13-12-2026 13:49:41@
+reflekti [9] //(tr)// 1. {FIZ} สะท้อนกลับ, 2. //(f)// สะท้อนให้เห็น; reflekto 1. {FIZ} การสะท้อน, 2. {MAT} การสะท้อน (สมมาตร), 3. ภาพสะท้อน; reflektilo {TEK} แผ่นสะท้อน @13-12-2026 13:49:41@
+reformi [9] //(tr)// ปฏิรูป, ปรับปรุงให้ดีขึ้น; reformismo {POL} ลัทธิปฏิรูป; reformisto 1. {POL} นักปฏิรูป, 2. {ESP} ผู้เรียกร้องให้ปฏิรูปภาษาเอสเปรันโต @13-12-2026 13:49:41@
+regali [8] //(tr)// 1. เลี้ยง (อาหาร เครื่องดื่ม), 2. ปรนเปรอ, มอบสิ่งดี ๆ ให้, 3. //(f)// (ประชด) จัดการ, เล่นงาน; regalo/regalado การเลี้ยง; regalaĵo อาหารที่เลี้ยง; forregali ไล่ตะเพิด, ปฏิเสธอย่างไม่ไยดี @13-12-2026 13:49:41@
+regi {UL} [3] 1. //(tr)// ปกครอง, ควบคุม, a) ปกครองประเทศ, b) บริหาร, ควบคุม (กิจการ), 2. เชี่ยวชาญ, ใช้ได้คล่อง, 3. //(f)// (ความรู้สึก) ครอบงำ, 4. //(ntr)// //(f)// ครอบคลุม, มีอิทธิพล, มีอำนาจ, 5. {GRA} กำกับ (ไวยากรณ์); regado การปกครอง; regato {POL} ผู้อยู่ใต้การปกครอง, ราษฎร; regema ชอบบงการ; regemo ความชอบบงการ; regilo {TEK} ตัวควบคุม; registo สมาชิกรัฐบาล; registaro {POL} [w] รัฐบาล; memregado/memregeco/memrego 1. {POL} การปกครองตนเอง, 2. {TEK} การทำงานอัตโนมัติ, 3. {PSI} = sinregado; misregi ปกครองผิด ๆ; neregema ไม่บงการ; sinregado/sinrego {PSI} การควบคุมตนเอง; superrega 1. มีอำนาจเหนือ, 2. มีมากกว่า; superregi //(tr)// 1. มีอำนาจเหนือ, 2. มีความสำคัญกว่า, ครอบงำ @13-12-2026 13:49:41@
+regimento [9] {MIL} กรมทหาร @13-12-2026 13:49:41@
+regiono [5] 1. {GEOG} ภูมิภาค, เขต, 2. บริเวณ (ของร่างกาย), 3. //(f)// วงการ, ขอบเขต; regiona ระดับภูมิภาค; regionismo {POL} ภูมิภาคนิยม; retregiono {RET} โดเมน @13-12-2026 13:49:41@
+registro [7] ทะเบียน, รายการลงทะเบียน, บัญชีรายชื่อ; registri //(tr)// 1. ลงทะเบียน, จดบันทึก, 2. //(f)// จดจำ, สังเกต, 3. {TEK} บันทึก (อัตโนมัติ), a) ตรวจวัด, b) บันทึกข้อมูล (เสียง ภาพ); registrado การลงทะเบียน, การบันทึก; registraĵo สิ่งที่บันทึกไว้; registriĝi/enregistriĝi //(ntr)// ลงทะเบียน; registrumo {KOMP} = reĝistro (รีจิสเตอร์); sonregistrilo เครื่องบันทึกเสียง; terenregistro {JUR} ทะเบียนที่ดิน; videregistrilo/videoregistrilo {KIN} {TEK} เครื่องบันทึกวิดีโอ; registrolibro สมุดทะเบียน; registro (muziko) {MUZ} 1. ชุดท่อออร์แกน, 2. ช่วงเสียง @13-12-2026 13:49:41@
+regno {UL} [6] 1. {POL} อาณาจักร, รัฐ, 2. {KRI} //(f)// อาณาจักร (ที่สิ่งใดครอบครอง), 3. {SCI} {BIO} อาณาจักร (การจำแนกสิ่งมีชีวิต); regna ของอาณาจักร; regnano ประชาชน (ของอาณาจักร); regnestro {POL} ประมุขแห่งรัฐ; besta regno/animala regno {BIO} อาณาจักรสัตว์; Hungara Regno ราชอาณาจักรฮังการี; Roma Regno จักรวรรดิโรมัน; vegetaĵa regno/planta regno {BIO} อาณาจักรพืช @13-12-2026 13:49:41@
+regulo {UL} [6] กฎ, ระเบียบ; regula 1. ถูกกฎ, 2. สม่ำเสมอ, 3. {MAT} a) (รูปหลายเหลี่ยม) ด้านเท่า, b) (ทรงหลายหน้า) สม่ำเสมอ, c) (เมทริกซ์) หาตัวผกผันได้, d) (การแจกแจง) ปกติ; regularo ข้อบังคับ; reguleco ความสม่ำเสมอ; reguligi/reguli //(malofte)// //(tr)// 1. ปรับให้ถูกกฎ, 2. จัดระเบียบ; reguliĝi //(ntr)// เข้าระเบียบ; reguliĝo การเข้าระเบียบ; laŭregula ตามกฎ; malregula/neregula/senregula //(malofte)// ผิดกฎ, ไม่สม่ำเสมอ; malregulaĵo/neregulaĵo ข้อยกเว้น; memreguliĝi //(ntr)// ควบคุมตนเอง; memreguliĝo การควบคุมตนเอง; trafikregularo {TRA} กฎจราจร; vivregulo หลักการดำเนินชีวิต; regulesprimo {KOMP} นิพจน์ปรกติ (regex) @13-12-2026 13:49:41@
+reĝimo [9] 1. {POL} ระบบการปกครอง, ระบอบ, 2. ระบบการบริหาร, 3. {TEK} {KOMP} โหมด, สภาพการทำงาน, 4. {MED} การควบคุมอาหาร, วิถีชีวิตเพื่อสุขภาพ @13-12-2026 13:49:41@
+reĝo {UL} [5] 1. {POL} ราชา, กษัตริย์, 2. {SPO} ขุน (หมากรุก), 3. {SPO} ไพ่คิง; reĝo de reĝoj {HIS} {POL} ราชาแห่งราชา; reĝa ของกษัตริย์; reĝeco 1. ความเป็นกษัตริย์, 2. {POL} ตำแหน่งกษัตริย์, 3. = reĝado, 4. ระบอบกษัตริย์; reĝado การครองราชย์; reĝi //(ntr)// 1. ครองราชย์, 2. //(f)// = regi 3; reĝido เจ้าชาย (โอรสกษัตริย์); reĝidino เจ้าหญิง (ธิดากษัตริย์); reĝino [w] 1. ราชินี (ผู้ครองราชย์), 2. มเหสี, 3. {SPO} ควีน (หมากรุก), 4. {SPO} ไพ่ควีน; reĝismo {POL} ลัทธินิยมกษัตริย์; reĝlando/reĝujo ราชอาณาจักร; Karloreĝo //(evitinde)// {GEOG} เมืองชาร์เลอรัว @13-12-2026 13:49:41@
+reklami [8] //(tr)// 1. โฆษณา, 2. //(evitinde)// = pretendi; reklamo {EKON} [w] โฆษณา; reklamilo สื่อโฆษณา; reklamisto {EKON} นักโฆษณา @13-12-2026 13:49:41@
+rekomendi [6] //(tr)// 1. แนะนำ, 2. แนะนำให้ทำ, ตักเตือน → sugesti; rekomendo การแนะนำ; rekomendinda น่าแนะนำ; malrekomendi //(tr)// แนะนำไม่ให้ทำ, ทัดทาน; malrekomendo การทัดทาน @13-12-2026 13:49:41@
+rekompenci {UL} [8] //(tr)// 1. ตอบแทน, ให้รางวัล, a) ให้รางวัล, b) ชดเชย, c) (ประชด) ตอบแทน (ความผิด), 2. เป็นรางวัลแก่, 3. //(arkaismo)// ชดเชย = kompensi; rekompenco [w] รางวัล, สิ่งของตอบแทน; rekompence pro //(prepoziciaĵo)// เป็นการตอบแทน @13-12-2026 13:49:41@
+rekordo [8] บันทึกสถิติ (ในการแข่งกีฬา), สถิติ; rekordulo ผู้ทำสถิติ; malrekordo ผลงานที่แย่ที่สุด @13-12-2026 13:49:41@
+rekta {UL} [5] 1. ตรง, ไม่โค้ง, 2. โดยตรง, ทางตรง, 3. ตั้งตรง, 4. {GRA} (กรรม) ตรง, 5. {MAT} a) //(evitinde)// (มุม) ฉาก, b) (ผลบวก) ตรง, 6. {ELE} (กระแส) ตรง, 7. {LIN} (คำพูด) ตรง; rekto 1. ความตรง, 2. {MAT} เส้นตรง; rektara {MAT} (พื้นผิว) มีเส้นตรงครอบคลุม; rektigi 1. ทำให้ตรง, 2. {TIP} จัดแนว, 3. {ELE} แปลงกระแสสลับเป็นกระแสตรง; rektigilo {ELE} เครื่องแปลงกระแส; rektilo {TEK} {MAT} ไม้บรรทัด; duonrekto {MAT} รังสี, ครึ่งเส้นตรง; elrektiĝi //(ntr)// ยืดตัวตรง; malrekta 1. คด, 2. ทางอ้อม, 3. เอียง; nerekta {LIN} (คำพูด) อ้อม; samrekta {MAT} อยู่บนเส้นตรงเดียวกัน; afina rekto {MAT} เส้นตรงอัฟฟีน; eŭlera rekto {MAT} เส้นตรงออยเลอร์; vektora rekto {MAT} เส้นตรงเวกเตอร์ @13-12-2026 13:49:41@
+relativa [9] 1. สัมพัทธ์, ค่อนข้าง, 2. {GRA} สัมพันธ์ (สรรพนาม); relativeco {FIZ} สัมพัทธภาพ; relativigi //(tr)// ทำให้เห็นว่าไม่ใช่สิ่งสัมบูรณ์; relativismo 1. {FIL} สัมพัทธนิยม, 2. แนวคิดว่าทุกสิ่งเท่าเทียมกัน @13-12-2026 13:49:41@
+religio [5] {REL} ศาสนา; religia ทางศาสนา; religiema เคร่งศาสนา; religiulo 1. ผู้เคร่งศาสนา, 2. //(evitinde)// นักบวช; alireligiano/alireligiulo {REL} คนต่างศาสนา; kontraŭreligia ต่อต้านศาสนา; samreligiano ผู้นับถือศาสนาเดียวกัน; senreligiulo {REL} ผู้ไม่นับถือศาสนา @13-12-2026 13:49:41@
+relo [x] 1. {FER} รางรถไฟ, ราง, 2. //(f)// ความเป็นไปตามปกติ, กิจวัตร; elreligi ทำให้ตกราง; elreliĝi {FER} ตกราง; glitrelo {TEK} รางเลื่อน @13-12-2026 13:49:41@
+remi [8] {MAR} //(x)// พายเรือ; remilo {MAR} [w] ไม้พาย; postremilo {MAR} ใบพายท้ายเรือ; rempieda {ZOO} มีตีนเป็นพังผืด @13-12-2026 13:49:41@
+rendevuo [9] 1. การนัดหมาย, 2. การนัดพบ; rendevui 1. นัดหมาย, 2. ไปตามนัด, ออกเดท; rendevuejo/rendevuloko สถานที่นัดพบ; amrendevuo การนัดเดท @13-12-2026 13:49:41@
+renkonti {UL} [3] //(tr)// 1. พบเจอ (ใคร), 2. ชน, ปะทะ, 3. ประสบ (บางอย่าง), 4. มีความเห็นต่อ; renkonto 1. การพบปะ, 2. การชน; renkontejo ที่พบปะ; renkontiĝi 1. พบกัน, นัดพบเจอกับ, 2. เกิดขึ้นพร้อมกัน; renkontiĝi kun นัดพบเจอกับ, พบเจอกับ; renkontiĝo 1. การพบปะ, การประชุม, 2. ความบังเอิญ; renkonte al //(prepoziciaĵo)// ออกไปพบ @13-12-2026 13:49:41@
+reno [9] {ANA} ไต; surrena {ANA} เหนือไต (ต่อมหมวกไต) @13-12-2026 13:49:41@
+rento [9] {EKON} รายได้จากดอกเบี้ย, ผลตอบแทน, ดอกเบี้ย; rentumo {EKON} อัตราดอกเบี้ย, อัตราผลตอบแทน @13-12-2026 13:49:41@
+renversi {UL} [7] //(tr)// 1. ทำให้...ล้ม, คว่ำ, 2. //(f)// ทำลาย, พัง, โค่นล้ม, 3. กลับหัว, พลิก; renversaĵo {MAT} การผกผัน (ในการเรียงสับเปลี่ยน); renversiĝi //(ntr)// ล้ม, คว่ำ; mondrenversa //(f)// พลิกโลก; ŝtatrenverso {POL} รัฐประหาร @13-12-2026 13:49:41@
+reprezenti [7] //(tr)// 1. เป็นตัวแทน, 2. ทำหน้าที่แทน (ในเรื่องใด), 3. เป็นสัญลักษณ์ของ, 4. //(evitinde)// = prezenti; reprezentanto [w] ตัวแทน, ผู้แทน; reprezentigi //(tr)// แต่งตั้งตัวแทน; reprezentejo สำนักงานตัวแทน; klasreprezentanto หัวหน้าห้อง @13-12-2026 13:49:41@
+respekto [6] 1. ความเคารพ, ความนับถือ, 2. การแสดงความเคารพ; respekti //(tr)// 1. เคารพ, นับถือ, 2. ปฏิบัติตาม, ให้ความเคารพ; respekta มีความเคารพ, สุภาพ; respektege อย่างเคารพยิ่ง; respektegi //(tr)// เคารพบูชา; respektego ความเคารพอย่างสูง; respektinda น่านับถือ; malrespekta ไม่เคารพ, หยาบคาย; malrespekti //(tr)// ดูหมิ่น; malrespekto การดูหมิ่น; memrespekto ความนับถือตนเอง; senrespekte al //(prepoziciaĵo)// โดยไม่คำนึงถึง @13-12-2026 13:49:41@
 respondi {UL} [2] //(tr)// ตอบ; respondo [w] คำตอบ; respondeco [w] ความรับผิดชอบ; respondeci [w] //(ntr)// รับผิดชอบ = responci @22-09-2024 15:16:23@
-respubliko [8] สาธารณรัฐ
-resti {UL} [2] //(ntr)// พักอาศัย; restejo [w] สถานที่พักอาศัย
-restoracio [7] ภัตตาคาร, ร้านอาหาร
-resumo [9] สรุป, ย่อความ
-reto [6] ตาข่าย; interreto [w] อินเตอร์เน็ต
-revi [8] //(x)// ฝัน, ใฝ่ฝัน → sonĝi; revo [w] ความใฝ่ฝัน
-revizii [9] //(tr)// {POL} ปรับปรุง
-revolucii [9] //(ntr)// ปฏิวัติ; revolucio [w] การปฏวัติ
-revuo [8] นิตยสาร →gazeto
-rezervo [8] การจอง; rezervi [w] //(tr)// จอง → mendi
+respubliko [8] 1. {JUR} ระบอบสาธารณรัฐ, 2. {POL} สาธารณรัฐ; respublikano 1. {JUR} พลเมืองของสาธารณรัฐ, 2. {POL} สมาชิกพรรครีพับลิกัน (สหรัฐฯ); respublikestro ประธานาธิบดี; respublikismo ลัทธิสาธารณรัฐนิยม; respublikisto {POL} ผู้นิยมระบอบสาธารณรัฐ; Dominika Respubliko {GEOG} {POL} สาธารณรัฐโดมินิกัน @13-12-2026 13:49:41@
+resti {UL} [2] //(ntr)// 1. อยู่, พัก, ไม่ไป, 2. คงอยู่, ยังคง (สภาพเดิม), 3. เหลืออยู่, 4. ตกอยู่ใน (สภาพหนึ่ง); resto 1. ส่วนที่เหลือ, 2. {MAT} a) เศษ (จากการหาร), b) ส่วนเหลือ (ของอนุกรม); restado การพักอาศัย; restadi //(ntr)// พักอาศัย, อยู่นาน ๆ; restaĵo ของที่เหลือ; restadejo ที่พัก; restejo [w] สถานที่พักอาศัย; restigi //(tr)// เหลือไว้; postresti 1. {AGR} เหลืออยู่ภายหลัง, 2. ตามหลัง, ล้าหลัง @13-12-2026 13:49:41@
+restoracio [7] ภัตตาคาร, ร้านอาหาร @13-12-2026 13:49:41@
+resumi [9] //(tr)// สรุป, ย่อความ; resumo สรุป, บทสรุป, ย่อความ; resume โดยสรุป @13-12-2026 13:49:41@
+reto [6] 1. ตาข่าย, a) ตาข่ายดักสัตว์, b) แห (จับปลา), 2. //(f)// สิ่งที่คล้ายตาข่าย, เครือข่าย, 3. //(f)// ความยุ่งเหยิง, 4. {RET} อินเตอร์เน็ต; Reto/Reteto {AST} กลุ่มดาวร่างแห; retano {RET} ผู้ใช้อินเตอร์เน็ต; retejo {RET} เว็บไซต์; retejestro {RET} ผู้ดูแลเว็บไซต์; retumi {RET} //(ntr)// ท่องอินเตอร์เน็ต; retumanto {RET} ผู้ท่องเว็บ; retumilo {RET} {KOMP} เบราว์เซอร์; eksterrete {RET} แบบออฟไลน์; enretigi {KOMP} //(tr)// อัปโหลด, นำขึ้นเว็บ; fiŝreto แห, อวน; interreto {RET} [w] อินเตอร์เน็ต; Interreto {RET} อินเตอร์เน็ต (ชื่อเฉพาะ); latreto {HOR} ระแนง; neŭronreto 1. {BIO} โครงข่ายประสาท, 2. {KOMP} โครงข่ายประสาทเทียม; vojreto {TRA} โครงข่ายถนน; komputila reto {KOMP} {RET} เครือข่ายคอมพิวเตอร์; loka reto {KOMP} {RET} เครือข่ายท้องถิ่น (LAN); malloka reto {RET} เครือข่ายบริเวณกว้าง (WAN); sendrata reto {KOMP} {RET} เครือข่ายไร้สาย; socia retejo {RET} เครือข่ายสังคม @13-12-2026 13:49:41@
+revi [8] //(x)// ฝัน, ใฝ่ฝัน, เพ้อฝัน → sonĝi; reva เคลิ้มฝัน; revo [w] ความใฝ่ฝัน; revema ช่างฝัน; reviga ชวนฝัน; revulo {PSI} คนช่างฝัน; elrevigi/senrevigi //(tr)// ทำให้ผิดหวัง, ทำให้ตาสว่าง; elreviĝi ผิดหวัง, หมดภาพลวงตา; elreviĝo/disreviĝo/senreviĝo ความผิดหวัง; forrevi //(tr)// ฝันจนลืมทุกข์; prirevi //(tr)// ฝันถึง @13-12-2026 13:49:41@
+revizii [9] //(tr)// 1. ตรวจสอบ, ตรวจค้น, 2. ทบทวน, ปรับปรุง, แก้ไข, 3. {JUR} พิจารณาคดีใหม่; revizi = revizii; revizio 1. การตรวจสอบเพื่อแก้ไข, 2. {JUR} การพิจารณาคดีใหม่; reviziismo {POL} ลัทธิแก้; reviziisto 1. ผู้ตรวจสอบ, ผู้ตรวจทาน, 2. {POL} นักลัทธิแก้ @13-12-2026 13:49:41@
+revolucio [9] 1. {POL} การปฏิวัติ, 2. การเปลี่ยนแปลงครั้งใหญ่; revolucia เกี่ยวกับการปฏิวัติ; revolucii [w] //(ntr)// ปฏิวัติ; revoluciigi //(evitinde)// //(tr)// = revolucii; revoluciismo {POL} ลัทธิปฏิวัติ; revoluciulo {POL} นักปฏิวัติ; antaŭrevolucia ก่อนการปฏิวัติ; industria revolucio {EKON} {HIS} การปฏิวัติอุตสาหกรรม; kontraŭrevolucio {POL} การปฏิวัติซ้อน; postrevolucia หลังการปฏิวัติ @13-12-2026 13:49:41@
+revuo [8] 1. การตรวจพลสวนสนาม, 2. บทความข่าวสารเฉพาะด้าน, 3. นิตยสาร, วารสาร → gazeto, 4. {TEA} ละครเพลงล้อเลียนเหตุการณ์; revui //(tr)// ตรวจพล, ตรวจสอบ @13-12-2026 13:49:41@
+rezervi [8] //(tr)// 1. เก็บไว้, สงวนไว้, 2. ขอเก็บไว้พิจารณาภายหลัง, 3. จอง → mendi; rezerva สำรอง; rezervo [w] 1. การจอง, การสงวน, 2. สิ่งสำรอง; rezervano {MIL} ทหารกองหนุน; rezervisto {MIL} = rezervano; rezervujo ถังสำรอง, อ่างเก็บ; rezervulo 1. {SPO} ผู้เล่นสำรอง, 2. {MIL} = rezervisto; senrezerva โดยไม่มีเงื่อนไข; naturrezervejo {EKOL} เขตอนุรักษ์ธรรมชาติ @13-12-2026 13:49:41@
 rezigni [8] //(x)// ยอมแพ้, ล้มเลิก, ถอดใจ; rezigno การยอมแพ้, การล้มเลิก; rezignebla ยอมแพ้ได้, ล้มเลิกได้; rezignemo {PSI} การยอมรับความพ่ายแพ้ @06-07-2025 20:56:04@
-rezisti [8] //(tr)// ต้านทาน, ต่อต้าน
-rezoni [9] //(ntr)// คิดอย่างมีเหตุผล
-rezulto [6] ผล
-ribeli [8] //(ntr)// ไม่เชื่อฟัง, กบฏ
-ribo [6] ลูกเกด
-ricevi {UL} [2] //(tr)// รับ, ได้รับ → akiri, gajni
-riĉa {UL} [2] รวย; riĉulo [w] คนรวย, เศรษฐี; malriĉa [w] จน
-ridi {UL} [2] //(ntr)// หัวเราะ; rideti [w] ยิ้ม
-rifuĝi [8] //(ntr)// หลบหนี, ลี้ภัย; rifuĝinto [w] ผู้ลี้ภัย
-rifuzi [6] //(tr)// ปฏิเสธ
-rigardi {UL} [3] //(tr)// ดู, มอง
+rezisti [8] //(x)// 1. ต้านทาน, ต่อต้าน, 2. (วัสดุ) ทนทาน, a) {FIZ} ไม่เปลี่ยนรูป, b) {ELE} มีความต้านทาน (ไฟฟ้า); rezisto 1. การต่อต้าน, 2. ความทนทาน, a) {FIZ} ค่าความทนทาน, b) //(arkaismo)// {ELE} = rezistanco, c) //(evitinde)// {ELE} = rezistivo; rezisteco //(arkaismo)// 1. {FIZ} = rezisto 2 a, 2. {ELE} = rezistivo; rezistema ทรหด, ไม่ยอมแพ้; rezistemo ความทรหด; rezistilo {ELE} ตัวต้านทาน; nerezistebla ไม่อาจต้านทานได้ @13-12-2026 13:49:41@
+rezoni [9] //(ntr)// คิดอย่างมีเหตุผล, ใช้เหตุผล; rezono การใช้เหตุผล; rezonpovo ความสามารถในการใช้เหตุผล @13-12-2026 13:49:41@
+rezulti [6] //(ntr)// เป็นผลมาจาก; rezulto/rezultaĵo ผล, ผลลัพธ์; rezulte เป็นผลให้; rezulte ke //(kon)// จนทำให้; rezultigi //(tr)// ก่อให้เกิดผล @13-12-2026 13:49:41@
+ribeli [8] //(ntr)// ไม่เชื่อฟัง, กบฏ, ก่อการจลาจล; ribelo การกบฏ; ribelema หัวดื้อ, ชอบต่อต้าน; ribelulo กบฏ; popolribelo/popola ribelo {POL} การลุกฮือของประชาชน @13-12-2026 13:49:41@
+ribo [6] 1. {KUI} ลูกเกด (เคอร์แรนต์), 2. = ribujo; nigra ribo 1. แบล็กเคอร์แรนต์, 2. ต้นแบล็กเคอร์แรนต์; ruĝa ribo 1. เรดเคอร์แรนต์, 2. ต้นเรดเคอร์แรนต์; ribujo {BOT} ต้นเคอร์แรนต์ @13-12-2026 13:49:41@
+ricevi {UL} [2] //(tr)// 1. รับ, ได้รับ → akiri, gajni, 2. ได้ (คุณสมบัติ), 3. {RAD} {TEL} รับสัญญาณ; ricevo การรับ; ricevaĵo สิ่งที่ได้รับ; ricevonto/ricevanto/ricevinto ผู้รับ; riceviĝi ได้รับ, มาถึง; rericevi ได้คืน; radiricevilo/radioricevilo {RAD} เครื่องรับวิทยุ; satelitricevilo {TEL} เครื่องรับสัญญาณดาวเทียม @13-12-2026 13:49:41@
+riĉa {UL} [2] 1. {EKON} รวย, 2. มีมาก, อุดม, 3. หรูหรา, มีค่า, 4. มากมาย, อุดมสมบูรณ์; riĉo ความร่ำรวย; riĉaĵo ทรัพย์สมบัติ; riĉeco ความร่ำรวย; riĉigi //(tr)// 1. ทำให้รวย, เพิ่มพูน, 2. {TEK} เสริมสมรรถนะ (ความเข้มข้น); riĉiĝi //(ntr)// รวยขึ้น; riĉulo [w] คนรวย, เศรษฐี; malriĉa [w] 1. {EKON} จน, 2. มีน้อย; malriĉo/malriĉeco ความยากจน; malriĉigi //(tr)// ทำให้ยากจน; malriĉiĝi //(ntr)// จนลง; malriĉulo คนจน; esprimriĉa/esprimoriĉa อุดมด้วยถ้อยคำ; ideriĉa/ideoriĉa ความคิดบรรเจิด; novriĉulo เศรษฐีใหม่ @13-12-2026 13:49:41@
+ridi {UL} [2] 1. //(ntr)// หัวเราะ, 2. //(ntr)// //(f)// (สิ่งต่าง ๆ) ดูสดใส, 3. //(tr)// //(malofte)// หัวเราะเยาะ; rido เสียงหัวเราะ; ridaĉi หัวเราะเยาะ, หัวเราะคิกคัก; ridaĉo เสียงหัวเราะเยาะ; ridegi //(ntr)// หัวเราะลั่น; ridego เสียงหัวเราะลั่น; ridema ขี้หัวเราะ; rideti [w] //(ntr)// 1. ยิ้ม, 2. //(f)// (โชค) เข้าข้าง; rideto รอยยิ้ม, a) ยิ้มแย้ม, b) ยิ้มเยาะ; ridiga น่าขำ; ridigi //(tr)// ทำให้หัวเราะ; ridinda น่าหัวเราะ, น่าขัน; ridindigi //(tr)// ทำให้เป็นตัวตลก; ridindiĝi //(ntr)// กลายเป็นตัวตลก; alrideti //(tr)// ยิ้มให้; mokridi //(tr)// หัวเราะเยาะ; priridi //(tr)// หัวเราะเยาะ; satridi หัวเราะจนพอใจ; subridi หัวเราะในลำคอ; malrideti ทำหน้าบึ้ง; malrideto 1. หน้าบึ้ง, 2. {KOMP} อีโมจิหน้าบึ้ง; trudrideti ฝืนยิ้ม @13-12-2026 13:49:41@
+rifuĝi [8] //(ntr)// หลบภัย, ลี้ภัย (ไม่ควรใช้ในความหมาย "หนี" = fuĝi); rifuĝo ที่พึ่ง, การหลบภัย; rifuĝejo ที่หลบภัย; rifuĝinto [w] ผู้ลี้ภัย @13-12-2026 13:49:41@
+rifuzi [6] //(tr)// 1. ปฏิเสธ (ไม่ให้), 2. //(f)// ทำไม่ได้, ไม่ทำงาน, 3. ไม่รับ = malakcepti, 4. //(arkaismo)// สละ = rezigni; rifuzo การปฏิเสธ; rifuziĝi 1. ถูกปฏิเสธ, 2. //(evitinde)// = forrifuzi; forrifuzi //(tr)// ละทิ้ง, สละ @13-12-2026 13:49:41@
+rigardi {UL} [3] //(tr)// 1. ดู, มอง, 2. //(f)// (สิ่งของ) หันไปทาง, 3. //(f)// ตรวจดู, สืบหา, 4. //(f)// ถือว่า, มองว่า; rigarde ด้วยสายตา; rigardo การมอง, สายตา; rigardaĉi จ้องตาค้าง; rigardegi จ้องเขม็ง; rigardema ชอบสอดส่อง; antaŭrigardi {KOMP} //(tr)// ดูตัวอย่างก่อน; antaŭrigardo การดูตัวอย่าง; ĉirkaŭrigardi //(tr)// 1. มองไปรอบ ๆ, 2. = pririgardi; ekrigardi //(ntr)// ชำเลือง; ekrigardo การชำเลือง; elrigardi 1. //(ntr)// มองออกไป, 2. //(ntr)// //(arkaismo)// ดูเหมือน, 3. {BIB} //(tr)// เลือกสรร; enrigardi //(tr)// มองเข้าไป; fiksrigardi จ้องมอง; ĝurigardi //(tr)// ชื่นชม; mirrigardi มองด้วยความทึ่ง; mondrigardo โลกทัศน์; postrigardi //(tr)// มองตาม; pririgardi //(tr)// พินิจพิเคราะห์; rerigardi 1. มองย้อนกลับ, 2. มองตอบ, 3. ตรวจดูอีกครั้ง, 4. หวนรำลึก; satrigardi //(tr)// ดูจนพอใจ; subrigardi มองขึ้นไป; superrigardi //(tr)// 1. มองจากที่สูง, 2. //(f)// ควบคุมดูแล; superrigardo 1. ทัศนวิสัย, 2. {POL} การกำกับดูแล, 3. //(f)// บทสรุปภาพรวม; trarigardi //(tr)// ตรวจดูทั่ว; unuarigarde/je la unua rigardo เมื่อแรกเห็น; rigarde al 1. หันไปทาง, 2. //(frazaĵo)// เมื่อพิจารณาว่า; senrigarde al/senrigarde ĉu //(prepoziciaĵo)// โดยไม่คำนึงถึง @13-12-2026 13:49:41@
 rigida [9] แข็งทื่อ, กระด้าง @20-09-2024 20:53:04@
-rigora [x] เคร่งครัด, ไร้เมตตา → severa
-rikolti [6] //(tr)// เก็บเกี่ยว
-rilati [6] //(ntr)// มีความสัมพันธ์; rilato [w] ความสัมพันธ์
-rimarki [3] //(tr)// สังเกต
-rimedo [3] ทรัพยากร, แหล่งข้อมูล
-rimeno [9] สายรัด
-rimo [9] การสัมผัสในบทกลอน
-ringo {UL} [7] แหวน; orelringo [w] ต่างหู
-ripari [6] //(tr)// ซ่อมแซม
-ripeti {UL} [5] //(tr)// ทำซ้ำ, ทำ...อีกรอบ
-ripo [8] ซี่โครง
-ripozi {UL} [4] //(ntr)// พักผ่อน; ripozejo [w] สถานที่พักผ่อน
-riproĉi [6] //(tr)// ตำหนิ
-riski [8] //(tr)// เสี่ยง
-risorto [x] สปริง
-ritmo [8] จังหวะ
-rito [x] พิธีกรรม
-riveli [9] //(tr)// เปิดเผย, แสดงให้เห็น, (การถ่ายภาพ) ล้างรูป
-riverenci [9] //(ntr)// โค้งคำนับ; riverenco [w] การโค้งคำนับ = klinsaluto
-rivero {UL} [4] แม่น้ำ
-rivoluo [9] หมุนรอบตัวเอง, หมุน 360 องศา
-rizo [7] ข้าว
-robo [8] ชุดยาวของผู้หญิง
-roko [7] หินก้อนใหญ่
-rolo [9] บทบาท, หน้าที่
-romano [9] {BELE} นิยาย; versromano {BELE} นิยายคำกลอน; romaneca [w] ดั่งนิยาย; romanisto {BELE} นักเขียนนิยาย; krimromano  {BELE} นิยายสืบสวนสอบสวน @12-10-2024 10:15:59@
-rompi {UL} [4] //(tr)// ทำพัง, ทำเสียหาย; interrompi [w] ขัดขวาง, ขัดจังหวะ (เวลาพูด); langrompilo {LIN} วลีที่ออกเสียงให้ถูกต้องและรวดเร็วได้ยาก (เช่น ยายกินลำไย น้ำลายยายไหลย้อย)
-rondo {UL} [4] วงกลม, กลุ่มทำกิจกรรม
-ronki [8] //(ntr)// กรน
-rosmaro [x] {ZOO} วอลรัส
-roso [9] น้ำค้าง
-rosti {UL} [8] //(tr)// ปิ้ง, ย่าง
-rozo {UL} [4] ดอกกุหลาบ
-rubando [9] ริบบิ้น
-ruĝa {UL} [2] สีแดง
-ruino [9] ซากปรักหักพัง
-ruli [5] //(tr)// กลิ้ง; rulo [w] ไม้กลิ้ง
-rusto [9] สนิม; rustiĝi [w] เป็นสนิม
-ruza [7] เจ้าเล่ห์
+rigora [x] เคร่งครัด, เข้มงวด, ไร้เมตตา → severa; rigorismo ลัทธิเคร่งครัด @13-12-2026 13:49:41@
+rikolti [6] //(tr)// 1. {AGR} เก็บเกี่ยว, 2. //(f)// ได้รับผล; rikolto การเก็บเกี่ยว, ผลผลิต; rikoltaĵo พืชผลที่เก็บเกี่ยว; rikoltilo เคียว; postrikolti {AGR} เก็บรวงข้าวตก @13-12-2026 13:49:41@
+rilati [6] //(ntr)// 1. มีความสัมพันธ์ (ระหว่างบุคคล), 2. เกี่ยวข้องกับ, 3. ปฏิบัติต่อ, มองจากมุมหนึ่ง, 4. เป็นอัตราส่วน; rilato [w] 1. ความสัมพันธ์ (ระหว่างบุคคล), 2. ความเกี่ยวข้อง, 3. มุมมอง, 4. {MAT} a) อัตราส่วน, b) ความสัมพันธ์ (เซต), c) = homotetio; rilata {GRA} {MAT} {KOMP} ที่เกี่ยวข้อง, สัมพันธ์; rilate al/rilate ...-n //(prepoziciaĵo)// เกี่ยวกับ, ในแง่ของ; rilatigi เชื่อมโยง; rilatulo คนรู้จัก; rilatumo {MAT} อัตราส่วน; amrilato ความสัมพันธ์ฉันคนรัก; iarilate ในแง่หนึ่ง; interrilato ความสัมพันธ์ระหว่างกัน; interrilatigi //(tr)// เชื่อมสัมพันธ์; interrilatiĝi //(ntr)// มีความสัมพันธ์ต่อกัน; senrilata ไม่เกี่ยวข้อง; senrilate al //(prepoziciaĵo)// โดยไม่เกี่ยวกับ; ekvivalento-rilato/ekvivalentrilato/rilato de ekvivalento {MAT} ความสัมพันธ์สมมูล; idento-rilato {MAT} ความสัมพันธ์เอกลักษณ์; interna rilato {MAT} ความสัมพันธ์บนเซต; inversa rilato {MAT} ความสัมพันธ์ผกผัน; n-argumenta rilato {MAT} ความสัมพันธ์ n ตำแหน่ง; ordo-rilato {MAT} ความสัมพันธ์อันดับ @13-12-2026 13:49:41@
+rimarki [3] 1. //(tr)// สังเกต, สังเกตเห็น, 2. //(ntr)// ตั้งข้อสังเกต; rimarko ข้อสังเกต; rimarkigi //(tr)// ชี้ให้เห็น; rimarkinda น่าสังเกต, โดดเด่น @13-12-2026 13:49:41@
+rimedo [3] วิธีการ, เครื่องมือ, ทรัพยากร, แหล่งข้อมูล; antaŭrimedo มาตรการป้องกัน; ĉiurimede/ĉiarimede ด้วยทุกวิถีทาง; kontraŭrimedo มาตรการตอบโต้, ยาแก้; lastrimede เป็นทางเลือกสุดท้าย; monrimedoj ทุนทรัพย์; vivrimedo ปัจจัยในการดำรงชีพ @13-12-2026 13:49:41@
+rimeno [9] สายรัด, สายหนัง, สายพาน; kolrimeno ปลอกคอ; kondukrimeno/gvidrimeno สายจูง, บังเหียน; sekurrimeno/sekureca rimeno {TRA} เข็มขัดนิรภัย @13-12-2026 13:49:41@
+rimo [9] 1. {POE} สัมผัส (คำที่ลงท้ายเสียงเดียวกัน), 2. {POE} การสัมผัสในบทกลอน; rimi 1. {POE} //(tr)// ทำให้สัมผัส, 2. //(ntr)// //(evitinde)// = rimiĝi; rimaĵo กลอนสัมผัส; rimiĝi/interrimi/kunrimi {POE} สัมผัสกัน; rimaro/rimvortaro {POE} พจนานุกรมคำสัมผัส; aborta rimo {POE} สัมผัสไม่สมบูรณ์ (สระท้ายไม่ตรง); infanrimo/infanrimaĵo {POE} กลอนเด็ก; interna rimo {POE} สัมผัสใน; nepura rimo {POE} สัมผัสไม่สนิท; pura rimo {POE} สัมผัสสนิท; riĉa rimo {POE} สัมผัสที่ยาวเกินฐานสัมผัส; sufiksrimo {POE} สัมผัสด้วยปัจจัย; rimaranĝo {POE} ฉันทลักษณ์การสัมผัส; rimbazo {POE} ฐานสัมผัส @13-12-2026 13:49:41@
+ringo {UL} [7] 1. ห่วง, วงแหวน, 2. แหวน, 3. //(f)// สิ่งที่เป็นวง, 4. {TIP} วงกลม (เครื่องหมายเหนืออักษร), 5. {MAT} ริง (โครงสร้างพีชคณิต); ringego ห่วงใหญ่, a) ห่วงรัดถัง, b) ขอบล้อเหล็ก, c) โครงกระโปรง; subringo {MAT} ริงย่อย; ringo de n-modulaj restoklasoj {MAT} ริงของชั้นเศษเหลือ; brakringo กำไลแขน; eŭklida ringo {MAT} ริงแบบยุคลิด; hulringo {SPO} ฮูลาฮูป; jarringo/kreskoringo {BIO} วงปี; kolringo สร้อยคอ (แบบห่วง); krurringo กำไลข้อเท้า; kvocienta ringo {MAT} ริงผลหาร; nazringo 1. ห่วงจมูก (เครื่องประดับ), 2. ห่วงสนตะพาย; orelringo [w] ต่างหู; polinomringo {MAT} ริงพหุนาม; radringo {TEK} ยางล้อ; ŝtopringo {TEK} โอริง @13-12-2026 13:49:41@
+ripari [6] //(tr)// ซ่อมแซม; riparo 1. การซ่อม, 2. ส่วนที่ซ่อมแล้ว; riparaĵo ส่วนที่ซ่อมแล้ว; riparado การซ่อม; riparejo ร้านซ่อม; riparisto ช่างซ่อม; aŭtoriparejo {AUT} อู่ซ่อมรถ; neriparebla 1. ซ่อมไม่ได้, 2. //(f)// แก้ไขไม่ได้ @13-12-2026 13:49:41@
+ripeti {UL} [5] //(tr)// ทำซ้ำ, ทำ...อีกรอบ, พูดซ้ำ; ripetiĝi //(ntr)// เกิดซ้ำ; antaŭripeti //(tr)// ซ้อม, ท่องจำ; mokripeti //(tr)// ล้อเลียน @13-12-2026 13:49:41@
+ripo [8] 1. {ANA} ซี่โครง, 2. //(f)// โครงค้ำ; ripaĵo 1. เนื้อซี่โครง, 2. ลายร่อง @13-12-2026 13:49:41@
+ripozi {UL} [4] //(ntr)// 1. พักผ่อน, 2. นอนนิ่ง, 3. {POE} //(f)// นอนในหลุมศพ; ripozo การพักผ่อน; ripozejo [w] 1. สถานที่พักผ่อน, 2. หลุมศพ; ripozigi //(tr)// 1. ให้พัก, 2. ฝัง (ศพ); senripoze ไม่หยุดพัก @13-12-2026 13:49:41@
+riproĉi [6] //(tr)// ตำหนิ, ติเตียน; riproĉa เชิงตำหนิ; riproĉo คำตำหนิ; riproĉinda น่าตำหนิ; neriproĉinda/senriproĉa ไม่มีที่ติ; konsciencriproĉo ความรู้สึกผิด @13-12-2026 13:49:41@
+riski [8] //(tr)// 1. เสี่ยง, เอาไปเสี่ยง, 2. เสี่ยงต่อ (เหตุร้าย), 3. กล้าทำ; riska เสี่ยง; risko ความเสี่ยง; riskema ชอบเสี่ยง; malriskema ไม่ชอบเสี่ยง; senriska ปลอดภัย, ไม่มีความเสี่ยง @13-12-2026 13:49:41@
+risorto [x] 1. {MAS} สปริง, ลาน, 2. กลไกสปริง; risorti 1. ติดสปริง, 2. ยืดหยุ่นแบบสปริง; risortaro {AUT} ระบบกันสะเทือน; risortiĝi เด้งกลับ @13-12-2026 13:49:41@
+ritmo [8] 1. {MUZ} จังหวะ, 2. {POE} จังหวะ (ฉันทลักษณ์) @13-12-2026 13:49:41@
+rito [x] 1. พิธีกรรม, 2. {BIO} พฤติกรรมพิธีกรรม (ของสัตว์); ritaro 1. {REL} ชุดพิธีกรรม, 2. //(evitinde)// ขั้นตอนพิธีกรรม; malnovritano {KRI} ผู้นับถือนิกายจารีตเก่า (รัสเซีย); ritlibro {REL} หนังสือพิธีกรรม @13-12-2026 13:49:41@
+riveli [9] //(tr)// 1. {FOT} ล้างรูป, 2. เปิดเผย, แสดงให้เห็น (ควรใช้ aperigi, malkaŝi, malkovri มากกว่า); rivelilo {FOT} น้ำยาล้างรูป @13-12-2026 13:49:41@
+riverenco [9] การโค้งคำนับ = klinsaluto; riverenci [w] //(x)// โค้งคำนับ, ถอนสายบัว @13-12-2026 13:49:41@
+rivero {UL} [4] 1. {GEOG} แม่น้ำ, 2. //(f)// สายธาร (ของสิ่งที่ไหลหลั่ง); riverego {GEOG} แม่น้ำใหญ่; rivereto {GEOG} ลำธาร; Blua Rivero {GEOG} แม่น้ำแยงซี; Ĉiela Rivero {AST} ทางช้างเผือก; Flava Rivero {GEOG} แม่น้ำเหลือง (หวงเหอ); Perlorivero {GEOG} แม่น้ำจูเจียง; Ruĝa Rivero {GEOG} แม่น้ำแดง @13-12-2026 13:49:41@
+rivoluo [9] 1. {MAT} {FIZ} การหมุนรอบตัวเองครบรอบ, หมุน 360 องศา, 2. {TEK} การหมุนรอบแกน, 3. {AST} การโคจรครบรอบ; rivolua 1. เกี่ยวกับการหมุน, 2. {MAT} (ทรง พื้นผิว) ที่เกิดจากการหมุน; rivolui หมุนรอบ, โคจร @13-12-2026 13:49:41@
+rizo [7] {AGR} {BOT} {KUI} ข้าว; rizkampo/rizejo {AGR} นาข้าว; glua rizo {AGR} {KUI} ข้าวเหนียว @13-12-2026 13:49:41@
+robo [8] {TEKS} ชุดยาว, a) เสื้อคลุมยาว, b) ชุดยาวของผู้หญิง, ชุดเดรส; negliĝa robo/nokta robo/ĉambra robo {TEKS} เสื้อคลุมอยู่บ้าน @13-12-2026 13:49:41@
+roko [7] 1. หินก้อนใหญ่, โขดหิน, 2. //(evitinde)// {GEOL} = rokaĵo 2; roka เป็นหิน; rokaĵo 1. สวนหิน, 2. {GEOL} หิน (ชนิดหิน) @13-12-2026 13:49:41@
+rolo [9] 1. {KIN} {TEA} บทบาท (ในละคร), 2. //(f)// บทบาท, หน้าที่; roli 1. รับบท, 2. มีบทบาท; rolisto {KIN} {TEA} นักแสดง; rolulo {BELE} {KIN} {TEA} ตัวละคร; ĉefrolulo {BELE} {KIN} {TEA} ตัวเอก @13-12-2026 13:49:41@
+romano [9] {BELE} นิยาย; versromano {BELE} นิยายคำกลอน; romaneca [w] ดั่งนิยาย; romanisto {BELE} นักเขียนนิยาย; krimromano {BELE} นิยายสืบสวนสอบสวน @12-10-2024 10:15:59@
+rompi {UL} [4] //(tr)// 1. ทำพัง, ทำแตก, หัก, 2. //(f)// ขัดจังหวะ = interrompi, 3. //(f)// ทำให้ยอมแพ้; rompo การหัก, การแตก, การแตกหัก; rompebla แตกง่าย; rompiĝema เปราะ; rompiĝi แตก, หัก; rompita 1. แตก, หัก, 2. ยุติ, 3. พ่ายแพ้, หมดแรง, 4. (เส้น) หักเห; rompitaĵo เศษ; derompi //(tr)// หักออก; disrompi //(tr)// ทำแตกละเอียด; disrompiĝi แตกกระจาย; enrompi {RET} บุกรุก, งัดแงะ; enrompo {RET} //(f)// การบุกรุก; interrompi [w] //(tr)// 1. ขัดขวาง, ขัดจังหวะ, 2. ขัดจังหวะ (เวลาพูด); nerompebla ไม่มีวันแตก; seninterrompa/neinterrompita ต่อเนื่อง, ไม่หยุด; senrompa ต่อเนื่อง; trarompi ฝ่าทะลุ; kaprompa ยากจนปวดหัว; kolrompa เสี่ยงอันตราย; kvietrompa รบกวนความสงบ; langorompa ออกเสียงยาก; langrompilo/langorompilo {LIN} วลีที่ออกเสียงให้ถูกต้องและรวดเร็วได้ยาก (เช่น ยายกินลำไย น้ำลายยายไหลย้อย); murrompilo {MIL} ไม้กระทุ้งประตู; ŝiprompiĝo เรือแตก; ŝiprompulo ผู้รอดจากเรือแตก @13-12-2026 13:49:41@
+rondo {UL} [4] 1. วงกลม, สิ่งที่เป็นวง, 2. วัฏจักร, 3. เส้นทางตรวจตรา, 4. //(arkaismo)// {MAT} วงกลม, 5. กลุ่ม, วงการ, กลุ่มทำกิจกรรม, 6. ยก (การแข่งขัน); ronda 1. กลม, 2. {MAT} (จำนวน) เต็ม, ปัดเศษ; rondigi //(tr)// 1. ทำให้กลม, 2. {MAT} ปัดเศษ; trafikrondo {TRA} วงเวียน; trafikrondeto {TRA} วงเวียนเล็ก @13-12-2026 13:49:41@
+ronki [8] //(ntr)// 1. กรน, 2. ส่งเสียงฮึดฮัด; ronk (เสียงกรน) @13-12-2026 13:49:41@
+rosmaro [x] {ZOO} วอลรัส @13-12-2026 13:49:41@
+roso [9] {MET} น้ำค้าง; rosumo ไอน้ำเกาะ @13-12-2026 13:49:41@
+rosti {UL} [8] //(tr)// 1. {KUI} ปิ้ง, ย่าง, อบ, 2. //(f)// แผดเผา; rostaĵo {KUI} อาหารปิ้งย่าง; rostiĝi {KUI} ถูกปิ้ง, สุก; rostilo เครื่องปิ้ง; subrosti/rosteti {KUI} ปิ้งพอเหลือง; rostpano {KUI} ขนมปังปิ้ง; kradrosti {KUI} //(tr)// ย่างบนตะแกรง; kradrostilo {KUI} ตะแกรงย่าง @13-12-2026 13:49:41@
+rozo {UL} [4] ดอกกุหลาบ; roza 1. เกี่ยวกับกุหลาบ, 2. สีชมพู, 3. //(f)// สดใส, มองโลกในแง่ดี; rozeto 1. กุหลาบดอกเล็ก, 2. {HER} {HIS} ดอกจันทน์ (เครื่องหมายยศ); rozujo/rozarbeto {BOT} ต้นกุหลาบ; rozkolora 1. สีชมพู, 2. //(f)// มองแต่ด้านดี; akva rozo/akvorozo บัวสาย; centfolia rozo {HOR} กุหลาบร้อยกลีบ; duŝrozo/duŝorozo ฝักบัว; jeriĥorozo/jeriĥa rozo {BOT} กุหลาบเจริโค; marrozoj {ZOO} = maranemonoj; ŝprucrozo หัวฉีด, ฝักบัว; ventorozo/ventrozo {GEOG} {TIP} เข็มทิศลม (ผังทิศ) @13-12-2026 13:49:41@
+rubando [9] 1. {TEKS} ริบบิ้น, 2. ผ้าพันแผล, 3. //(f)// แถวยาวต่อเนื่อง; brakrubando ปลอกแขน; ŝtrumpa rubando {TEKS} สายรัดถุงน่อง @13-12-2026 13:49:41@
+ruĝa {UL} [2] สีแดง; ruĝo สีแดง; ruĝiĝi 1. กลายเป็นสีแดง, 2. หน้าแดง (เขิน โกรธ); ruĝiĝema ขี้อาย, หน้าแดงง่าย; transruĝa 1. {FIZ} อินฟราเรด, 2. {TEK} ที่ใช้อินฟราเรด @13-12-2026 13:49:41@
+ruino [9] 1. {ARKE} ซากปรักหักพัง, 2. //(f)// ความพินาศ, ความล้มละลาย; ruina ปรักหักพัง; ruinaĵo {ARKE} ซากปรักหักพัง; ruinigi 1. ทำให้พัง, 2. //(f)// ทำลาย, 3. //(f)// ทำให้ล้มละลาย; ruiniĝo ความพินาศ, การล่มสลาย @13-12-2026 13:49:41@
+ruli [5] //(tr)// 1. กลิ้ง, 2. {KOMP} รัน (โปรแกรม); rula ที่กลิ้ง, มีล้อ; rulo [w] 1. ไม้กลิ้ง, ลูกกลิ้ง, 2. {KOMP} การกลิ้ง, การรันโปรแกรม, 3. = rulaĵo; rulado 1. การกลิ้ง, 2. {MUZ} เสียงรัว, 3. {KOMP} การรันโปรแกรม, 4. {MAR} การโคลงเคลง (ของเรือ); rulaĵo 1. ม้วน, 2. {KUI} อาหารม้วน; ruliĝi กลิ้ง, a) กลิ้งไป, b) {TRA} แล่นบนล้อ, c) ม้วน, d) {AVI} {MAR} โคลง; deruli //(tr)// กลิ้งลง; deruliĝi //(ntr)// กลิ้งตก; disruli คลี่ม้วน; forruli กลิ้งออกไป; kunruli ม้วนเข้าด้วยกัน; kunruliĝi ขดตัว; kunrulo {KOMP} การทำงานพร้อมกัน; rulĵeti กลิ้งลง; rultempa {KOMP} ขณะรันโปรแกรม; rulumi {KOMP} เลื่อนหน้าจอ (สกรอลล์); rulumskalo {KOMP} แถบเลื่อน @13-12-2026 13:49:41@
+rusto [9] {KEM} สนิม; rusta เป็นสนิม; rusti //(ntr)// = rustiĝi; rustiĝi [w] //(ntr)// 1. เป็นสนิม, 2. //(f)// ทื่อ, ไม่คล่องเหมือนก่อน @13-12-2026 13:49:41@
+ruza [7] เจ้าเล่ห์; ruzi //(ntr)// ใช้เล่ห์; ruzo/ruzaĵo เล่ห์กล; ruzulo คนเจ้าเล่ห์; superruzi //(tr)// หลอกได้, ใช้เล่ห์เหนือกว่า @13-12-2026 13:49:41@
+
 <!-- S -->
 sabato {UL} [5] วันเสาร์
 sablo {UL} [7] ทราย; sablero [w] เม็ดทราย
@@ -2438,156 +2436,155 @@ svingi [8] //(tr)// แกว่ง
 ŝuti {UL} [8] //(tr)// 1. เท, โปรย (เฉพาะของที่ไม่ใช่ของเหลว เช่น ทราย เมล็ดพืช), 2. //(f)// ให้มากมาย, โปรยปราย, 3. {KOMP} ถ่ายโอนข้อมูลจำนวนมาก, ดัมพ์ข้อมูล; ŝutilo พลั่วฝัดข้าว; alŝuti [w] //(tr)// 1. เทเพิ่ม, เทเข้า, 2. {KOMP} อัปโหลด; ĉirkaŭŝuti //(tr)// เทล้อมรอบ, โปรยรอบ ๆ; disŝuti เทกระจาย, ทำหกกระจาย; elŝuti [w] //(tr)// 1. เทออก, 2. {KOMP} ดาวน์โหลด; elŝutejo {KOMP} พื้นที่ดาวน์โหลด; superŝuti [w] //(tr)// 1. เทจนท่วม, เทจนล้น, ล้น, 2. //(f)// ให้มากเกิน; surŝuti เทลงบน, โรยหน้า @13-12-2026 11:27:30@
 ŝvebi [7] //(ntr)// 1. ลอย (อยู่ในอากาศ), ล่องลอย, a) ร่อน (ปีกกางนิ่งหรือดับเครื่อง), b) ลอยฟุ้ง, แผ่ซ่านในอากาศ, 2. วนเวียนอยู่ในความคิดหรือความทรงจำ, 3. //(f)// ยังไม่แน่นอน, ยังไม่ตัดสินใจ; ŝvebo 1. การลอย, 2. {POE} การยอมให้พยางค์ไม่เน้นอยู่ในตำแหน่งเน้นของบทกวี; ĉirkaŭŝvebi //(tr)// ลอยวนรอบ; disŝvebi //(ntr)// ลอยฟุ้งกระจาย; forŝvebi ลอยหายไป; preterŝvebi/traŝvebi ลอยผ่านไป; flugŝvebi ร่อน = glisisori @13-12-2026 11:27:30@
 ŝveli {UL} [7] //(ntr)// 1. บวม, นูน, พอง, ขยายตัว, 2. //(f)// (อารมณ์) เอ่อล้น, 3. //(f)// เพิ่มขึ้น, ทวีขึ้น; ŝvela บวม, พอง; ŝvelo การบวม, การพองตัว; ŝvelaĵo ส่วนที่บวม, ก้อนบวม, ปูด; ŝveligi //(tr)// ทำให้บวม, ทำให้พอง; malŝveli //(ntr)// ยุบบวม, หดลง, ลดลง; malŝvelo การยุบตัว, การลดลง; akvoŝvelo {MED} อาการบวมน้ำ = edemo; brustoŝveli //(frazaĵo)// ยืดอก, วางมาด, คุยโว; frostoŝvelo {MED} ผื่นบวมจากอากาศหนาวจัด; sangoŝvela บวมแดง (เพราะเลือดคั่ง) @13-12-2026 11:27:30@
-ŝvito {UL} [7] เหงื่อ; ŝviti [w] //(ntr)// 1. {FIZL} เหงื่อออก, 2. //(f)// ทำงานหนัก, เหนื่อยจนเหงื่อตก; ŝvitejo ห้องอบไอน้ำ, ห้องซาวน่า = saŭno; ŝvitero/ŝvitguto หยดเหงื่อ; ŝvitiga {MED} ที่ทำให้เหงื่อออก, (งาน) หนักจนเหงื่อตก; ŝvitiĝi 1. เหงื่อเริ่มออก, เหงื่อท่วมตัว, 2. //(pri likvaĵo)// ซึม, ไหลซึม; elŝviti ขับเหงื่อออก, ขับซึมออกมา @13-12-2026 11:27:30@
-<!-- T -->
-tabako [7] ยาสูบ, ยาเส้น
-tabelo [7] ตาราง
-tablo {UL} [3] โต๊ะ; skribotablo [w] โต๊ะเขียนหนังสือ, โต๊ะทำงาน
-tabulo {UL} [6] กระดาน
-tago {UL} [5] วัน; tage [w] ในเวลากลางวัน; ĉiutage [w] ทุกวัน; naskiĝtago [w] วันเกิด
-tajli [8] //(tr)// แต่ง(รูปร่าง), ตัดแต่ง
-tajloro {UL} [8] ช่างตัดเสื้อ
-tajpi [9] //(tr)// พิมพ์; tajpilo [w] พิมพ์ดีด
+ŝviti [7] //(ntr)// 1. {FIZL} เหงื่อออก, 2. //(f)// ทำงานหนัก, เหนื่อยจนเหงื่อตก; ŝvito {UL} [w] เหงื่อ; ŝvitejo ห้องอบไอน้ำ, ห้องซาวน่า = saŭno; ŝvitero/ŝvitguto หยดเหงื่อ; ŝvitiga {MED} ที่ทำให้เหงื่อออก, (งาน) หนักจนเหงื่อตก; ŝvitiĝi 1. เหงื่อเริ่มออก, เหงื่อท่วมตัว, 2. //(pri likvaĵo)// ซึม, ไหลซึม; elŝviti ขับเหงื่อออก, ขับซึมออกมา @13-12-2026 11:27:30@
+<!-- T -->tabako [7] 1. ยาสูบ, ยาเส้น, 2. {BOT} ต้นยาสูบ = nikotiano; tabakujo ซองยาเส้น, กล่องยาสูบ; flartabako/naztabako ยานัตถุ์; fumtabako ยาเส้นสำหรับสูบ; maĉtabako ยาเส้นสำหรับเคี้ยว @13-12-2026 14:32:46@
+tabelo [7] 1. {HIS} แผ่นจารึก (โบราณ), 2. {TIP} ตาราง, 3. {KOMP} แถวลำดับ (อาร์เรย์); tabelvorto {GRA} คำในตารางสหสัมพันธ์ (เช่น kio, tie, neniu); enhavtabelo {TIP} สารบัญ; hortabelo ตารางเวลา; vertabelo/tabelo de vereco {MAT} ตารางค่าความจริง @13-12-2026 14:32:46@
+tablo {UL} [3] โต๊ะ; tablestro หัวหน้าพ่อบ้าน; tableto โต๊ะเล็ก; altabliĝi/ĉetabliĝi นั่งลงที่โต๊ะ; surtabligi //(tr)// ยกมาเสิร์ฟ, วางบนโต๊ะ; desegnotablo โต๊ะเขียนแบบ; furaĝotablo {AGR} โต๊ะวางอาหารสัตว์; labortablo 1. โต๊ะทำงาน, 2. {KOMP} เดสก์ท็อป; montrotablo {EKON} โต๊ะแสดงสินค้า; skribotablo/skribtablo [w] โต๊ะเขียนหนังสือ, โต๊ะทำงาน; tualettablo/spegultablo โต๊ะเครื่องแป้ง; vendotablo เคาน์เตอร์ขายของ; verŝotablo/verŝtablo เคาน์เตอร์บาร์; vitrotablo ตู้กระจกแนวนอน; komuna tablo 1. โต๊ะอาหารรวม, 2. อาหารชุดตามเวลา (ของโรงแรม); ronda tablo //(frazaĵo)// การประชุมโต๊ะกลม @13-12-2026 14:32:46@
+tabulo {UL} [6] กระดาน, แผ่นไม้, a) {KON} แผ่นไม้ (ก่อสร้าง), b) แผ่นรอง, ชั้น, c) {PED} {KOMP} กระดานเขียน, d) ป้าย, e) {SPO} กระดาน (เกม); tabulaĵo แผ่นไม้บุผนัง; tabuleto 1. แผ่นไม้เล็ก, 2. กระดานชนวน, ป้ายเล็ก; anonctabulo กระดานประกาศ; argiltabulo {TIP} แผ่นดินเหนียวจารึก; aviztabulo ป้ายประกาศทางการ; celtabulo เป้ายิง; gladotabulo โต๊ะรีดผ้า; haktabulo/tranĉtabulo {KUI} เขียง; memortabulo แผ่นป้ายที่ระลึก; neĝtabulo {SPO} สโนว์บอร์ด; pastabulo สะพานไม้กระดาน; pinĉtabulo คลิปบอร์ด; plonĝtabulo/plonĝotabulo {SPO} กระดานกระโดดน้ำ; pritabuli {KON} ปูไม้กระดาน; rultabulo {SPO} สเก็ตบอร์ด; saltotabulo {SPO} กระดานสปริง; savtabulo 1. {MED} กระดานช่วยชีวิต, 2. //(frazaĵo)// ทางรอดสุดท้าย; skribtabulo กระดานดำ, กระดานชนวน; surftabulo/surfotabulo {SPO} กระดานโต้คลื่น; vakstabulo {TIP} แผ่นขี้ผึ้งสำหรับเขียน; veltabulo {SPO} กระดานวินด์เซิร์ฟ @13-12-2026 14:32:46@
+tago {UL} [5] 1. กลางวัน, 2. วัน (24 ชั่วโมง), 3. {KAL} วันที่; taga 1. ตอนกลางวัน, 2. (ในคำประสม) ...วัน; tage [w] ในเวลากลางวัน; tagiĝi ฟ้าสาง, รุ่งเช้า; antaŭtago/antaŭa tago วันก่อนหน้า; ĉi-tage //(malofte)// วันนี้; ĉiutaga/tagtaga 1. ประจำวัน, 2. ธรรมดา, จำเจ; ĉiutage [w] ทุกวัน; ĉiutagaĵo เรื่องธรรมดาประจำวัน; ĉiutageco ความจำเจ, ชีวิตประจำวัน; supertago {KAL} วันอธิกสุรทิน (29 กุมภาพันธ์); Dankotago {KAL} วันขอบคุณพระเจ้า; naskiĝtago {KAL} [w] วันเกิด; sekvatage ในวันรุ่งขึ้น; posta tago/sekvanta tago วันถัดไป; unutaga หนึ่งวัน, ชั่วคราว; tage kaj nokte //(frazaĵo)// ทั้งวันทั้งคืน @13-12-2026 14:32:46@
+tajli [8] {TEK} //(tr)// ตัดแต่ง (รูปร่าง), สลัก, เจียน; entajlo {TEK} รอยแกะสลัก @13-12-2026 14:32:46@
+tajloro {UL} [8] {TEKS} ช่างตัดเสื้อ; tajlora เกี่ยวกับการตัดเสื้อ; tajlori 1. ตัดเสื้อ, 2. ปรับแต่งให้เหมาะ; tajlorejo ร้านตัดเสื้อ @13-12-2026 14:32:46@
+tajpi [9] {TEK} {TIP} //(tr)// พิมพ์ (ด้วยแป้นพิมพ์) (หรือใช้ enklavi, maŝinskribi); tajperaro คำพิมพ์ผิด; tajpaĵo ข้อความที่พิมพ์; tajpilo {TEK} [w] เครื่องพิมพ์ดีด; tajpisto พนักงานพิมพ์ดีด @13-12-2026 14:32:46@
 taksi [7] //(tr)// ประเมิน, ประเมินค่า, //(ark)// เห็นคุณค่า; takso การประเมิน, การประเมินค่า; mistaksi //(tr)// ตัดสินผิด, พิจารณาผิด; netaksebla/nesubtaksebla ประเมินค่าไม่ได้; pritaksi//(tr)// ประเมิน, ประมาณ, พิจารณา; subtaksi //(tr)// ประเมินต่ำกว่า; supertaksi //(tr)// ประเมินมากเกินไป @03-11-2024 11:28:16@
-taksio [x] รถแท็กซี่
-takto [9] {MUZ} จังหวะ → ritmo
-talento [x] ความสามารถพิเศษ
-talio [9] เอว → kokso, → brusto
-tamburo [x] กลอง
-tamen {UL} [1] //(kon)// อย่างไรก็ตาม
-tamtamo [x] กลองทอม
-tani [x] //(tr)// ฟอก (หนัง)
-tapeto [9] กระดาษบุผนัง
-tapiŝo {UL} [7] พรม
-tarifo [9] พิกัดราคา
-tasko [7] งาน, สิ่งที่ได้รับมอบหมายให้ทำ; hejmtasko [w] การบ้าน
-taso [6] แก้วดื่มน้ำ
-taŭga {UL} [6] เหมาะสม → deca
-tavolo [x] ชั้น → etaĝo
-teamo [x] ทีม → skipo
-teatro [8] โรงละคร; teartaĵo [w] การแสดงละคร, ละคร
-tedi [8] //(tr)// ทำให้...รู้สึกน่าเบื่อ → enui
-tegi [8] //(tr)// ปู, ทา, คลุม
-tegmento {UL} [6] หลังคา
-tegolo [9] แผ่นกระเบื้องมุงหลังคา
-teĥniko [9] เทคนิค
-tekniko [x] เทคนิค = teĥniko
-teksi [7] //(tr)// ทอ; teksaĵo [w] ผ้าดิบ
-teksto [9] ข้อความ
-telefono [6] โทรศัพท์; poŝtelefono [w] โทรศัพท์มือถือ
-telegrafo [7] โทรเลข
-telegramo [8] โทรสาร
-telero {UL} [5] จาน
-televidi [9] //(ntr)// ดูโทรทัศน์; televido/televidilo [w] โทรทัศน์
-temo [7] หัวข้อ; temi [w] //(ntr)// ในหัวข้อ
-temperaturo [8] อุณหภูมิ
-tempesto [8] พายุ (ฝน หิมะ หรือทราย) → ŝtormo
-tempo {UL} [2] เวลา
-tendenco [9] แนวโน้ม
-tendo [8] เต้นท์; tendumi
-tenera [9] อ่อนโยน, นิ่มนวล
-teni {UL} [2] //(tr)// ถือ, รักษา, เก็บไว้; elteni [w] อดทน; deteni [9] งดออกเสียง; subteni [w] สนับสนุน
-teniso [x] เทนนิส
-tenti {UL} [7] //(tr)// ล่อลวง, ชักนำไปในทางที่ผิด
-teo {UL} [x] น้ำชา
-teorio [8] ทฤษฎี
-teraso [9] ระเบียง
-tereno [8] ที่ดิน
-teritorio [9] อาณาบริเวณ, ดินแดน
-termometro [9] เทอร์มอมิเตอร์
-terni [9] //(ntr)// จาม
-tero {UL} [2] แผ่นดิน, โลก
-teruro {UL} [5] ความกลัว, ความน่าหวาดกลัว
-testudo [9] เต่า
-tezo [x] วิทยานิพนธ์
-tia {UL} [1] //(adj)// เช่นนั้น, แบบนั้น, อย่างนั้น
-tial {UL} [1] //(adv)// ด้วยเหตุนั้น
-tiam {UL} [1] //(adv)// เวลานั้น, ตอนนั้น
-tie {UL} [1] //(adv)// ที่นั้น; ĉi tie/tie ĉi [w] ที่นี่
-tiel {UL} [1] //(adv)// ด้วยวิธีนั้น, อย่างนั้น, อย่างที่
-ties {UL} [9] //(pro)// ของคนนั้น, ของสิ่งนั้น
-tigo [9] กิ่งไม้, แขนง, ก้าน
-tigro [9] {ZOO} เสือ
-tikli [9] //(tr)// จั๊กจี้
-timi {UL} [3] //(tr)// กลัว; timo [w] ความกลัว; timema [w] ขี้กลัว
-tineo [x] {ZOO} ผีเสื้อกลางคืน
-tinkturo [9] สีย้อมผ้า; tinkturi [w] //(tr)// ย้อม
-tinti [9] //(ntr)// เสียงกรุ๊งกริ๊ง
-tio {UL} [1] //(pro)// สิ่งนั้น; ĉi tio/tio ĉi [w] สิ่งนี้
-tiom {UL} [1] //(adv)// จำนวนนั้น, ปริมาณนั้น
-tipo [8] ชนิด, ประเภท
-tiri {UL} [3] //(tr)// ดึง, ลาก; altiri [w] //(tr)// ดึงไป, ลากไป
-titolo [7] หัวเรื่อง, ชื่อเรื่อง, ไตเติ้ล
-tiu {UL} [1] //(pro)// สิ่งนั้น, คนนั้น, //(adj)// ...นั้น; ĉi tiu/tiu ĉi [w] //(pro)// สิ่งนี้, คนนี้, //(adj)// ĉi tiu/tiu ĉi ...นี้;
-toleri [7] //(tr)// อดทน, อดกลั้น → pacienco
-tolo {UL} [6] ผ้าลินิน, ผ้าฝ้าย
-tomato [9] มะเขือเทศ
-tombo {UL} [7] หลุมฝังศพ; tombejo [w] สุสาน; entombigi [w] ฝัง (ศพ)
-tondi {UL} [5] //(tr)// ตัด (ด้วยกรรไกร); tondilo [w] กรรไกร
-tondro {UL} [7] เสียงฟ้าร้อง; tondri [w] //(ntr)// ฟ้าร้อง
-tono [8] โทนเสียง
-tordi [8] //(tr)// บิด (ผ้า); troda [w] บิดเบี้ยว, คด; distrodi [w] //(tr)// //(f)// ทำผิดพลาด; eltordi [w] //(tr)// //(f)// เค้น (เอาบางอย่าง)
-torento [9] กระแสน้ำ
-torto [9] ขนมเค้กทอร์เท
-tra {UL} [1] //(prep)// ทะลุผ่าน, ตลอด
-tradicio [9] ประเพณีนิยม
-traduki {UL} [7] //(tr)// แปล; tradukisto [w] นักแปล
+taksio [x] {AUT} {TRA} รถแท็กซี่; taksiejo {TRA} จุดจอดแท็กซี่; taksiisto คนขับแท็กซี่; akvotaksio {TRA} เรือแท็กซี่ @13-12-2026 14:32:46@
+takto [9] 1. {MUZ} จังหวะ → ritmo, 2. //(evitinde)// ห้องเพลง = mezuro, 3. เสียงเคาะเป็นจังหวะ, 4. //(f)// กาลเทศะ, ความรู้จักกาลเทศะ; takta 1. ตามจังหวะ, 2. รู้กาลเทศะ; laŭtakta ตามจังหวะ; samtakta จังหวะเดียวกัน; sentakta ไม่รู้กาลเทศะ @13-12-2026 14:32:46@
+talento [x] 1. ความสามารถพิเศษ, พรสวรรค์, 2. //(evitinde)// {HIS} = talanto; talenta มีพรสวรรค์; talentulo คนมีพรสวรรค์; sentalenta ไร้พรสวรรค์; sentalenteco การไร้พรสวรรค์; sentalentulo คนไร้พรสวรรค์ @13-12-2026 14:32:46@
+talio [9] เอว → kokso, → brusto; talivesto {TEKS} เสื้อสั้นเหนือเอว @13-12-2026 14:32:46@
+tamburo [x] {MUZ} กลอง; tamburi 1. //(ntr)// ตีกลอง, เคาะเป็นจังหวะ, 2. //(tr)// ตีกลองประกาศ; tamburisto มือกลอง; tamburumo {ARKI} ฐานโดม (รูปกลอง); oreltamburo แก้วหู = timpano @13-12-2026 14:32:46@
+tamen {UL} [1] //(kon)// อย่างไรก็ตาม, ถึงกระนั้น; tamena //(malofte)// ที่มีอยู่ทั้ง ๆ ที่...; tameni แย้ง, โต้แย้ง @13-12-2026 14:32:46@
+tamtamo [x] 1. {MUZ} ฆ้อง (จีน), 2. เสียงฆ้อง IMG:[https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tam-tam_P1490107_Expander_%28UA%29_%2816358658285%29.jpg/500px-Tam-tam_P1490107_Expander_%28UA%29_%2816358658285%29.jpg]; tamtami //(ntr)// 1. ตีฆ้อง, 2. //(f)// ป่าวประกาศเอิกเกริก @13-12-2026 14:32:46@
+tani [x] {TEK} //(tr)// ฟอก (หนัง); tanilo {TEK} สารฟอกหนัง (แทนนิน); tanisto {TEK} ช่างฟอกหนัง; tanejo {TEK} โรงฟอกหนัง @13-12-2026 14:32:46@
+tapeto [9] {TEKS} วอลเปเปอร์, กระดาษบุผนัง; tapeti {TEKS} //(tr)// บุผนัง @13-12-2026 14:32:46@
+tapiŝo {UL} [7] {TEKS} พรม; tapiŝi //(tr)// 1. ปูพรม, 2. //(f)// ปกคลุม (เหมือนพรม); herbotapiŝo {HOR} สนามหญ้า; kurtapiŝo {SPO} ลู่วิ่งไฟฟ้า; balai sub la tapiŝon //(frazaĵo)// ซุกไว้ใต้พรม, ปกปิด @13-12-2026 14:32:46@
+tarifo [9] {EKON} พิกัดอัตรา, อัตราค่าบริการ; tarifi {EKON} //(tr)// กำหนดอัตรา @13-12-2026 14:32:46@
+tasko [7] 1. งานที่ได้รับมอบหมาย, 2. หน้าที่, ภาระ, 3. {KOMP} = procezo; taski //(tr)// มอบหมาย; taskigi 1. กำหนดเป็นงาน, 2. //(evitinde)// = taski; taskaro รายการงาน; taskiĝi //(ntr)// รับภาระ; hejmtasko {PED} [w] การบ้าน; plurtaskado {KOMP} การทำงานหลายงานพร้อมกัน @13-12-2026 14:32:46@
+taso [6] 1. ถ้วย (ชา กาแฟ), 2. ปริมาณหนึ่งถ้วย, 3. {KUI} ถ้วยตวง (ราว 150 มล.) → glaso; pesiltaso จานตาชั่ง; subtaso จานรองถ้วย @13-12-2026 14:32:46@
+taŭgi {UL} [6] //(ntr)// 1. เหมาะ, ใช้ได้ (สำหรับ), 2. มีความสามารถ (ทำสิ่งใด), 3. //(evitinde)// = konformi; taŭga เหมาะสม → deca; taŭge อย่างเหมาะสม; taŭgigi ทำให้เหมาะ; maltaŭga/sentaŭga ไม่เหมาะ, ใช้ไม่ได้; sentaŭgulo คนไม่ได้เรื่อง @13-12-2026 14:32:46@
+tavolo [x] 1. ชั้น (ของสาร) → etaĝo, 2. {POL} ชนชั้น (สังคม); tavoleto ชั้นบาง; tavoligi //(tr)// เรียงเป็นชั้น; globtavolo {MAT} ส่วนของทรงกลมระหว่างระนาบขนาน; tertavolo {GEOL} ชั้นดิน; subtavolo 1. ชั้นล่าง, 2. {LIN} รากฐานเดิม (ภาษาพื้นถิ่นเดิม) @13-12-2026 14:32:46@
+teamo [x] {SPO} ทีม → skipo (หรือใช้ ludantaro); teama ของทีม, เป็นทีม; samteamano {SPO} เพื่อนร่วมทีม @13-12-2026 14:32:46@
+teatro [8] 1. {TEA} {POL} ศิลปะการละคร, 2. {TEA} โรงละคร = teatrejo, 3. //(f)// ผู้ชม, 4. ละคร = teatraĵo; teatra 1. {TEA} เกี่ยวกับละคร, 2. //(f)// เสแสร้ง, ละครเกินไป; teatraĵo {TEA} [w] บทละคร, การแสดงละคร; teatrejo {ARKI} {TEA} โรงละคร; filmteatro/kinoteatro {KIN} //(arkaismo)// โรงภาพยนตร์; ombroteatro {TEA} หนังตะลุง, ละครเงา; pupteatro/pupa teatro {TEA} ละครหุ่น; varietea teatro {TEA} โรงละครวาไรตี้ @13-12-2026 14:32:46@
+tedi [8] //(tr)// ทำให้เบื่อ, ทำให้รำคาญ → enui; teda น่าเบื่อ; tedo ความเบื่อหน่าย; tediĝi //(ntr)// เบื่อ @13-12-2026 14:32:46@
+tegi [8] //(tr)// 1. คลุม, หุ้ม (ด้วยผ้า), 2. เคลือบ, ปู, ทา (จนเป็นเนื้อเดียว); tego สิ่งที่หุ้ม, ปลอก; tegilo = tego; tegaĵo 1. ชั้นเคลือบ, สิ่งที่บุ, 2. {MAT} เปลือกหุ้ม (closure); kusentego/kusentegilo ปลอกหมอน @13-12-2026 14:32:46@
+tegmento {UL} [6] {KON} หลังคา; tegmenti //(tr)// 1. มุงหลังคา, 2. //(f)// ครอบคลุม (หลายองค์กร หลายหัวข้อ); subtegmento/subtegmentejo ห้องใต้หลังคา; tegmentisto {KON} ช่างมุงหลังคา; tegmenta ĉambro/subtegmenta ĉambro ห้องใต้หลังคา @13-12-2026 14:32:46@
+tegolo [9] {KON} {SPO} แผ่นกระเบื้องมุงหลังคา; tegoli 1. {KON} มุงกระเบื้อง, 2. เรียงซ้อนแบบกระเบื้อง; tegolisto {KON} ช่างมุงกระเบื้อง @13-12-2026 14:32:46@
+teĥniko [9] {TEK} เทคนิค = tekniko; teĥnika/teknika ทางเทคนิค; teĥnikisto/teknikisto {TEK} ช่างเทคนิค; elektroteĥniko/elektrotekniko {ELET} วิศวกรรมไฟฟ้า; genteĥniko/gentekniko {BIO} พันธุวิศวกรรม; sonteĥniko/sontekniko {MUZ} เทคนิคด้านเสียง; sonteĥnikisto/sonteknikisto {MUZ} ช่างเสียง @13-12-2026 14:32:46@
+tekniko [x] {TEK} เทคนิค = teĥniko @13-12-2026 14:32:46@
+teksi [7] //(tr)// 1. {TEKS} ทอ, 2. //(f)// ร้อยเรียง, ผูก (เรื่อง); teksa {TEKS} เกี่ยวกับการทอ; teksaĵo [w] 1. {TEKS} ผ้าทอ, สิ่งทอ, 2. //(f)// เครือข่าย, 3. {ANA} เนื้อเยื่อ; teksilo {TEKS} กี่ทอผ้า; teksisto {TEKS} ช่างทอ; teksbazo {TEKS} ด้ายยืน; teksaranĝo {TEKS} ลายทอ; Tut-Tera Teksaĵo (TTT) {KOMP} {RET} เวิลด์ไวด์เว็บ @13-12-2026 14:32:46@
+teksto [9] ข้อความ, ตัวบท, a) เนื้อร้อง, คำบรรยาย (ประกอบดนตรีหรือภาพ), b) {KRI} ข้อความจากคัมภีร์ไบเบิล (ใช้เทศน์); teksti //(ntr)// มีข้อความว่า; tekstigi //(tr)// แปลงเป็นข้อความ; tekstaro คลังข้อความ; tekstero ข้อความตอนหนึ่ง; kunteksto/ĉirkaŭteksto 1. {LIN} บริบท, 2. //(f)// สถานการณ์แวดล้อม; subteksto {KIN} คำบรรยายใต้ภาพ (ซับไตเติล) @13-12-2026 14:32:46@
+telefono [6] {TEL} {ELET} โทรศัพท์; telefona 1. เกี่ยวกับโทรศัพท์, 2. ทางโทรศัพท์; telefoni //(tr)// โทรศัพท์; telefonejo ตู้โทรศัพท์; telefonisto {TEL} พนักงานต่อสายโทรศัพท์; altelefonado/telefonalvoko/telefonvoko {TEL} การโทรศัพท์; lerta telefono/inteligenta telefono/saĝtelefono {TEL} สมาร์ทโฟน; poŝtelefono/ĉeltelefono/sendrata telefono {TEL} [w] โทรศัพท์มือถือ; strattelefono {TEL} โทรศัพท์สาธารณะ; telefonnumero {TEL} หมายเลขโทรศัพท์ @13-12-2026 14:32:46@
+telegrafo [7] {TEL} {ELET} โทรเลข (ระบบ เครื่องส่ง); telegrafi //(tr)// ส่งโทรเลข; telegrafe ทางโทรเลข; telegrafejo {TEL} ที่ทำการโทรเลข; telegrafisto พนักงานโทรเลข; elektra telegrafo {TEL} โทรเลขไฟฟ้า; fototelegrafi {TEL} //(arkaismo)// ส่งภาพทางสาย (ปัจจุบันใช้ faksi); optika telegrafo {TEL} โทรเลขสัญญาณแสง @13-12-2026 14:32:46@
+telegramo [8] {TEL} โทรเลข (ข้อความที่ส่ง) (หรือใช้ telegrafaĵo, telegrafa mesaĝo) @13-12-2026 14:32:46@
+telero {UL} [5] 1. จาน, 2. สิ่งที่คล้ายจาน @13-12-2026 14:32:46@
+televidi [9] //(ntr)// ดูโทรทัศน์; televido {TEL} [w] 1. {TEK} ระบบโทรทัศน์, 2. รายการโทรทัศน์, 3. //(malofte)// //(evitinde)// = televidilo; televida ทางโทรทัศน์; televidaĵo รายการโทรทัศน์ (แต่ละรายการ); televidilo เครื่องรับโทรทัศน์; televidprogramo ผังรายการโทรทัศน์; kablotelevido/kabla televido {TEL} เคเบิลทีวี @13-12-2026 14:32:46@
+temo [7] 1. หัวข้อ, เรื่อง, 2. {LIN} ภาคเรื่อง (theme); temi [w] //(ntr)// 1. มีหัวข้อว่า, ว่าด้วย, 2. (ไม่มีประธาน) เป็นเรื่องของ //temas pri... เป็นเรื่องเกี่ยวกับ...//; temaro ชุดหัวข้อ, หลักสูตร; ekstertema นอกเรื่อง; pritemi //(tr)// ว่าด้วย; temo kun variaĵoj/variaĵoj pri temo {MUZ} ทำนองหลักและการแปร @13-12-2026 14:32:46@
+temperaturo [8] {FIZ} อุณหภูมิ; alttemperatura {SCI} อุณหภูมิสูง @13-12-2026 14:32:46@
+tempesto [8] {MET} พายุ (ฝน หิมะ หรือทราย) → ŝtormo @13-12-2026 14:32:46@
+tempo {UL} [2] 1. เวลา, a) {KAL} ช่วงเวลา, ยุค, b) เวลา (ที่กำหนด ที่ว่าง), c) {FIZ} เวลา (ปริมาณทางฟิสิกส์), 2. {GRA} กาล (ของกริยา), 3. //(evitinde)// {MUZ} จังหวะ = pulso; Tempo {MIT} เทพแห่งกาลเวลา; tempi (ไม่มีประธาน) ถึงเวลา; tempero ชั่วขณะ; tempismo {ESP} {GRA} ลัทธิเน้นกาล (เกี่ยวกับ -it/-at); antaŭtempa 1. ก่อนกำหนด, 2. //(malofte)// ก่อนหน้านั้น; antaŭtempe ก่อนเวลา; dumtempa/portempa ชั่วคราว; ekstempa ในอดีต, ล้าสมัย; duoniĝotempo {SCI} ครึ่งชีวิต; fikstempo กำหนดเส้นตาย; ĝustatempe ตรงเวลา, ทันเวลา; ĝustatempi //(ntr)// ตรงเวลา; intertempe ระหว่างนั้น; intertempo ช่วงระหว่าง; lastatempe เมื่อเร็ว ๆ นี้; libertempi //(ntr)// พักผ่อน, ลาพัก; libertempo เวลาว่าง, วันหยุด; longtempa ระยะยาว; longtempe/longatempe เป็นเวลานาน; nuntempo 1. ปัจจุบัน, สมัยนี้, 2. {GRA} ปัจจุบันกาล; posttempa ล่าช้า, หมดอายุ; pratempo ยุคโบราณ; provtempo/provotempo ช่วงทดลอง; realtempa {KOMP} เวลาจริง; samtempa พร้อมกัน, ร่วมสมัย; samtempulo/samtempano คนร่วมสมัย; siatempe ในสมัยนั้น ๆ; somera tempo 1. ช่วงหน้าร้อน, 2. {KAL} เวลาออมแสง; spacotempo {FIZ} กาลอวกาศ; tempaltempa เป็นครั้งคราว; vintra tempo 1. ช่วงหน้าหนาว, 2. {KAL} เวลามาตรฐาน; vivtempo ช่วงชีวิต; detempe de //(prep)// //(malofte)// ตั้งแต่; de tempo al tempo/tempaltempe/certatempe เป็นครั้งคราว; samtempe kun/samtempe kiam //(prep)// พร้อมกันกับ @13-12-2026 14:32:46@
+tendenco [9] 1. {PSI} แนวโน้ม, ความโน้มเอียง, 2. {BELE} แนวคิดที่แฝงในงาน, 3. {SCI} แนวโน้ม (ทางสถิติ); tendenca ลำเอียง, มีอคติ; tendenci มีแนวโน้ม @13-12-2026 14:32:46@
+tendo [8] {ARKI} เต็นท์; tendaro 1. ค่ายพักแรม, 2. //(f)// ฝ่าย, ค่าย; tendumi กางเต็นท์พักแรม; tendumejo ลานกางเต็นท์ @13-12-2026 14:32:46@
+tenera [9] อ่อนโยน, นิ่มนวล, รักใคร่ (หรือใช้ delikata, varmsenta); tenere อย่างอ่อนโยน; teneri //(ntr)// แสดงความรักใคร่, ออเซาะ @13-12-2026 14:32:46@
+teni {UL} [2] //(tr)// 1. ถือ, จับ, a) ถือ (ในมือ ในอ้อมแขน), b) ยึด (ด้วยเครื่องมือ), c) รองรับ, d) ประคอง, 2. //(f)// คงไว้, a) กักไว้, b) เก็บไว้, c) ตั้ง (ท่า), d) รักษา (สภาพ), e) รักษา (คำพูด ความลับ), 3. //(f)// ควบคุม, a) ปกครอง, b) ดำเนินกิจการ, c) เลี้ยงดู, จ้าง; teno 1. การถือ, 2. {FON} ช่วงค้าง (ของพยัญชนะ), 3. {MUZ} การลากเสียงยาว; tenadi //(tr)// ถือไว้นาน; tenanto ผู้ถือ, ผู้ดำเนินกิจการ; tenegi จับแน่น; tenejo {EKON} คลังเก็บของ; teniĝi 1. ยึดตัวไว้, 2. //(f)// คงทน; teniĝo ท่าทาง, อิริยาบถ; tenilo ด้าม, ที่จับ; tenujo ภาชนะ, ถัง; alteni ผูกไว้ใกล้; alteno {FON} ช่วงปิด (ของพยัญชนะ); alteniĝi ยึดติด; antaŭteni //(tr)// ยื่นให้; ĉirkaŭteni โอบไว้; deteni [9] //(tr)// 1. กันไว้ห่าง, 2. //(f)// ห้าม, ยับยั้ง; elteni [w] //(tr)// อดทน, ทนได้; eltenema อดทน; eltenemo ความอดทน; enteni //(tr)// บรรจุ, มีอยู่ภายใน; enteno {FIZ} {KEM} ปริมาณที่มีอยู่, ความเข้มข้น; forteni //(tr)// กันไว้ห่าง; forteno 1. การกันไว้ห่าง, 2. {FON} ช่วงปล่อย (ของพยัญชนะ); kunteni //(tr)// ยึดไว้ด้วยกัน; kunteniĝi {KUI} เกาะตัวกัน; kuntenilo ตัวยึด; reteni //(tr)// 1. กักไว้, 2. ไม่ปล่อยไป, 3. หยุดยั้ง, 4. //(f)// ระงับ (อารมณ์); sindetenema/deteniĝema สงวนท่าที; sindeteno/deteniĝo การงดเว้น; sinteno ทัศนคติ, ท่าที; subteni [w] //(tr)// 1. ค้ำจุน, 2. //(f)// สนับสนุน, 3. //(f)// รักษาไว้; subteno การสนับสนุน; subtenanto 1. ผู้สนับสนุน, 2. {MAT} ซัพพอร์ต (ของฟังก์ชัน); subtenilo {TEK} ฐานรอง; bonteni ดูแลรักษา; bontenado การบำรุงรักษา; glacitenejo ห้องเย็น; premtenilo ที่หนีบ; ŝraŭbtenilo {TEK} 1. ปากกาจับชิ้นงาน, 2. แคลมป์; vivteni //(tr)// เลี้ยงชีพ; sin teni 1. ทรงตัว, 2. จับกันไว้, 3. //(f)// คงทน, 4. //(f)// มั่นคง (ทางใจ), 5. //(f)// ประพฤติ; sin deteni/deteniĝi 1. งดเว้น, 2. {POL} งดออกเสียง @13-12-2026 14:32:46@
+teniso [x] {SPO} เทนนิส; tenisejo สนามเทนนิส; tabloteniso {SPO} ปิงปอง @13-12-2026 14:32:46@
+tenti {UL} [7] //(tr)// 1. ล่อลวง, ชักนำไปในทางที่ผิด, 2. //(arkaismo)// ทดสอบ, 3. //(f)// ยั่วใจ; tenta น่ายั่วใจ; tento 1. สิ่งล่อใจ, 2. ความอยาก; tentado การล่อลวง; tentanto ผู้ล่อลวง, มาร; tentiĝi ถูกล่อใจ @13-12-2026 14:32:46@
+teo {UL} [x] 1. ใบชา, 2. {KUI} น้ำชา, 3. ชาสมุนไพร; blanka teo {KUI} ชาขาว; nigra teo/ruĝa teo {KUI} ชาดำ; verda teo {KUI} ชาเขียว; tearbo 1. {BOT} ต้นชา, 2. {BOT} ต้นทีทรี @13-12-2026 14:32:46@
+teorio [8] 1. ทฤษฎี (ตรงข้ามกับการปฏิบัติ), 2. {SCI} ทฤษฎี; teoria 1. เชิงทฤษฎี, 2. เกี่ยวกับทฤษฎี; teorii //(tr)// ตั้งทฤษฎี; teoriisto นักทฤษฎี; komplotteorio/konspirteorio ทฤษฎีสมคบคิด @13-12-2026 14:32:46@
+teraso [9] 1. {ARKI} ระเบียง, ลานหน้าบ้าน, 2. {AGR} ขั้นบันได (สำหรับเพาะปลูก), 3. = tegmentoteraso, 4. ที่นั่งกลางแจ้ง (ของร้านอาหาร); terasa 1. {AGR} มีระเบียง, 2. เป็นขั้นบันได; terasi ทำเป็นขั้นบันได; tegmentoteraso/tegmenta teraso {ARKI} ดาดฟ้า @13-12-2026 14:32:46@
+tereno [8] 1. ที่ดิน, ภูมิประเทศ, 2. //(f)// ขอบเขตงาน, วงการ @13-12-2026 14:32:46@
+teritorio [9] 1. {GEOG} อาณาบริเวณ, ดินแดน, a) {POL} ดินแดน (ใต้การปกครอง), b) {POL} ดินแดน (ในสหพันธรัฐ), 2. {EKOL} อาณาเขต (ของสัตว์); teritoria เกี่ยวกับดินแดน; eksterteritoria {POL} มีสิทธิสภาพนอกอาณาเขต @13-12-2026 14:32:46@
+termometro [9] เทอร์มอมิเตอร์ (หรือใช้ varmomezurilo, temperaturmezurilo) @13-12-2026 14:32:46@
+terni [9] //(ntr)// จาม @13-12-2026 14:32:46@
+tero {UL} [2] 1. โลก, 2. แผ่นดิน, พื้นดิน, 3. ดิน, 4. บก; tera 1. แห่งโลก, 2. ทำด้วยดิน; alteriĝi/surteriĝi //(ntr)// ลงจอด, a) {MAR} ขึ้นฝั่ง, b) {AVI} ลงจอด; ĉeftero {GEOG} แผ่นดินใหญ่; deteriĝi {AVI} //(ntr)// ขึ้นบิน; eksterterano มนุษย์ต่างดาว; enterigi 1. ฝังดิน, 2. ฝังศพ, 3. //(f)// ทำให้ลืม, ล้มเลิก; elterigi ขุดขึ้นมา; Novtero {GEOG} นิวฟันด์แลนด์; subteraĵo ที่ใต้ดิน; surtera บนพื้นดิน; surterigo การวางลงบนพื้น; terkapo {GEOG} แหลม; terkonekto {ELE} {ELET} {RAD} สายดิน; terkontakto {ELE} {ELET} ไฟรั่วลงดิน; terkultivado การเพาะปลูก; terkultivisto ชาวนา, เกษตรกร; terlaboristo {AGR} คนงานเกษตร; terlango {GEOG} แหลมยาวแคบ; termezurado {GEOD} การรังวัดที่ดิน; termezuristo {GEOD} ช่างรังวัด; ternukso 1. {BOT} ต้นถั่วลิสง, 2. {KUI} ถั่วลิสง; terparto {GEOG} ทวีป; terpeco ที่ดินแปลงหนึ่ง; terpomo {KUI} มันฝรั่ง; terpomujo {BOT} ต้นมันฝรั่ง; terpomfloko {KUI} มันฝรั่งทอดกรอบ; terpomfingro {KUI} เฟรนช์ฟราย; terskuo {GEOL} แรงสั่นสะเทือน (แผ่นดินไหว) @13-12-2026 14:32:46@
+teruro {UL} [5] 1. ความหวาดกลัว, ความสยอง, 2. ความตกตะลึง, 3. //(f)// สิ่งน่าสะพรึงกลัว; terura 1. น่ากลัว, 2. //(f)// รุนแรงมาก, 3. แย่มาก; terure 1. อย่างน่ากลัว, 2. //(f)// อย่างยิ่ง; teruri //(tr)// ทำให้หวาดกลัว; teruraĵo สิ่งน่ากลัว; terureco ความน่ากลัว; terurigi //(tr)// ทำให้หวาดกลัว; teruriĝi //(ntr)// 1. ตกใจกลัว, 2. หวาดกลัว; terurismo = teroro @13-12-2026 14:32:46@
+testudo [9] เต่า; testudoj {ZOO} อันดับเต่า; testudaĵo กระดองเต่า (วัสดุ); testude //(f)// ช้าเหมือนเต่า; martestudo เต่าทะเล; verda martestudo {ZOO} เต่าตนุ @13-12-2026 14:32:46@
+tezo [x] 1. ข้อเสนอ, ข้อยืนยัน, 2. วิทยานิพนธ์; kontraŭtezo ข้อแย้ง (แอนติเธซิส) @13-12-2026 14:32:46@
+tia {UL} [1] //(adj)// 1. เช่นนั้น, แบบนั้น, อย่างนั้น, 2. (อุทาน) ช่าง...เช่นนั้น!, 3. (คู่กับ kia, kiel) เช่นเดียวกับ, 4. เป็นอย่างนั้น (แทนคุณศัพท์ที่กล่าวมา), 5. เช่นนั้น (แทนนามที่ไม่ชี้เฉพาะ); tiaaĵo/tiaĵo สิ่งเช่นนั้น; samtia เหมือนกันทุกประการ @13-12-2026 14:32:46@
+tial {UL} [1] //(adv)// ด้วยเหตุนั้น, ดังนั้น; tial ke/tial ĉar เพราะว่า; tialo เหตุผล = kialo; tialigi //(tr)// ให้เหตุผล = kialigi; ekzistotialo เหตุผลของการมีอยู่ @13-12-2026 14:32:46@
+tiam {UL} [1] //(adv)// 1. เวลานั้น, ตอนนั้น, 2. ในกรณีนั้น, 3. ต่อจากนั้น, 4. {MAT} {KOMP} //(kon)// ...ก็จะ (ถ้า...แล้ว...); tiama ในสมัยนั้น; ĝistiama ที่มีอยู่จนถึงตอนนั้น; tiamulo คนในสมัยนั้น; iam kaj tiam/tiam kaj tiam เป็นครั้งคราว @13-12-2026 14:32:46@
+tie {UL} [1] //(adv)// ที่นั่น; ĉi tie/tie ĉi [w] ที่นี่; tiea ของที่นั่น; ĉi-tiea/ĉi tiea ของที่นี่; tien ไปที่นั่น; ĉi tien/tien ĉi มาที่นี่; tieulo คนที่นั่น; ie kaj tie/tie kaj tie ที่โน่นที่นี่; tien kaj reen 1. ไปและกลับ, 2. ไปทั่ว, ไปมา @13-12-2026 14:32:46@
+tiel {UL} [1] //(adv)// 1. ด้วยวิธีนั้น, อย่างนั้น, ถึงเพียงนั้น, 2. = tiele 2; tiele 1. //(emfaze)// อย่างนั้น, 2. (sic!) ตามต้นฉบับ; tiela = tia; tiel ke/tiel ... ke 1. จน...ดังนั้น, 2. ...ถึงขนาดที่; tiel kiel เช่นเดียวกับ, อย่างที่; tiel ... kiel ...เท่ากับ... @13-12-2026 14:32:46@
+ties {UL} [9] //(pro)// ของคนนั้น, ของสิ่งนั้น, a) (หมายถึงคนหรือสิ่งที่กล่าวมาก่อน), b) (หมายถึงข้อความก่อนหน้า), c) (คู่กับ kies) @13-12-2026 14:32:46@
+tigo [9] {BOT} ก้าน, ลำต้น (มักใช้กับพืชไม่มีเนื้อไม้) → trunko, branĉo @13-12-2026 14:32:46@
+tigro [9] {ZOO} เสือโคร่ง; tigrino {ZOO} เสือตัวเมีย; virtigro {ZOO} เสือตัวผู้; papertigro //(frazaĵo)// เสือกระดาษ @13-12-2026 14:32:46@
+tikli [9] //(tr)// จั๊กจี้; tikla 1. ทำให้จั๊กจี้, 2. //(f)// ละเอียดอ่อน (เรื่อง); tikliĝema บ้าจี้ @13-12-2026 14:32:46@
+timi {UL} [3] //(tr)// 1. กลัว, 2. กังวลล่วงหน้า; timo [w] ความกลัว; timego ความหวาดกลัว; tima 1. ขี้กลัว, 2. แสดงความกลัว; timema [w] ขี้กลัว; timiga น่ากลัว; timigi //(tr)// ทำให้กลัว; timinda น่าเกรงขาม; timindaĵo สิ่งน่ากลัว; timulo คนขี้ขลาด; antaŭtimi //(tr)// หวั่นใจล่วงหน้า; antaŭtimo ความหวั่นใจ; ektimi ตกใจกลัว; fortimigi //(tr)// ทำให้กลัวจนหนีไป; maltimi //(tr)// กล้า; maltima กล้าหาญ, ไม่กลัว; kulistimo {TEA} อาการประหม่าบนเวที; timosento ความรู้สึกกลัว; birdotimigilo {HOR} หุ่นไล่กา @13-12-2026 14:32:46@
+tineo [x] {ZOO} แมลงกินผ้า (ผีเสื้อกลางคืนขนาดเล็ก) → moteo @13-12-2026 14:32:46@
+tinkturo [9] 1. {TEKS} สีย้อมผ้า, 2. {MED} {KEM} ทิงเจอร์; tinkturi [w] //(tr)// ย้อม; tinkturisto ช่างย้อม @13-12-2026 14:32:46@
+tinti [9] //(ntr)// 1. ส่งเสียงกรุ๊งกริ๊ง, 2. {MUZ} //(f)// เล่นดนตรีไม่เป็นเพลง; tinto/tintado เสียงกรุ๊งกริ๊ง; tintigi //(tr)// ทำให้ดังกรุ๊งกริ๊ง (เช่น ชนแก้ว); tintilo {MUZ} กระดิ่งกลม @13-12-2026 14:32:46@
+tio {UL} [1] //(pro)// สิ่งนั้น; ĉi tio/tio ĉi [w] สิ่งนี้ @13-12-2026 14:32:46@
+tiom {UL} [1] //(adv)// 1. จำนวนนั้น, ปริมาณนั้น, 2. ถึงเพียงนั้น, 3. เท่ากัน, ตามส่วน; tioma 1. ลำดับที่เท่านั้น, 2. ในปริมาณหรือระดับเช่นนั้น; tiom ke/tiom ... ke มากจน...; ĝis tiom ke //(malofte)// จนถึงขั้นที่ @13-12-2026 14:32:46@
+tipo [8] 1. แบบอย่าง, ต้นแบบ, ชนิด, ประเภท, 2. {TIP} แม่แบบ, ตัวพิมพ์, 3. {KOMP} = datumtipo; tipa เป็นแบบฉบับ, ทั่วไป; tiparo {TIP} {KOMP} ชุดตัวอักษร, ฟอนต์; pratipo ต้นแบบดั้งเดิม; datumtipo {KOMP} ชนิดข้อมูล; prestipo {TIP} ตัวเรียงพิมพ์โลหะ; victiparo {KOMP} ฟอนต์สำรอง @13-12-2026 14:32:46@
+tiri {UL} [3] //(tr)// 1. ดึง, 2. ลาก, 3. //(f)// ยืด, 4. //(f)// ดึงดูด, ล่อ, 5. //(f)// ได้ (ผล ข้อสรุป), 6. //(f)// = posttiri, 7. {MAT} ลาก (เส้น); tiro/tirado การดึง; tirata 1. ถูกดึง, 2. //(f)// (เสียง) ลากยาว; tiriĝi 1. ถูกดึง, 2. ทอดยาว; tirilo ที่ดึง; altiri [w] //(tr)// 1. ดึงเข้าหา, 2. //(f)// ดึงดูด; detiri //(tr)// 1. ดึงออก, 2. ดึงให้ห่าง; eltiri //(tr)// 1. ดึงออกมา, สกัด, 2. //(f)// ซักเอาข้อมูล; eltiraĵo สารสกัด, ข้อความที่คัดมา; kuntiri //(tr)// หดเข้า, ย่อ; kuntiro 1. การหด, 2. {MAT} การส่งแบบหดตัว; kuntiriĝi หดตัว; posttiri //(tr)// 1. ลากตามหลัง, 2. //(f)// ก่อให้เกิดผลตามมา; retiri //(tr)// ดึงกลับ; korkotirilo/korktirilo {KUI} ที่เปิดจุกก๊อก; sangeltiro 1. {MED} การเจาะเลือด, 2. {MED} การปล่อยเลือด; sin tiri 1. ลากตัวไป, 2. //(f)// โหยหา; sin retiri/retiriĝi ถอยออกมา @13-12-2026 14:32:46@
+titolo [7] 1. บรรดาศักดิ์, ตำแหน่ง, 2. {TIP} ชื่อเรื่อง, หัวเรื่อง, 3. {SPO} ตำแหน่ง (แชมป์), คุณวุฒิ; titola 1. เกี่ยวกับชื่อเรื่อง, 2. ในนามเท่านั้น; titoli //(tr)// 1. เรียกด้วยบรรดาศักดิ์, 2. ตั้งชื่อเรื่อง; ĉeftitolo {TIP} ชื่อเรื่องหลัก; intertitolo {TIP} หัวเรื่องย่อย (ระหว่างตอน); subtitolo {TIP} ชื่อรอง @13-12-2026 14:32:46@
+tiu {UL} [1] 1. //(adj)// ...นั้น, 2. //(pro)// คนนั้น, สิ่งนั้น, 3. //(pro)// อันหลัง (แทนนามเพื่อไม่ให้ซ้ำ); ĉi tiu/tiu ĉi [w] 1. //(adj)// ...นี้, 2. //(pro)// คนนี้, สิ่งนี้; iu kaj tiu/tiu kaj tiu บางคน, ใครต่อใคร @13-12-2026 14:32:46@
+toleri [7] //(tr)// 1. อดกลั้น, ยอมให้ (สิ่งที่ไม่ชอบ), 2. ทนได้ → pacienco; tolero ขันติ, ความอดกลั้น; tolerebla พอทนได้; tolerema มีขันติ, ใจกว้าง; netolero {MED} การแพ้ (ยา อาหาร); netolerebla ทนไม่ได้; netolerema/maltolerema ใจแคบ, ไม่อดกลั้น @13-12-2026 14:32:46@
+tolo {UL} [6] {TEKS} ผ้าลินิน, ผ้าป่าน → kotono; tolaĵo {TEKS} ผ้าลินิน (ผ้าปูที่นอน ผ้าเช็ดมือ ฯลฯ); vakstolo {TEKS} ผ้าเคลือบขี้ผึ้ง, ผ้ายาง @13-12-2026 14:32:46@
+tomato [9] 1. มะเขือเทศ (ผล), 2. = tomatujo; tomatujo {BOT} ต้นมะเขือเทศ @13-12-2026 14:32:46@
+tombo {UL} [7] หลุมฝังศพ, ที่ฝังศพ; tomba 1. เกี่ยวกับหลุมศพ, 2. //(f)// มืดทึมเหมือนหลุมศพ; tombejo {ARKI} [w] สุสาน, ป่าช้า; tombisto สัปเหร่อ; entombigi [w] //(tr)// ฝัง (ศพ); entombigo การฝังศพ; posttomba/transtomba {REL} หลังความตาย @13-12-2026 14:32:46@
+tondi {UL} [5] //(tr)// ตัด (ด้วยกรรไกร), เล็ม; tondilo [w] กรรไกร; ĉirkaŭtondi //(tr)// เล็มรอบ; detondi/fortondi //(tr)// ตัดออก; gazontondilo/razentondilo {HOR} เครื่องตัดหญ้า; ĝardentondilo/ĝardena tondilo {HOR} กรรไกรตัดกิ่ง @13-12-2026 14:32:46@
+tondri {UL} [7] //(ntr)// 1. {MET} ฟ้าร้อง, 2. //(f)// ดังกึกก้อง; tondro [w] 1. {MET} เสียงฟ้าร้อง, 2. //(f)// เสียงดังสนั่น; fulmotondro {MET} พายุฟ้าคะนอง @13-12-2026 14:32:46@
+tono [8] 1. {MUZ} เสียงดนตรี, โทนเสียง, a) {MUZ} เสียงหลัก, คีย์, b) {FON} ทำนองเสียง (สูงต่ำในการพูด), 2. เฉดสี, 3. //(evitinde)// {MUZ} = duto; bontono/bona tono มารยาทดี; dekdutonismo {MUZ} ดนตรีสิบสองเสียง; subtono นัยแฝง; unutona ซ้ำซาก, เสียงเดียว; unutono/unutoneco ความซ้ำซากจำเจ @13-12-2026 14:32:46@
+tordi [8] //(tr)// 1. บิด (ผ้า), 2. บิดจนเสียรูป; torda [w] บิดเบี้ยว, คดเคี้ยว; tordiĝi บิดตัว; distordi [w] //(tr)// //(f)// บิดเบือน; eltordi [w] //(tr)// //(f)// รีดไถ, เค้น (เงิน สิ่งของ); artiktordo {MED} ข้อเคล็ด; koltordulo {ZOO} นกคอบิด; kuntordi //(tr)// ฟั่น, ถักเกลียว; premtordi //(tr)// บิด (ผ้า) ให้แห้ง @13-12-2026 14:32:46@
+torento [9] 1. ลำธารเชี่ยว, 2. น้ำหลาก, 3. //(f)// สิ่งที่หลั่งไหลมาก (หรือใช้ monta rivereto, impeta akvofluo); torenta เชี่ยวกราก, (ฝน) ตกหนัก; torenti //(ntr)// ไหลเชี่ยว @13-12-2026 14:32:46@
+torto [9] {KUI} ขนมพาย, ทาร์ต; torteto {KUI} ทาร์ตชิ้นเล็ก @13-12-2026 14:32:46@
+tra {UL} [1] //(prep)// 1. ทะลุผ่าน (จากด้านหนึ่งถึงอีกด้าน), 2. ผ่านเข้าไป, 3. ตลอด (ช่วงเวลา); tra inter ผ่านระหว่าง; trae ทะลุตลอด; traigi ทำให้ผ่าน; traiĝi ผ่านทะลุ; tra- //(pre)// 1. ตลอดจากต้นถึงปลาย (สถานที่), 2. ตลอด (ช่วงเวลา), 3. อย่างทั่วถึง @13-12-2026 14:32:46@
+tradicio [9] 1. ประเพณี, 2. สิ่งที่สืบทอดกันมา, 3. {REL} จารีตทางศาสนา; tradicia ตามประเพณี; tradicii //(tr)// สืบทอด; tradiciismo ลัทธิยึดประเพณี @13-12-2026 14:32:46@
+traduki {UL} [7] //(tr)// 1. แปล, 2. แปลง (คงสาระ); traduko 1. การแปล, 2. งานแปล; tradukado การแปล; tradukaĵo งานแปล; tradukanto ผู้แปล; tradukilo {KOMP} โปรแกรมแปล, คอมไพเลอร์; tradukisto [w] นักแปล; buŝtraduki แปลแบบล่าม; buŝtraduko การแปลด้วยวาจา; mistraduki แปลผิด; traduktempa {KOMP} ขณะคอมไพล์ @13-12-2026 14:32:46@
 trafi [5] //(tr)// ชน,  กระทบ, ถูก (ตัว), (เหตุการณ์บางอย่าง) เกิดขึ้นกับ/ได้รับ; trafa ตรงประเด็น, อย่างแม่นยำ; trafe อย่างถูกต้อง, เหมาะเจาะ; trafo การชน, เหตุการณ์; trafe-maltrafe/trafprove ถูกบ้างผิดบ้าง, ตรงบ้างไม่ตรงบ้าง; trafeco ความเที่ยงตรง; trafiĝi //(ntr)// ถูกชน, ถูกกระทบ, เจอกับเหตุการณ์บางอย่าง; maltrafi //(tr)// พลาด, ไม่โดน, ไม่ถูก (ตัว); trafpovo ระยะที่สามารถยิงถึงหรือขว้างถึง @24-11-2024 14:32:04@
-trafiko [9] การจราจร
-tragedio [9] โศกนาฏกรรม
-tragika [9] น่าสลดใจ
-trajno [8] รถไฟ
-trajto [8] แบบ, ลักษณะ
-traktato [9] สนธิสัญญา
-trakti [8] //(tr)// จัดการ, ดำเนินการ
-traktoro [8] รถแทรกเตอร์
-tramo [9] รถราง
-tranĉi {UL} [4] //(tr)// ตัด (ด้วยมีด); tranĉilo [w] มีด
-trankvila {UL} [3] สบายใจ, สงบ; maltrankvila [w] ไม่สบายใจ
-trans {UL} [1] //(prep)// ข้าม; trans- [1] //(pre)//
-transitiva [x] สกรรมกริยา; netransitiva [w] อกรรมกริยา
-tre {UL} [1] //(adv)// มาก
-trejni [9] //(tr)// ฝึก, ฝึกซ้อม
-tremi {UL} [6] //(ntr)// สั่น; tertremo [w] แผ่นดินไหว → skui
-trempi [8] //(tr)// จิ้ม, หมัก, แช่
-treni {UL} [8] //(tr)// ลาก
-trezoro [8] สมบัติ
-tri {UL} [1] สาม; tria [w] ที่สาม
-tribo [x] ชนเผ่า → gento
-tribunalo [8] ศาลยุติธรรม
-triki [9] //(tr)// ถัก (นิตติ้ง); trikilo [w] เข็มนิตติ้ง
-trikoto [8] เสื้อถักนิตติ้ง
+trafiko [9] 1. {TRA} การคมนาคมขนส่ง, 2. {TRA} การจราจร; trafiki {TRA} สัญจร; trafikilo {TRA} พาหนะ @13-12-2026 14:32:46@
+tragedio [9] 1. {TEA} โศกนาฏกรรม (ละคร), 2. //(f)// เหตุการณ์สลด; tragedia 1. เกี่ยวกับโศกนาฏกรรม, 2. //(f)// น่าสลด; tragediisto ผู้ประพันธ์โศกนาฏกรรม @13-12-2026 14:32:46@
+tragika [9] 1. น่าสลดใจ, เศร้าสลด, 2. = tragedia; tragiko ความสลด @13-12-2026 14:32:46@
+trajno [8] {FER} {TEK} รถไฟ (หรือใช้ vagonaro); trajni นั่งรถไฟ; eltrajniĝi ลงจากรถไฟ; entrajniĝi ขึ้นรถไฟ; kargotrajno/ŝarĝtrajno/vartrajno {FER} รถไฟขนสินค้า; magnettrajno รถไฟแม่เหล็ก; metrotrajno รถไฟใต้ดิน; pasaĝertrajno {FER} รถไฟโดยสาร; rapidtrajno/ekspresa trajno รถไฟด่วน; urbotrajno รถไฟชานเมือง @13-12-2026 14:32:46@
+trajto [8] 1. เค้าหน้า, 2. ลักษณะเฉพาะ, 3. ท่าที, การกระทำที่น่าสังเกต; trajtaro ลักษณะโดยรวม @13-12-2026 14:32:46@
+traktato [9] 1. {JUR} {POL} สนธิสัญญา, 2. {TIP} บทความวิชาการ, ตำรา; Nord-Atlantika Traktat-Organizaĵo (NATO) {POL} องค์การนาโต @13-12-2026 14:32:46@
+trakti [8] //(tr)// 1. เจรจา, 2. ปฏิบัติต่อ, 3. ว่าด้วย (หัวข้อ), 4. {TEK} {MED} จัดการ, บำบัด, ดำเนินการ; trakto/traktado การเจรจา, การปฏิบัติต่อ, การจัดการ; traktilo 1. {KOMP} = datumtraktilo, 2. {KOMP} ตัวจัดการ (handler); antaŭtraktado 1. การเจรจาเบื้องต้น, 2. {KOMP} การประมวลผลล่วงหน้า; antaŭtraktilo {KOMP} ตัวประมวลผลล่วงหน้า; intertrakti //(x)// เจรจา; mistrakti //(tr)// ปฏิบัติไม่ดี, ทารุณ; pritrakti //(tr)// พิจารณา, จัดการ; posttraktado 1. การเจรจาภายหลัง, 2. {KOMP} การประมวลผลภายหลัง; posttraktilo {KOMP} ตัวประมวลผลภายหลัง; datumtraktado/datumpritraktado {KOMP} การประมวลผลข้อมูล; datumtraktilo {KOMP} ตัวประมวลผลข้อมูล @13-12-2026 14:32:46@
+traktoro [8] {AGR} รถแทรกเตอร์ @13-12-2026 14:32:46@
+tramo [9] 1. {FER} รถราง, 2. //(arkaismo)// รางรถราง; trami //(ntr)// นั่งรถราง; kablotramo {FER} รถรางไต่เขา (เคเบิลคาร์); tramvojo {FER} ทางรถราง @13-12-2026 14:32:46@
+tranĉi {UL} [4] //(tr)// 1. ตัด (ด้วยมีด), หั่น, 2. //(f)// ตัดผ่าน, 3. //(f)// บาดใจ, เสียดแทง; tranĉo 1. การตัด, 2. รอยตัด, 3. {MAT} = dedekinda tranĉo; tranĉaĵo 1. ชิ้นที่หั่น, 2. รอยตัด; tranĉilo [w] มีด; altranĉi //(tr)// ตัดให้ได้รูป; ĉirkaŭtranĉi //(tr)// ตัดรอบ, เล็ม; detranĉi/fortranĉi //(tr)// 1. ตัดออก, 2. //(f)// ตัดขาด, 3. {MAT} ตัด (ส่วนโค้ง); dutranĉa สองคม; eltranĉi //(tr)// 1. แกะ, ตัดแต่ง, 2. ตัดออกมา; entranĉi กรีด; entranĉo รอยบาก; mistranĉo 1. การตัดผิด, 2. {LIN} การเล่นคำ (แบ่งคำผิดที่); poŝtranĉilo มีดพับ; dedekinda tranĉo {MAT} การตัดแบบเดเดคินด์ @13-12-2026 14:32:46@
+trankvila {UL} [3] 1. สบายใจ, สงบ (ใจ), 2. //(evitinde)// สงบ, เงียบ = kvieta; trankvilo 1. ความสงบใจ, 2. //(evitinde)// = kvieto; trankvileco ความสงบใจ; trankviligi //(tr)// ทำให้สงบ; trankvilige อย่างปลอบใจ; trankviliĝi //(ntr)// สงบลง; maltrankvila [w] ไม่สบายใจ, กระวนกระวาย; maltrankviligi //(tr)// ทำให้กังวล; maltrankviliĝi กังวลขึ้นมา @13-12-2026 14:32:46@
+trans {UL} [1] //(prep)// 1. อีกฟากของ, ฝั่งโน้นของ, 2. //(evitinde)// ข้ามไป (ควรใช้ trans ...-n), 3. //(arkaismo)// //(evitinde)// = tra; trans ...-n/al trans ข้ามไปยังฝั่งโน้น; de trans/el trans จากฝั่งโน้น; transa 1. ฝั่งตรงข้าม, 2. ข้ามเพศ; transe ที่ฝั่งโน้น; transo ฝั่งโน้น; transigi 1. ส่งข้าม, 2. ส่งต่อ, มอบ, 3. {KOMP} ย้ายข้อมูล; transigilo {BAK} พาหะนำโรค; transiĝi {EKON} ข้ามไป; transulo 1. คนที่อยู่ฝั่งโน้น, 2. คนข้ามเพศ; nervotransigilo {FIZL} สารสื่อประสาท; trans- [1] //(pre)// 1. ข้าม, 2. เปลี่ยน (ที่ สภาพ), 3. อยู่ฟากโน้น @13-12-2026 14:32:46@
+transitiva [x] 1. {GRA} (กริยา) ที่ต้องมีกรรม, สกรรมกริยา, 2. {MAT} ถ่ายทอด, a) (ความสัมพันธ์) ถ่ายทอด, b) (กรุป) ถ่ายทอด (หรือใช้ transira); netransitiva [w] 1. {GRA} อกรรมกริยา, 2. {MAT} ไม่ถ่ายทอด @13-12-2026 14:32:46@
+tre {UL} [1] //(adv)// มาก; trea สุดขีด, พิเศษ; tree //(malofte)// มาก (เน้น); treege มากที่สุด, อย่างยิ่ง @13-12-2026 14:32:46@
+trejni [9] {SPO} //(tr)// ฝึก, ฝึกซ้อม; trejno/trejnado การฝึกซ้อม; trejnisto {SPO} โค้ช, ผู้ฝึกสอน @13-12-2026 14:32:46@
+tremi {UL} [6] //(ntr)// สั่น; tremo/tremado การสั่น; ektremi //(ntr)// 1. เริ่มสั่น, 2. สะดุ้ง; tremeri //(ntr)// สะดุ้ง; tremigi ทำให้สั่น; tertremo {GEOL} [w] แผ่นดินไหว → skui @13-12-2026 14:32:46@
+trempi [8] //(tr)// จุ่ม, แช่; trempeti จิ้ม; trempiĝi ถูกจุ่ม @13-12-2026 14:32:46@
+treni {UL} [8] //(tr)// ลาก; trenaĵo 1. สิ่งที่ถูกลาก, 2. ชายกระโปรงลาก; treniĝi 1. ถูกลาก, 2. เดินลากขา; eltreni ลากออก; fortreni ลากไป; kuntreni/posttreni //(tr)// 1. ลากไปด้วย, 2. //(f)// ก่อให้เกิดตามมา; sin treni //(ntr)// ลากตัวไป @13-12-2026 14:32:46@
+trezoro [8] 1. สมบัติ, a) {EKON} ทรัพย์สมบัติ (ที่สะสมไว้), b) ขุมทรัพย์ (ที่ฝังหรือซ่อนไว้), 2. //(f)// สิ่งล้ำค่า, a) //(f)// ที่รัก, ยอดดวงใจ, b) คลังผลงาน; trezorejo 1. {EKON} ห้องเก็บสมบัติ, 2. {EKON} คลัง (ของรัฐ); trezoristo {EKON} เหรัญญิก @13-12-2026 14:32:46@
+tri {UL} [1] สาม (3); tria [w] ที่สาม; trie ประการที่สาม; trio 1. จำนวนสาม, 2. กลุ่มสาม, 3. {MUZ} วงสามชิ้น, 4. {MUZ} เพลงสำหรับสามเสียง; triono หนึ่งในสาม; trionigo การแบ่งเป็นสามส่วน; triope สามคนด้วยกัน; triopo 1. {MUZ} กลุ่มสามคน, 2. {MAT} สามสิ่ง; Triunuo {KRI} ตรีเอกภาพ @13-12-2026 14:32:46@
+tribo [x] 1. {POL} ชนเผ่า → gento, a) {HIS} เผ่า (กรีก-โรมัน), b) {BIB} เผ่า (สิบสองเผ่าฮีบรู), 2. {BIO} เผ่า (ในอนุกรมวิธาน); tribestro หัวหน้าเผ่า @13-12-2026 14:32:46@
+tribunalo [8] {JUR} 1. ศาล (คณะผู้พิพากษา), 2. ศาล (สถานที่) @13-12-2026 14:32:46@
+triki [9] {TEKS} //(tr)// ถัก (นิตติ้ง); trikaĵo ของถัก; trikilo {TEKS} [w] เข็มนิตติ้ง; hoktriki/kroĉtriki {TEKS} //(tr)// ถักโครเชต์ @13-12-2026 14:32:46@
+trikoto [8] {TEKS} ผ้าถัก, เสื้อถักนิตติ้ง @13-12-2026 14:32:46@
 trinki {UL} [3] //(tr)// ดื่ม, 1. ดื่ม, 2. //(f)// ดื่มด่ำ; trinkaĵo [w] เครื่องดื่ม; trinkejo [w] ร้านเหล้า, บาร์, พับ; trinkujo ภาชนะใช้ดื่ม,  แก้ว, เหยือก; eltrinki ดื่มจนหมดแก้ว; sattrinki ดื่มจนพอ, ดื่มจนอิ่ม; trinkvazo เหยือก = trinkujo @30-10-2025 21:59:09@
-tritiko [7] {BOT} ข้าวสาลี
-triumfo [x] ชัยชนะ
-tro {UL} [1] //(adv)// มากเกินไป; troigo [w] สิ่งเกินจริง
+tritiko [7] {AGR} {BOT} ข้าวสาลี @13-12-2026 14:32:46@
+triumfo [x] 1. ชัยชนะ (ยิ่งใหญ่), 2. {HIS} ขบวนแห่ชัยชนะ (ของโรมัน); triumfi //(ntr)// 1. มีชัย, 2. ภูมิใจในชัยชนะ @13-12-2026 14:32:46@
+tro {UL} [1] //(adv)// มากเกินไป; troa มากเกิน; troe อย่างมากเกิน; troaĵo ส่วนเกิน; troigi พูดเกินจริง; troigo [w] 1. สิ่งเกินจริง, การพูดเกินจริง, 2. {BELE} {LIN} อติพจน์; maltro น้อยเกินไป; maltroigo {BELE} {LIN} การพูดน้อยกว่าจริง; tro- //(pre)// มากเกิน @13-12-2026 14:32:46@
 trompi {UL} [6] //(tr)// หลอกลวง, โกง @08-08-2024 15:24:40@
-trotuaro [8] ทางเดินเท้า
-trovi {UL} [6] //(tr)// พบ; troviĝi [w] พบ, มี; eltrovi [w] พบ (สิ่งที่ไม่เคยเจอมาก่อน), ค้นพบ
-trudi [9] //(tr)// บังคับ → devigi
-trumpeto [9] {MUZ} ทรัมเป็ต
-trunko [8] ลำต้น, ลำตัว
-truo {UL} [5] หลุม
-trupo [9] คณะนักแสดง, กองกำลัง, กองทหาร
-tualeto [6] เครื่องอาบน้ำเครื่องแต่งตัวต่าง ๆ
-tubero [9] สิ่งที่มีลักษณะเป็นตุ่ม, หัว (รากของต้นไม้ที่อยู่ใต้ดิน)
-tubo [7] ท่อ
+trotuaro [8] 1. {TRA} ทางเท้า, 2. {FER} ชานชาลา; trotuara เกี่ยวกับทางเท้า; rultrotuaro/movtrotuaro {TRA} ทางเลื่อน @13-12-2026 14:32:46@
+trovi {UL} [6] //(tr)// 1. พบ, หาเจอ, 2. ประสบ, รู้สึก, 3. เห็นว่า (หรือใช้ konsideri, opinii); trovo การพบ; trovaĵo สิ่งที่พบ; troviĝi [w] 1. พบ, มีอยู่, อยู่, 2. ตกอยู่ (ในสภาพ); trovitaĵo ของที่พบ; bontrovo ตามใจชอบ; eltrovi [w] //(tr)// ค้นพบ (สิ่งใหม่); eltrovo การค้นพบ; eltrovema ช่างคิดค้น; retrovi //(tr)// หาพบอีก; sin trovi = troviĝi @13-12-2026 14:32:46@
+trudi [9] //(tr)// บังคับ, ยัดเยียด → devigi; trudema ชอบบังคับ; trudiĝi หลีกเลี่ยงไม่ได้; trudiĝema 1. ชอบเสนอหน้า, 2. ไล่ไม่ไป; altrudi //(tr)// ยัดเยียด; eltrudi บังคับเอา; entrudiĝi สอดแทรก, ก้าวก่าย; entrudulo ผู้บุกรุก; netrudiĝema/nealtrudiĝema ไม่ก้าวก่าย; sin trudi ยัดเยียดตัวเอง; sintrudema ชอบยัดเยียดตัวเอง @13-12-2026 14:32:46@
+trumpeto [9] {MUZ} ทรัมเป็ต; trumpeti //(tr)// 1. {MUZ} เป่าทรัมเป็ต, 2. ให้สัญญาณแตร, 3. //(f)// ป่าวประกาศ; distrumpeti //(tr)// ป่าวประกาศ @13-12-2026 14:32:46@
+trunko [8] 1. {BOT} ลำต้น, 2. = trunketo, 3. {ANA} ลำตัว, 4. {MAT} ทรงตัดยอด, 5. {ARKI} ลำเสา; trunketo ก้าน; trunkido หน่อ @13-12-2026 14:32:46@
+truo {UL} [5] 1. รู, ช่อง, 2. หลุม, a) รู (ที่อยู่ของสัตว์), 3. {KOMP} //(f)// ช่องโหว่; trua/truhava มีรู; trui //(tr)// เจาะรู; truiĝi เป็นรู; tratrui //(tr)// เจาะทะลุ; babiltruo //(vulgare)// ปาก; butontruo {TEKS} รังดุม; fumtruo ช่องควัน; memortruo การลืมชั่วขณะ; mustruo รูหนู; naztruo/nazotruo {ANA} {ZOO} รูจมูก; nigra truo {AST} หลุมดำ; postaĵotruo {ANA} ทวารหนัก; pugtruo //(vulgare)// รูก้น; serurtruo/ŝlosiltruo รูกุญแจ; sontruo {MUZ} ช่องเสียง; ventoltruo/aerumtruo ช่องระบายอากาศ @13-12-2026 14:32:46@
+trupo [9] คณะ, หน่วย, a) {TEA} คณะนักแสดง, b) {MIL} กองกำลัง, กองทหาร, c) {PED} กองลูกเสือ; helpotrupo/helptrupo {MIL} กำลังเสริม @13-12-2026 14:32:46@
+tualeto [6] 1. การแต่งตัว, เครื่องแต่งตัวและเครื่องสำอาง, 2. {TEKS} ชุดแต่งกาย; tualeti //(ntr)// แต่งตัว; tualetado การแต่งเนื้อแต่งตัว; tualetejo 1. ห้องแต่งตัว, 2. //(evitinde)// ห้องน้ำ = necesejo; tualetema รักสวยรักงาม @13-12-2026 14:32:46@
+tubero [9] 1. ปุ่ม, ตุ่ม, ส่วนที่นูนบวม, 2. หัว (ลำต้นหรือรากใต้ดินที่พองโต); hartubero มวยผม @13-12-2026 14:32:46@
+tubo [7] 1. {TEK} ท่อ, หลอด, 2. {RAD} หลอดสุญญากาศ; tubisto ช่างประปา; bildotubo {RAD} หลอดภาพ; blovtubo ไม้ซางเป่าลูกดอก; flekstubo สายยาง, ท่ออ่อน; fumtubo ท่อควัน; glittubo {SPO} สไลเดอร์แบบท่อ; kamentubo {ARKI} ปล่องไฟ; kamentubisto คนทำความสะอาดปล่องไฟ; pafiltubo ลำกล้องปืน; pantalontubo {TEKS} ขากางเกง; provtubo {BIO} {KEM} หลอดทดลอง; vakutubo {RAD} หลอดสุญญากาศ; katodradia tubo {RAD} หลอดรังสีแคโทด @13-12-2026 14:32:46@
 tufo [9] (คำเรียกกลุ่มของสิ่งเล็ก ๆ บาง ๆ ที่รวมอยู่ด้วยกัน) ปอย, กลุ่ม, กระจุก @12-12-2024 20:06:15@
-tuj {UL} [1] //(adv)// ในทันใด, เดี๋ยวนี้
-tuko {UL} [6] ผ้า; bantuko [w] ผ้าขนหนู; tablotuko [w] ผ้าปูโต๊ะ
-tulipo [x] ดอกทิวลิป
-tumoro [x] {MED} เนื้องอก
-tumulto [9] ความโกลาหล, ความอลหม่าน
-tunelo [9] อุโมงค์
-tuno [9] {ZOO} ตัน
-turismo [9] การท่องเที่ยว
-turisto [9] นักท่องเที่ยว
-turmenti {UL} [8] //(tr)// ทรมาร, ทารุณกรรม
-turni {UL} [3] //(tr)// เลี้ยว, พลิก, หัน; turniĝi [w] หมุน, เปลี่ยนทิศ; elturniĝi [8] แก้ไขสถานการณ์
-turo {UL} [7] หอสูง, หอคอย; lumturo [w] ประภาคาร
-tusi {UL} [6] //(ntr)// ไอ; tuso [w] อาการไอ
-tuŝi {UL} [4] //(tr)// จับ; netuŝebla [w] จับต้องไม่ได้
-tuta {UL} [2] ทั้งหมด; entute [w] ทั้งหมด
+tuj {UL} [1] //(adv)// 1. ในทันใด, เดี๋ยวนี้, 2. ติด ๆ, ชิด; tuja ทันที; tujtuj/tujtuje ทันทีทันใด; tujpreta {KUI} สำเร็จรูป @13-12-2026 14:32:46@
+tuko {UL} [6] {TEKS} ผ้า (ผืน); antaŭtuko {TEKS} ผ้ากันเปื้อน; bantuko {TEKS} [w] ผ้าเช็ดตัว, ผ้าขนหนู; buŝtuko {TEKS} ผ้าเช็ดปาก; kaptuko {TEKS} ผ้าคลุมผม; koltuko {TEKS} ผ้าพันคอ; kovrotuko {TEKS} ผ้าคลุม, ผ้าใบ; littuko/litotuko {TEKS} ผ้าปูที่นอน; mantuko {TEKS} ผ้าเช็ดมือ; mortotuko/tombotuko {TEKS} ผ้าห่อศพ; nukotuko ผ้าคลุมต้นคอ; paktuko ผ้าห่อของ; polvotuko {TEKS} ผ้าปัดฝุ่น; poŝtuko/naztuko {TEKS} ผ้าเช็ดหน้า; pototuko {KUI} ผ้าจับหม้อ; saltotuko {SPO} แทรมโพลีน; sekigtuko {TEKS} ผ้าเช็ดจาน; tablotuko {TEKS} [w] ผ้าปูโต๊ะ; viŝtuko {TEKS} ผ้าขี้ริ้ว; zontuko {TEKS} ผ้าเตี่ยว @13-12-2026 14:32:46@
+tulipo [x] {BOT} ดอกทิวลิป @13-12-2026 14:32:46@
+tumoro [x] {MED} เนื้องอก @13-12-2026 14:32:46@
+tumulto [9] ความโกลาหล, ความอลหม่าน, จลาจล; tumulti //(ntr)// วุ่นวาย, ก่อความวุ่นวาย; tumultema ชอบก่อความวุ่นวาย @13-12-2026 14:32:46@
+tunelo [9] {KON} {TRA} อุโมงค์; tuneli //(x)// ขุดอุโมงค์; ventotunelo/blovtunelo อุโมงค์ลม; aerodinamika tunelo {TEK} {AVI} อุโมงค์ลม (อากาศพลศาสตร์) @13-12-2026 14:32:46@
+tuno [9] 1. ตัน (1,000 กิโลกรัม), 2. //(arkaismo)// {ZOO} ปลาทูน่า = tinuso @13-12-2026 14:32:46@
+turismo [9] การท่องเที่ยว; turismi ท่องเที่ยว; agroturismo การท่องเที่ยวเชิงเกษตร; amasturismo การท่องเที่ยวแบบมวลชน; santurismo {MED} การท่องเที่ยวเชิงสุขภาพ; seksturismo การท่องเที่ยวเชิงเพศ; Monda Organizaĵo pri Turismo (MOT) {POL} องค์การการท่องเที่ยวโลก @13-12-2026 14:32:46@
+turisto [9] นักท่องเที่ยว (หรือใช้ vojaĝanto, ekskursanto, turismanto) @13-12-2026 14:32:46@
+turmenti {UL} [8] //(tr)// 1. ทรมาน, ทารุณ (ทางกาย), 2. //(f)// ทรมานใจ; turmenta ทรมาน; turmento ความทรมาน; turmentegi //(tr)// ทรมานอย่างหนัก; turmentiĝi //(ntr)// ทุกข์ทรมาน; elturmenti //(tr)// ทรมานจนหมดแรง @13-12-2026 14:32:46@
+turni {UL} [3] //(tr)// 1. หมุน, พลิก, 2. หัน, เลี้ยว, 3. เปลี่ยน (สภาพ); turniĝi/sin turni [w] 1. หมุน, 2. เปลี่ยนทิศ, 3. หันความสนใจ, 4. กลายเป็น; turniĝo การหมุน; deturni/forturni //(tr)// เบี่ยงเบน; deturniĝi/forturniĝi //(ntr)// หันไปทางอื่น; elturniĝi [8] //(f)// เอาตัวรอด, แก้ไขสถานการณ์; elturniĝo ทางออก, ข้ออ้าง; elturnaĵo ทางออก, ช่องโหว่; returne 1. ย้อนกลับ, 2. //(f)// เป็นการตอบแทน; returnite กลับด้าน; akvoturno 1. {MAR} น้ำวน, 2. นาคเล่นน้ำ; kapturno {MED} อาการเวียนหัว; kapturniĝo {MED} //(malofte)// = kapturno; parolturno {LIN} สำนวน @13-12-2026 14:32:46@
+turo {UL} [7] 1. {ARKI} หอสูง, หอคอย, 2. {SPO} เรือ (หมากรุก); Babelturo {BIB} {ESP} หอบาเบล; regturo/kontrolturo {AVI} หอบังคับการบิน; lumturo [w] 1. {ARKI} ประภาคาร, 2. //(f)// ผู้นำทาง; ebura turo //(frazaĵo)// หอคอยงาช้าง @13-12-2026 14:32:46@
+tusi {UL} [6] //(ntr)// 1. ไอ, 2. กระแอม (เรียกความสนใจ); tus (เสียงไอ) แค่ก; tuso [w] อาการไอ @13-12-2026 14:32:46@
+tuŝi {UL} [4] //(tr)// 1. แตะ, สัมผัส, a) จับ, แตะ (ด้วยมือหรือร่างกาย), b) สัมผัส, ถูก, 2. //(f)// ยุ่ง, a) แก้ไขในทางเสีย, b) พูดถึงผ่าน ๆ, 3. //(f)// เกี่ยวข้อง, a) ทำให้ซาบซึ้ง, b) เกี่ยวกับ; tuŝo การสัมผัส; tuŝegi //(tr)// กระแทก; tuŝeti/flugtuŝi/duontuŝi //(tr)// แตะเบา ๆ; intertuŝi แตะกัน, ติดกัน; retuŝi //(tr)// 1. แตะอีก, 2. รีทัช, 3. แก้ไขปรับปรุง; netuŝebla [w] แตะต้องไม่ได้; netuŝebleco ความแตะต้องไม่ได้, ความคุ้มกัน; netuŝeblulo {REL} จัณฑาล; netuŝita 1. ไม่ถูกแตะต้อง, 2. //(f)// บริสุทธิ์; kortuŝa ซาบซึ้งใจ; kortuŝi //(tr)// ทำให้ซาบซึ้ง; kortuŝiĝi //(ntr)// ซาบซึ้ง; kortuŝo ความซาบซึ้ง @13-12-2026 14:32:46@
+tuta {UL} [2] ทั้งหมด, ทั้งสิ้น; tute โดยสิ้นเชิง, ทั้งหมด; tuto ส่วนรวม, ทั้งหมด; tutaĵo สิ่งที่ครบถ้วนเป็นหนึ่งเดียว; tuteco ความครบถ้วน, ความเป็นเอกภาพ; tuteca 1. ครบถ้วน, 2. {MAT} (ลำดับ) ทั้งหมด; tutismo {POL} องค์รวมนิยม; entute [w] 1. โดยรวม, 2. สรุปแล้ว, 3. //(evitinde)// รวมทั้งหมด @13-12-2026 14:32:46@
 <!-- U -->
 -u {UL} [0] //(fin)// ตัวลงท้ายกริยาแสดงคำสั่ง: //ni iru!// พวกเราไปกันเถอะ, //skribu nun!// เขียนเดี๋ยวนี้
 -uj- {UL} [0] //(suf)// พยางค์เติมท้ายเพื่อแสดงว่าเป็นภาชนะ ที่อยู่ของ ต้นไม้ หรือประเทศ //(แบบเก่า)//: paperujo [w] ที่ใส่กระดาษ; abelujo [w] รังผึ้ง; bananujo [w] ต้นกล้วย; Anglujo [w] ประเทศอังกฤษ
@@ -2613,111 +2610,110 @@ uzi {UL} [3] //(tr)// ใช้; uzo การใช้; uzado การใช�
 <!-- Ŭ -->
 ŭa! [x] //(ekkrio)// //(PIV)// เสียงร้องของเด็กหรือสุนัข @10-06-2026 18:19:03@
 ŭato [x] //(PIV)// วัตต์ = vato @10-06-2026 18:20:23@
-<!-- V -->
-vadi [9] //(ntr)// ลุย (น้ำ, โคลน)
-vagi [9] //(ntr)// เดินทางอย่างไม่มีจุดหมาย
-vagino [x] ช่องคลอด
-vagono [4] ตู้รถไฟ; vagonaro [w] ขบวนรถไฟ
-vaka [x] ว่าง, อิสระ
-vakcino [8] วัคซีน; vakcini [w] //(tr)// ฉีดวัคซีนให้
-vakso {UL} [9] ขี้ผึ้ง; sigelvakso ครั่ง
-vakuo [x] สูญญากาศ
-valida [9] ยังใช้ได้
-valizo [7] กระเป๋าเดินทาง
-valo [6] หุบเขา
-valoro [3] คุณค่า; valori [w] //(ntr)// มีคุณค่า; senvalora [w] ไม่มีค่า, ไร้ค่า
-vana {UL} [7] ไร้ประโยชน์
-vango {UL} [6] แก้ม; sidvango [w] แก้มก้น
-vanta [9] ไร้สาระ, ไม่มีประโยชน์
-vaporo {UL} [5] ไอน้ำ; vaporumi = vaporkuiri [w] นึ่ง, อบไอน้ำ
-varbi [x] //(tr)// ทำให้...เป็นสมาชิก (กลุ่ม, ชมรม, สมาคม), ทำให้...เป็นทหาร
-varii [8] //(ntr)// แปรผัน, ผันแปร, เปลี่ยนแปลง
-varma {UL} [3] ร้อน, อุ่น, อบอุ่น; malvarma [w] เย็น, หนาว; malvarmumo [w] ไข้หวัด
-varo [8] สินค้า, ผลิตภัณฑ์
-varti [9] //(tr)// เลี้ยงดู; vartejo [w] สถานเลี้ยงเด็ก
-vasta {UL} [5] ใหญ่มโหฬาร; disvastigi [w] เผยแพร่
-vato [7] สำลีก้อน → kotono
-vazo {UL} [7] แจกัน
-ve! [7] //(ekkrio)// โธ่เอ้ย
-vegetalo [9] พืช = vegetaĵo → planto
-vegetara [9] มังสวิรัติ; vegetarano [w] ผู้ที่กินมังสวิรัติ
-vejno [9] หลอดเลือดดำ
-veki {UL} [4] //(tr)// ปลุก; vekiĝi [w] ตื่น
-velki {UL} [8] //(ntr)// เหี่ยว, ห่อเหี่ยว
-velo [8] ใบเรือ; velŝipo [w] เรือใบ, สำเภา
-veluro [9] ผ้ากำมะหยี่
-vendi {UL} [4] //(tr)// ขาย; vendejo [w] ร้านขายของ
-vendredo {UL} [5] วันศุกร์
-veneno {UL} [8] ยาพิษ
-venĝi {UL} [9] //(x)// แก้แค้น
-veni {UL} [2] //(ntr)// มา; alveni [w] //(ntr)// มาถึง; deveni [w] มาจาก, สืบเนื่องจาก; deveno [w] ตระกูล, เชื้อสาย; enveni [w] เข้ามา(ถึง); interveni [w] เข้าขวาง, แทรกแซง; interveno [w] การแทรกแซง; kunveni/kunveno [w] ประชุม, ชุมนุม; kunvenejo [w] ที่ประชุม; reveni [w] กลับมา
-venki {UL} [6] //(x)//; venko [w] ชนะ → triumfo
-vento {UL} [3] ลม; ventumilo [w] พัดลม
-ventro {UL} [7] ท้อง
-vera {UL} [3] จริง; malvera [w] เท็จ, ไม่จริง; vero [w] ความจริง
-verbo [8] {GRA} คำกริยา
-verda {UL} [4] สีเขียว
-vergo [8] กิ่งไม้, ไม้เรียว; vergi [w] //(ntr)// ตีด้วยไม้เรียว
-verko {UL} [5] บทประพันธ์, งานเขียน; verki [w] //(tr)// ประพันธ์, เขียน; verkisto [w] นักประพันธ์, นักเขียน → aŭtoro
-vermo {UL} [7] {ZOO} หนอน
-versio [x] เวอร์ชัน, รุ่น
-verso [7] (บทกวี) บาท, (พระคริสต์ธรรมคำภีร์) ข้อ
-verŝi {UL} [7] //(tr)// เท (ของเหลว) → ŝuti
-vertico [9] จุดยอด
-vertikalo [9] เส้นแนวตั้ง
-verto [8] ส่วนยอดกะโหลก
+<!-- V -->vadi [9] //(ntr)// 1. ลุย (น้ำ, โคลน, หิมะ, ทราย), 2. //(f)// ฝ่าฟัน (ความยากลำบาก); vadejo 1. ที่ตื้นสำหรับลุยข้าม = travadejo, 2. {SPO} สระเด็กเล่น; travadi //(tr)// ลุยข้าม; travadejo ที่ตื้นสำหรับลุยข้ามแม่น้ำ @13-12-2026 13:29:55@
+vagi [9] //(ntr)// เดินทางอย่างไม่มีจุดหมาย, เร่ร่อน, ท่องไป; vago/vagado การเร่ร่อน, การท่องไปอย่างไร้จุดหมาย; vagulo คนเร่ร่อน, คนจรจัด; ĉirkaŭvagi //(ntr)// เตร็ดเตร่ไปรอบ ๆ; forvagi ออกนอกทาง, หลงทาง; gapvagi //(ntr)// เดินเล่นดูโน่นดูนี่ @13-12-2026 13:29:55@
+vagino [x] {ANA} ช่องคลอด; vagina {ANA} เกี่ยวกับช่องคลอด @13-12-2026 13:29:55@
+vagono [4] {FER} ตู้รถไฟ; vagonaro {FER} [w] ขบวนรถไฟ; vagoneto รถเข็นราง (ในเหมือง งานก่อสร้าง); manĝvagono {FER} ตู้เสบียง @13-12-2026 13:29:55@
+vaki [x] //(ntr)// ว่าง, ไม่มีผู้ครอง (ตำแหน่ง สถานที่); vaka 1. ว่าง, อิสระ, 2. //(f)// กลวง, ว่างเปล่า @13-12-2026 13:29:55@
+vakcino [8] {MED} วัคซีน; vakcini {MED} [w] //(tr)// ฉีดวัคซีนให้; vakcinado {MED} การฉีดวัคซีน @13-12-2026 13:29:55@
+vakso {UL} [9] 1. ขี้ผึ้ง (จากผึ้ง), 2. {TEK} แว็กซ์, ไข; vaksi/vaksumi //(tr)// ลงขี้ผึ้ง, ลงแว็กซ์; orelvakso ขี้หู; sigelvakso ครั่ง @13-12-2026 13:29:55@
+vakuo [x] {FIZ} {POL} สุญญากาศ; vakuigi ทำให้เป็นสุญญากาศ, สูบออกให้หมด @13-12-2026 13:29:55@
+valida [9] ยังใช้ได้, มีผลใช้ได้; validi //(ntr)// มีผลใช้ได้; valido/valideco ความมีผลใช้ได้; nevalida/malvalida/senvalida ใช้ไม่ได้, เป็นโมฆะ; malvalidigi/senvalidigi ทำให้เป็นโมฆะ, ยกเลิก; malvalidiĝi/eksvalidiĝi/senvalidiĝi //(ntr)// หมดอายุ, หมดผลบังคับ @13-12-2026 13:29:55@
+valizo [7] กระเป๋าเดินทาง @13-12-2026 13:29:55@
+valo [6] {GEOG} หุบเขา; valeto {GEOG} หุบเขาเล็ก; glaĉervalo/glaĉera valo {GEOG} หุบเขาธารน้ำแข็ง; rivervalo/rivera valo {GEOG} หุบเขาแม่น้ำ; krutvalo หุบเขาชัน, หุบผา; Silicia Valo {GEOG} ซิลิคอนแวลลีย์; Valo de la Reĝoj {GEOG} หุบเขากษัตริย์ (อียิปต์) @13-12-2026 13:29:55@
+valori [3] //(x)// 1. มีคุณค่า, 2. เทียบเท่า, 3. คุ้มค่า, ควรค่า, 4. {EKON} มีราคา, 5. เท่ากับ; valoro [w] 1. คุณค่า, 2. ราคา, มูลค่า, 3. {FIL} คุณค่า (ทางศีลธรรม สุนทรียะ), 4. ของมีค่า, 5. {MAT} {KOMP} ค่า; valora 1. มีค่า, 2. มีค่ามาก; valoraĵo ของมีค่า; altvalora/grandvalora/multvalora มีค่าสูง, ล้ำค่า; egalvalora/samvalora มีค่าเท่ากัน; egalvalori/samvalori มีค่าเท่ากับ; interŝanĝvaloro {EKON} มูลค่าแลกเปลี่ยน; limvaloro ค่าขีดจำกัด; senvalora [w] ไม่มีค่า, ไร้ค่า; senvaloraĵo สิ่งไร้ค่า; senvalorigi //(tr)// ทำให้ไร้ค่า; plivaloro {EKON} ส่วนเพิ่มมูลค่า; plusvaloro 1. มูลค่าเพิ่ม, 2. {EKON} มูลค่าส่วนเกิน (ในลัทธิมาร์กซ์); plivalorigi เพิ่มคุณค่า; uzvaloro มูลค่าใช้สอย; vervaloro {MAT} ค่าความจริง; absoluta valoro {MAT} ค่าสัมบูรณ์ @13-12-2026 13:29:55@
+vana {UL} [7] 1. ไร้ประโยชน์, ไร้ผล, 2. ไม่เป็นจริง, เป็นแค่ภาพ; vane อย่างไร้ผล, เปล่าประโยชน์; vaneco ความไร้ผล; vanigi //(tr)// ทำให้ไร้ผล, ทำให้ล้มเหลว @13-12-2026 13:29:55@
+vango {UL} [6] {ANA} แก้ม; ruĝvanga แก้มแดง; survangi //(tr)// ตบหน้า; survango การตบหน้า; pufvangeto {ANA} โหนกแก้ม; sidvango {ANA} [w] แก้มก้น @13-12-2026 13:29:55@
+vanta [9] 1. ไร้สาระ, ไม่มีประโยชน์, ไม่จีรัง, 2. หลงตัวเอง, ขี้อวด; vanto/vanteco ความไร้สาระ, ความหลงตัว; vantaĵo สิ่งไร้สาระ; vantemo/vantamo นิสัยหลงตัว, ความโอ้อวด @13-12-2026 13:29:55@
+vaporo {UL} [5] 1. ไอน้ำ, ไอ, 2. สิ่งที่เลือนรางเหมือนไอ; vapora 1. มีไอ, ใช้ไอน้ำ, 2. คล้ายไอ; vapori //(ntr)// ปล่อยไอ; vaporigi //(tr)// 1. ทำให้เป็นไอ, 2. ระเหยไป; vaporigilo เครื่องพ่นไอ; vaporiĝi //(ntr)// 1. กลายเป็นไอ, 2. สลายไป; vaporumi = vaporkuiri [w] นึ่ง, อบไอน้ำ; vaporumilo {KUI} ลังถึง, หม้อนึ่ง; elvaporiĝi/forvaporiĝi //(ntr)// //(f)// ระเหยหายไป @13-12-2026 13:29:55@
+varbi [x] //(tr)// 1. {MIL} ทำให้...เป็นทหาร, เกณฑ์, 2. {POL} ทำให้...เป็นสมาชิก (กลุ่ม, ชมรม, สมาคม), 3. {EKON} หาลูกค้า; varbilo สื่อโฆษณา; varbisto ผู้หาสมาชิก, ผู้หาคน; privarbi ประชาสัมพันธ์, โปรโมต @13-12-2026 13:29:55@
+varii [8] //(ntr)// 1. แปรผัน, ผันแปร, เปลี่ยนแปลง, 2. เบี่ยงเบน (ในขอบเขต); varia 1. แปรผันได้, 2. หลากหลาย; variaĵo รูปแปร, a) {MUZ} การแปรทำนอง, b) {BIO} พันธุ์แปร; varianta 1. ที่แปรผัน, 2. {MAT} ที่เป็นตัวแปร; varianto {MAT} //(arkaismo)// ตัวแปร = variablo; variema เปลี่ยนแปลงง่าย; variigi //(tr)// ทำให้หลากหลาย @13-12-2026 13:29:55@
+varma {UL} [3] 1. อุ่น, อบอุ่น, 2. (เสื้อผ้า) ให้ความอบอุ่น, 3. ไม่หนาว, 4. //(f)// อบอุ่น, เป็นมิตร; varme อย่างอบอุ่น; varmi อุ่น, รู้สึกอุ่น; varmo 1. ความอบอุ่น, 2. {FIZ} ความร้อน; varmega 1. ร้อน, 2. //(f)// เร่าร้อน; varmego 1. ความร้อน, a) {MET} อากาศร้อนจัด, b) {MED} ไข้สูง, 2. //(f)// ความเร่าร้อน; varmegigi ทำให้ร้อน; varmeta ฟุ่น ๆ, อุ่น ๆ; varmigi //(tr)// 1. ทำให้อุ่น, 2. รักษาความอบอุ่น; malvarma [w] 1. เย็น, หนาว, 2. ไม่อุ่น, 3. //(f)// เย็นชา, 4. //(f)// ไม่กระตือรือร้น; malvarme อย่างเย็นชา, (อากาศ) หนาว; malvarmo ความหนาว, ความเย็น; malvarmigi //(tr)// ทำให้เย็น; malvarmego ความหนาวจัด; malvarmeta เย็นสบาย; malvarmeto ความเย็นสบาย; malvarmumi {MED} //(ntr)// เป็นหวัด; malvarmumo {MED} [w] ไข้หวัด; varmegimuna/varmegrezista {TEK} ทนความร้อน @13-12-2026 13:29:55@
+varo [8] {EKON} สินค้า, ผลิตภัณฑ์; kaŝvaro/kamuflovaro สินค้าเถื่อน; skribvaro เครื่องเขียน; teksvaro สิ่งทอ @13-12-2026 13:29:55@
+varti [9] //(tr)// 1. เลี้ยงดู, 2. ดูแลรักษา; vartejo [w] สถานเลี้ยงเด็ก; vartisto {PED} พี่เลี้ยงเด็ก; vartistino {PED} พี่เลี้ยงเด็ก (หญิง); infanvartejo {PED} สถานรับเลี้ยงเด็กเล็ก @13-12-2026 13:29:55@
+vasta {UL} [5] 1. กว้างใหญ่, ใหญ่มโหฬาร, 2. //(f)// กว้างขวาง, 3. {FON} (สระ) เปิด; vastega กว้างใหญ่มาก; vastego ความกว้างใหญ่; vastejo ที่โล่งกว้าง; vastigi //(tr)// 1. ขยาย, 2. //(arkaismo)// เผยแพร่; vastiĝi //(ntr)// ขยายตัว; vastigaĵo 1. ส่วนที่ขยาย, 2. {MAT} การขยายฟังก์ชัน; disvastigi [w] //(tr)// 1. แผ่กระจาย, 2. เผยแพร่; disvastiĝi //(ntr)// แพร่กระจาย; malvasta 1. คับแคบ, 2. //(f)// จำกัด, 3. //(f)// ใกล้ชิด, 4. {FON} (สระ) ปิด; malvastigaĵo 1. ส่วนที่ทำให้แคบ, 2. {MAT} การจำกัดฟังก์ชัน; malvastigi //(tr)// ทำให้แคบลง; malvastiĝi //(ntr)// แคบลง; plivastiĝi //(ntr)// ขยายกว้างขึ้น; mondvasta ทั่วโลก @13-12-2026 13:29:55@
+vato [7] สำลีก้อน → kotono; vati //(tr)// 1. บุสำลี, 2. //(f)// ทำให้นุ่ม, ทำให้พร่ามัว; vatumi บุนวม; sukervato {KUI} สายไหม @13-12-2026 13:29:55@
+vazo {UL} [7] แจกัน, ภาชนะ; vazaro {KUI} ชุดจานชาม; fandvazo {KEM} {TEK} เบ้าหลอม; noktovazo กระโถน; transvazigi //(tr)// ถ่ายภาชนะ; vazlavilo/vazlavmaŝino {KUI} เครื่องล้างจาน @13-12-2026 13:29:55@
+ve! [7] //(ekkrio)// 1. โธ่เอ้ย, อนิจจา, 2. วิบัติแก่...; vea เศร้าโศก, เจ็บปวด; vei //(x)// คร่ำครวญ; veo เสียงคร่ำครวญ; hejmveo ความคิดถึงบ้าน; ho ve โอ้ อนิจจา @13-12-2026 13:29:55@
+vegetalo [9] {BOT} พืช = vegetaĵo → planto; vegetala เกี่ยวกับพืช; vegetalaro {BOT} พืชพรรณ; vegetala regno {SCI} {BIO} อาณาจักรพืช @13-12-2026 13:29:55@
+vegetara [9] มังสวิรัติ; vegetarano [w] ผู้ที่กินมังสวิรัติ; vegetaranismo/vegetarismo ลัทธิมังสวิรัติ @13-12-2026 13:29:55@
+vejno [9] 1. {ANA} หลอดเลือดดำ, 2. {MIN} สายแร่, 3. ลายเส้น (ในเนื้อไม้ หิน); vejni //(tr)// ทำลายเส้น @13-12-2026 13:29:55@
+veki {UL} [4] //(tr)// 1. ปลุก, 2. //(f)// ปลุกเร้า, กระตุ้น, 3. ทำให้เกิด; veka 1. ที่ปลุก, 2. //(evitinde)// ตื่นอยู่; veko การปลุก; vekiĝi [w] //(ntr)// 1. ตื่น, 2. กระปรี้กระเปร่าขึ้น, 3. เกิดขึ้น @13-12-2026 13:29:55@
+velki {UL} [8] //(ntr)// 1. เหี่ยว, 2. //(f)// ห่อเหี่ยว, ร่วงโรย; velka เหี่ยว, ไม่สด; velkema 1. เหี่ยวง่าย, 2. //(f)// ไม่ยั่งยืน, ชั่วคราว; velkigi //(tr)// ทำให้เหี่ยว; forvelki //(ntr)// เหี่ยวแห้งไป; nevelkema 1. ไม่เหี่ยวง่าย, เขียวตลอด, 2. //(f)// ไม่เสื่อมสลาย @13-12-2026 13:29:55@
+velo [8] 1. {SHI} ใบเรือ, 2. {ANA} {FON} เพดานอ่อน; veli {SHI} //(ntr)// แล่นเรือใบ; velaro {SHI} ใบเรือทั้งหมด; Velaro {AST} กลุ่มดาวใบเรือ; velŝipo [w] เรือใบ, สำเภา; antaŭvelo/frontvelo {SHI} ใบหน้า; ĉefvelo/grandvelo {SHI} ใบหลัก; oblikva velo {SHI} ใบเรือตามยาว; rekta velo/kvadrata velo {SHI} ใบเรือสี่เหลี่ยม; stajvelo {SHI} ใบสาย; topvelo {SHI} ใบยอด; velsono {FON} เสียงเพดานอ่อน @13-12-2026 13:29:55@
+veluro [9] 1. {TEKS} ผ้ากำมะหยี่, 2. ผิวนุ่มเหมือนกำมะหยี่; velura 1. ทำจากกำมะหยี่, 2. //(f)// นุ่มนวล @13-12-2026 13:29:55@
+vendi {UL} [4] {EKON} //(tr)// ขาย; vendo {EKON} การขาย; vendado การค้าขาย; vendejo {EKON} {RET} [w] ร้านขายของ; vendisto {EKON} คนขาย, พนักงานขาย; ĉiovendejo {EKON} ห้างสรรพสินค้า; disvendi/elvendi ขายล้างสต็อก; forvendi //(tr)// 1. ขายทิ้ง, 2. ขายหมด; revendi //(tr)// ขายต่อ; supervendejo/vendejego {EKON} ซูเปอร์มาร์เก็ต; detalvendisto {EKON} ผู้ค้าปลีก; rabatvendi ขายลดราคา @13-12-2026 13:29:55@
+vendredo {UL} [5] {KAL} {ISL} วันศุกร์; Sankta Vendredo/Paska Vendredo {KRI} วันศุกร์ประเสริฐ @13-12-2026 13:29:55@
+veneno {UL} [8] 1. {MED} ยาพิษ, พิษ, 2. //(f)// สิ่งเป็นพิษ (ต่อจิตใจ สังคม); venena 1. มีพิษ, 2. //(f)// อันตรายเหมือนพิษ; veneni //(tr)// 1. วางยาพิษ, a) ฆ่าด้วยยาพิษ, b) ผสมยาพิษ, 2. //(f)// ทำให้เสียบรรยากาศ; veneniĝi //(ntr)// ได้รับพิษ; veneniĝo ภาวะเป็นพิษ; kontraŭveneno {MED} ยาแก้พิษ @13-12-2026 13:29:55@
+venĝi {UL} [9] //(x)// แก้แค้น, a) //(tr)// แก้แค้นแทน (ใคร), b) //(tr)// แก้แค้น (เรื่องใด), c) //(ntr)// แก้แค้น; venĝa ที่แก้แค้น; venĝanto ผู้แก้แค้น; venĝo การแก้แค้น; venĝemo ความอาฆาต @13-12-2026 13:29:55@
+veni {UL} [2] //(ntr)// 1. มา, 2. ไป (จากที่หนึ่งถึงอีกที่), 3. มาถึง, 4. บรรลุ (ผล), 5. เป็นผลมาจาก, 6. (เวลา) มาถึง, 7. {BIB} สมสู่; venigi 1. เรียกให้มา, 2. สั่งมา, 3. พามา; venonta ที่จะมาถึง, ถัดไป; alveni [w] //(ntr)// 1. มาถึง, 2. //(f)// เกิดขึ้น, 3. //(arkaismo)// //(tr)// บรรลุ; alveno การมาถึง; antaŭveni //(tr)// มาก่อน, ชิงตัดหน้า; bonvena เป็นที่ต้อนรับ; bonveno การต้อนรับ; bonvenigi //(tr)// ต้อนรับ; deveni [w] //(ntr)// 1. มาจาก, สืบเนื่องจาก, 2. สืบเชื้อสายจาก, 3. เป็นผลมาจาก, 4. {KRI} (พระจิต) เนื่องมาจาก; deveno [w] ตระกูล, เชื้อสาย, ที่มา; elveni ออกมา; enveni [w] //(ntr)// 1. เข้ามา(ถึง), 2. {BIB} สมสู่; interveni [w] //(ntr)// 1. เข้าขวาง, แทรกแซง, 2. เกิดขึ้นแทรก; interveno [w] การแทรกแซง; kunveni/kunveno [w] ประชุม, ชุมนุม; kunvenejo [w] ที่ประชุม; ĉefkunveno ที่ประชุมใหญ่; malbonvenigi ต้อนรับอย่างไม่ดี; novalveninto ผู้มาใหม่; postveni //(tr)// ตามมา; reveni [w] //(ntr)// กลับมา; reveno การกลับมา; samdevena มีที่มาเดียวกัน; senrevene //(f)// อย่างไม่หวนกลับ; datreveno {KAL} วันครบรอบ; pintkunveno {POL} การประชุมสุดยอด; videkunveno/videokunveno {TEL} การประชุมทางวิดีโอ @13-12-2026 13:29:55@
+venki {UL} [6] //(x)// 1. ชนะ (ศัตรู), 2. ชนะ (คู่แข่ง), 3. //(f)// เอาชนะ (อุปสรรค) → triumfo; venko [w] ชัยชนะ; malvenki แพ้; malvenko ความพ่ายแพ้; nevenkebla ไม่มีใครเอาชนะได้; egalvenko {SPO} เสมอ; finvenkismo {ESP} ลัทธิมุ่งชัยชนะขั้นสุดท้าย; Fina Venko {ESP} ชัยชนะขั้นสุดท้าย (เอสเปรันโตเป็นภาษากลางโลก) @13-12-2026 13:29:55@
+vento {UL} [3] 1. {MET} ลม, 2. //(f)// กระแส, แนวโน้ม; venta 1. เกี่ยวกับลม, 2. //(f)// เลื่อนลอย; venti {MET} //(ntr)// ลมพัด; ventego 1. {MET} พายุ, 2. //(f)// การโหมกระหน่ำ; venteto สายลมอ่อน; ventumi //(tr)// 1. พัด, ระบายอากาศ, 2. {AGR} ฝัดข้าว; ventumilo [w] 1. พัดลม, พัด, 2. {AGR} กระด้ง; ventanima ใจลอย, ไม่ไตร่ตรอง; disventumi/disventigi พัดให้กระจาย; dorsovento/dorsvento ลมส่ง; kirlovento/turnovento ลมหมุน; kirloventego พายุทอร์นาโด; neĝvento หิมะพร้อมลม; neĝventego/neĝoventego พายุหิมะ @13-12-2026 13:29:55@
+ventro {UL} [7] 1. {ANA} ท้อง, 2. ท้อง (ที่หิว ที่รับอาหาร), 3. ครรภ์ @13-12-2026 13:29:55@
+vera {UL} [3] 1. จริง, 2. แท้, ไม่หลอกลวง; vere 1. อย่างจริงแท้, 2. ที่จริงแล้ว; vero [w] ความจริง; veraĵo ข้อเท็จจริง; vereco ความเป็นจริง; verema ซื่อตรง, พูดจริง; veremo ความซื่อตรง; verigi 1. ทำให้เป็นจริง, 2. {MAT} สอดคล้องกับ (เงื่อนไข); verismo {BELE} {MUZ} ลัทธิเวริสโม; envere โดยแท้จริง; malvera/kontraŭvera [w] เท็จ, ไม่จริง; plivere ถูกต้องกว่านั้น, ที่จริงคือ; ververa จริงแท้แน่นอน; ververe จริงแท้แน่นอน; verama ใฝ่หาความจริง @13-12-2026 13:29:55@
+verbo [8] {GRA} คำกริยา; verbigi {GRA} //(tr)// ทำให้เป็นคำกริยา; agverbo {GRA} กริยาแสดงการกระทำ; daŭrverbo {GRA} กริยาแสดงความต่อเนื่อง; helpverbo {GRA} กริยาช่วย; rezultverbo {GRA} กริยาแสดงผลสำเร็จ; statverbo {GRA} กริยาแสดงสภาวะ @13-12-2026 13:29:55@
+verda {UL} [4] 1. สีเขียว, 2. //(f)// เกี่ยวกับพรรคกรีน; verdi //(ntr)// เป็นสีเขียว; verdo สีเขียว; verdaĵo พืชผักสีเขียว; verdulo 1. คนใส่สีเขียว, 2. {ESP} ผู้ใช้เอสเปรันโตที่กระตือรือร้น, 3. {POL} นักอนุรักษ์สิ่งแวดล้อม, พรรคกรีน; bluverda สีเขียวอมฟ้า; ĉiamverda {BOT} ไม่ผลัดใบ @13-12-2026 13:29:55@
+vergo [8] 1. กิ่งไม้, 2. ไม้เรียว; vergi [w] //(tr)// ตีด้วยไม้เรียว; ŝargvergeto ไม้กระทุ้งดินปืน @13-12-2026 13:29:55@
+verko {UL} [5] 1. บทประพันธ์, งานเขียน, 2. //(f)// ผลงาน; verki [w] //(tr)// ประพันธ์, เขียน; verkaro 1. ผลงานทั้งหมด, 2. {TIP} ชุดรวมผลงาน; verkejo ห้องทำงานเขียน; verkilo {KOMP} โปรแกรมประมวลผลคำ; verkinto ผู้ประพันธ์, ผู้เขียน; verkisto [w] นักประพันธ์, นักเขียน → aŭtoro; elverki เรียบเรียงจนสมบูรณ์; kunverki ร่วมเขียน; reverki เขียนใหม่, ปรับปรุง; artverko งานศิลปะ; ĉefverko {BELA} ผลงานชิ้นเอก; dramverkisto {TEA} นักเขียนบทละคร; finverki เขียนจบ; majstroverko 1. ผลงานสอบระดับช่างครู, 2. ผลงานชิ้นเอก; referencverko {TIP} หนังสืออ้างอิง; vivoverko ผลงานแห่งชีวิต @13-12-2026 13:29:55@
+vermo {UL} [7] 1. หนอน, 2. {ZOO} หนอน (สัตว์ไม่มีกระดูกสันหลัง), 3. //(f)// ความทุกข์ที่กัดกิน, 4. //(f)// คนต่ำช้า, 5. {KOMP} เวิร์ม (โปรแกรม); vermoj {ZOO} พวกหนอน; fadenvermoj {ZOO} หนอนตัวกลม (นีมาโทด); librovermulo {TIP} //(frazaĵo)// หนอนหนังสือ; lignovermo {ZOO} มอดไม้; platvermoj {ZOO} หนอนตัวแบน; ringovermoj {ZOO} หนอนปล้อง; tervermo {ZOO} ไส้เดือน @13-12-2026 13:29:55@
+versio [x] 1. เวอร์ชัน, รุ่น, 2. ฉบับ (แก้ไข); provversio/betaversio รุ่นทดลอง, เบต้า @13-12-2026 13:29:55@
+verso [7] {POE} (บทกวี) บาท, วรรค, (พระคริสต์ธรรมคัมภีร์) ข้อ; versi {POE} //(ntr)// แต่งกลอน; versaĵo {POE} บทกลอน; versisto {POE} นักแต่งกลอน; versero 1. ส่วนของบาท, 2. //(arkaismo)// คณะ (ฉันทลักษณ์); unuverso {POE} กลอนบาทเดียว; duverso/duversaĵo กลอนคู่; kvarverso/kvarversaĵo กลอนสี่บาท; versfarado {POE} ฉันทลักษณ์, ศิลปะการแต่งกลอน @13-12-2026 13:29:55@
+verŝi {UL} [7] //(tr)// 1. เท (ของเหลว), 2. //(f)// สาด, โปรยลงบน, 3. //(f)// เติมให้เต็ม → ŝuti; verŝiĝi ไหลออก, หลั่ง; verŝisto คนรินเครื่องดื่ม; Verŝisto {AST} กลุ่มดาวคนแบกหม้อน้ำ, ราศีกุมภ์; ĉirkaŭverŝi //(tr)// ไหลล้อมรอบ; disverŝi //(tr)// 1. รินแจก, 2. หก, ทำหกกระจาย; elverŝi //(tr)// เทออกจนหมด; enverŝi //(tr)// เทใส่, ริน; priverŝi/surverŝi //(tr)// รดน้ำ, ราด; superverŝi //(tr)// ท่วม, ไหลล้น; korelverŝo การระบายความในใจ; sangoverŝo/sangoverŝado 1. การนองเลือด, 2. {REL} การบูชายัญด้วยเลือด @13-12-2026 13:29:55@
+vertico [9] {MAT} 1. จุดยอด, a) จุดยอด (รูปหลายเหลี่ยม), b) จุดยอด (ทรงหลายหน้า), c) จุดยอด (กรวย), d) จุดยอด (มุม), 2. {MAT} จุดยอด, โหนด (ของกราฟ) @13-12-2026 13:29:55@
+vertikala [9] 1. {FIZ} {TEK} ตั้งฉาก, แนวดิ่ง, 2. {TIP} แนวตั้ง (ในหน้ากระดาษ), 3. {EKON} เฉพาะสาขา, แนวดิ่ง; vertikalo 1. {FIZ} เส้นแนวดิ่ง, เส้นแนวตั้ง, 2. {TIP} {KOMP} {SPO} คอลัมน์, แถวตั้ง, 3. {MAT} a) เส้นแนวตั้ง, b) หลัก (ของเมทริกซ์), c) เมทริกซ์หลัก, 4. //(arkaismo)// = vertikalilo; vertikalilo {TEK} ลูกดิ่ง @13-12-2026 13:29:55@
+verto [8] {ANA} ส่วนยอดกะโหลก, กลางกระหม่อม @13-12-2026 13:29:55@
 veruko [9] หูด @29-07-2024 15:46:06@
-vespero {UL} [3] ตอนเย็น
-vesperto [x] ค้างคาว
-vespo [3] {ZOO} ตัวต่อ
-vesto {UL} [3] เสื้อผ้า, ชุด = vestaĵo ; vesti [w] //(tr)// สวมเสื้อให้ //ŝi vestas sin per tre bela vestaĵo [w] หล่อนสวมชุดที่สวยงามมาก//
-vetero {UL} [4] สภาพอากาศ
-veti [9] //(tr)// ผนัน; veto [w] การผนัน
+vespero {UL} [3] 1. {KAL} ตอนเย็น, 2. งานตอนเย็น; vesperi เป็นเวลาเย็น; vesperiĝi ค่ำลง; vesperiĝo เวลาพลบค่ำ; vesperumi //(ntr)// ใช้เวลาตอนเย็นด้วยกัน; antaŭvespero 1. เย็นวันก่อน, 2. บ่ายแก่ ๆ; Novjara vespero/Silvestra vespero คืนส่งท้ายปีเก่า; sankta vespero คืนก่อนวันคริสต์มาส @13-12-2026 13:29:55@
+vesperto [x] ค้างคาว; vespertoj {ZOO} อันดับค้างคาว @13-12-2026 13:29:55@
+vespo [3] {ZOO} ตัวต่อ @13-12-2026 13:29:55@
+vesti {UL} [3] //(tr)// 1. {TEKS} สวมเสื้อให้, แต่งตัว, 2. //(f)// ห่อหุ้ม //ŝi vestas sin per tre bela vestaĵo หล่อนสวมชุดที่สวยงามมาก//; vesto [w] 1. {TEKS} เสื้อผ้า, ชุด, a) ชุด (ทั้งชุด), b) เสื้อผ้า (แต่ละชิ้น), 2. //(f)// สิ่งห่อหุ้ม; vestado 1. การแต่งตัว, 2. การแต่งกาย; vestaĵo [w] 1. {TEKS} เสื้อผ้าแต่ละชิ้น, 2. ชุด = vesto; vestaro ชุดเสื้อผ้า; vestejo {TEKS} ห้องแต่งตัว, ห้องเก็บเสื้อ; alivesti //(tr)// แต่งกายปลอมตัว; malvesti ถอดเสื้อผ้า; kapvesto {TEKS} เครื่องสวมศีรษะ; laborvesto {TEKS} ชุดทำงาน; matenvesto ชุดอยู่บ้านตอนเช้า; noktovesto {TEKS} ชุดนอน; piedvesto {TEKS} รองเท้า; senvestigi //(tr)// ถอดเสื้อผ้าให้; senvestiĝi //(ntr)// ถอดเสื้อผ้า; subvesto {TEKS} ชุดชั้นใน; survesto/supervesto {TEKS} เสื้อคลุม @13-12-2026 13:29:55@
+vetero {UL} [4] {MET} สภาพอากาศ; belvetero อากาศดี; misvetero/malbonvetero {MET} อากาศเลว @13-12-2026 13:29:55@
+veti [9] //(x)// 1. พนัน (ต่อกัน), 2. {SPO} พนัน, วางเดิมพัน; veto [w] การพนัน; vete 1. โดยการพนัน, 2. แข่งกัน; vet- //(pre)// แข่ง-: vetkuro การวิ่งแข่ง; vetaĵo เงินเดิมพัน @13-12-2026 13:29:55@
 veturi {UL} [2] //(ntr)// เดินทาง (ด้วยยานพาหนะ), 1. เดินทาง, 2. เคลื่ยนตัว; veturigi //(tr)// 1. พาเดินทางไป, 2. ขับ, บังคับยานพาหนะ; veturigisto คนขับ; veturilo [w] {TRA} ยานพาหนะ; veturilaro 1. ขบวนยานพาหนะ, 2. ยานพาหนะทั้งหมด; ĉirkaŭveturi //(tr)// 1. เดินทางรอบ, 2. //(abs.)// ไปรอบ ๆ; veturejo พื้นที่สำหรับยานพหนะ; elveturi //(ntr)// เดินทางออก; enveturi //(ntr)// เดินทางเข้า; enveturigi //(tr)// 1. ทำให้เดินทางเข้ามา, 2. นำเข้าในยานพหนะ; forveturi เดินทางออกไปไกล; glitveturilo {TRA} กระดานหิมะ, รถลากหิมะ; kosmoveturilo/spacveturilo {AVI} ยานอวกาศ; petveturi {TRA} ขออาศัยโดยสารรถคนอื่นฟรี, โบกรถขอเดินทางไปด้วย; postveturilo {AUT} รถลาก, รถพ่วง; poŝtveturilo {HIS} {POSX} รถม้าส่งคนและไปรษณีย์; ŝarĝveturilo {AUT} รถบรรทุก; reveturi //(ntr)// เดินทางกลับ; traveturi //(tr)// เดินทางผ่าน; transveturi //(tr)// เดินทางผ่าน, เดินทางฝ่า; surveturi //(tr)// 1. เดินทางบน, เดินทางด้วย, 2. ทำให้ตกจากยานพาหนะ @04-04-2026 16:44:56@
-veziko [9] {ANA} อวัยวะที่มีลักษณะคล้ายถุง
-vi {UL} [1] คุณ (สรรพนามบุรุษที่ 2 เอกพจน์) → ci, พวกคุณ (สรรพนามบุรุษที่ 2 พหูพจน์); via [w] ของคุณ, ของพวกคุณ
-viadukto [9] สะพานสูง (ข้ามหุบเขา, แม่น้ำ)
-viando {UL} [6] เนื้อสัตว์
-vibri [x] //(ntr)// สั่นเร็ว ๆ
-vico [6] แถว, เป็นลำดับ; vic- //(pre)// รอง- vicprezidanto [w] รองประธาน
+veziko [9] 1. {ANA} อวัยวะที่มีลักษณะคล้ายถุง, กระเพาะ, 2. ตุ่มพอง, 3. ฟอง, 4. โพรง (ในของแข็ง); haŭtveziko/haŭtveziketo {MED} แผลพุพอง; naĝoveziko/naĝveziko {ZOO} กระเพาะลม (ปลา); spekula veziko/spekulacia veziko/financa veziko {EKON} ฟองสบู่ทางการเงิน; urina veziko/urinveziko {ANA} กระเพาะปัสสาวะ @13-12-2026 13:29:55@
+vi {UL} [1] //(pro)// a) คุณ (สรรพนามบุรุษที่ 2 เอกพจน์) → ci, b) พวกคุณ (สรรพนามบุรุษที่ 2 พหูพจน์); via [w] ของคุณ, ของพวกคุณ; viumi //(tr)// ใช้สรรพนามแบบสุภาพ (เช่น vous, Sie) @13-12-2026 13:29:55@
+viadukto [9] สะพานสูง (ข้ามหุบเขา, แม่น้ำ), สะพานโค้งหลายช่วง @13-12-2026 13:29:55@
+viando {UL} [6] เนื้อสัตว์; viandejo ร้านขายเนื้อ; viandisto คนขายเนื้อ; hakviandaĵo/hakviando เนื้อสับ, ลูกชิ้นเนื้อทอด; viandomanĝanto ผู้กินเนื้อ @13-12-2026 13:29:55@
+vibri [x] //(ntr)// 1. สั่นเร็ว ๆ, สั่นสะเทือน, 2. (เสียง) สั่นพลิ้ว, 3. //(f)// ใจสั่น, หวั่นไหว; vibro การสั่นสะเทือน; vibrigi 1. ทำให้สั่น, 2. //(f)// ทำให้สะเทือนใจ; postvibri //(malofte)// สั่นค้าง @13-12-2026 13:29:55@
+vico [6] 1. แถว, 2. ลำดับ (ของเหตุการณ์), 3. คิว, ตา (ที่ถึงรอบ), 4. {MAT} ลำดับ; vic- //(pre)// 1. {POL} รอง-: vicprezidanto [w] รองประธาน, 2. {GEN} เลี้ยง- (พ่อเลี้ยง แม่เลี้ยง); vice เป็นแถว, ตามลำดับ; vice de //(prepoziciaĵo)// แทน, ในนามของ; vicigi จัดเป็นแถว; viciĝi เข้าแถว; viculo ผู้ช่วย, รอง; vicumi เข้าคิว; alvicigi ต่อแถว; envicigi //(tr)// แทรกเข้าแถว; laŭvice ทีละคน, ตามลำดับ; siavice ในส่วนของตน, ในทางกลับกัน; subvico {MAT} ลำดับย่อย; unuavice อันดับแรก, ก่อนอื่น; anservice เดินเรียงหนึ่ง; atendovico แถวรอคิว; parolvico ลำดับการพูด; aritmetika vico {MAT} ลำดับเลขคณิต; geometria vico {MAT} ลำดับเรขาคณิต; koŝia vico {MAT} ลำดับโคชี; vico de funkcioj/funkcivico {MAT} ลำดับของฟังก์ชัน @13-12-2026 13:29:55@
 vidi {UL} [2] //(tr)// มองเห็น; videbla [w] มองเห็นได้; vidindaĵo [w] สถานที่น่าดู; vidpunkto [w] ทัศนะ, ความเห็น; antaŭvidi [w] คาดหมาย, มุ่งหวัง; travidebla [w] ใส; revidi [w] เห็นอีกครั้ง, พบอีกครั้ง //ĝis la revido// แล้วพบกันนะ @27-10-2024 13:39:18@
-vidvo [8] พ่อหม้าย; vidvino [w] แม่หม้าย
-vigla [6] ตื่นตัว, สดชื่น
-viktimo [9] เหยื่อ, ผู้เคราะห์ร้าย
-vilaĝo {UL} [4] หมู่บ้าน; vilaĝano [w] ชาวบ้าน
-vinagro [x] น้ำส้มสายชู
-vino {UL} [5] ไวน์
-vintro {UL} [4] ฤดูหนาว
-violo [7] {MUZ} ต้นไวโอเล็ต
-violono {UL} [9] ไวโอลิน
-vipo [9] แส้; vipi [w] //(tr)// เฆี่ยน, โบย
-virga [9] บริสุทธิ์, ไม่เคยร่วมเพศ
-viro {UL} [2] ผู้ชาย; virino [w] ผู้หญิง
-virto [8] ศีลธรรม
-viruso [x] ไวรัส
-viŝi {UL} [6] //(tr)// เช็ด, ถู
-vito [8] ต้นองุ่น = vinberujo
-vitro {UL} [4] แก้ว (วัตถุ), กระจก
-vivi {UL} [2] //(ntr)// มีชีวิต; vivo [w] ชีวิต
-vizaĝo {UL} [3] ใบหน้า
-viziti [5] //(tr)// มาหา, มาเยือน
-voĉo {UL} [5] เสียง (พูด)
+vidvo [8] พ่อหม้าย; vidvino [w] แม่หม้าย @13-12-2026 13:29:55@
+vigla [6] 1. ตื่นตัว, สดชื่น, 2. คล่องแคล่ว, มีชีวิตชีวา, 3. ขยันขันแข็ง, 4. ระแวดระวัง; vigle อย่างกระฉับกระเฉง; vigli //(ntr)// 1. ขะมักเขม้น, 2. เฝ้าระวัง; viglo/vigleco ความกระฉับกระเฉง; vigliga ทำให้กระปรี้กระเปร่า; vigligi //(tr)// กระตุ้น, ทำให้มีชีวิตชีวา; vigliĝi //(ntr)// กระปรี้กระเปร่าขึ้น; malvigla เฉื่อยชา, ซึม; malvigli //(ntr)// ซึมเซา; malvigleco ความเฉื่อยชา; malvigligi //(tr)// ทำให้ซึม; malvigliĝi //(ntr)// ซึมลง; revigligi //(tr)// ทำให้กลับมาสดชื่น; revigliĝi //(ntr)// ฟื้นตัว @13-12-2026 13:29:55@
+viktimo [9] 1. {REL} เครื่องบูชายัญ, 2. เหยื่อ, ผู้เคราะห์ร้าย; viktimigi //(tr)// ทำให้ตกเป็นเหยื่อ @13-12-2026 13:29:55@
+vilaĝo {UL} [4] {ARKI} หมู่บ้าน; vilaĝano [w] ชาวบ้าน; samvilaĝano คนบ้านเดียวกัน @13-12-2026 13:29:55@
+vinagro [x] {KUI} น้ำส้มสายชู; vinagri ดองน้ำส้มสายชู, ปรุงด้วยน้ำส้มสายชู @13-12-2026 13:29:55@
+vino {UL} [5] 1. {KUI} ไวน์, เหล้าองุ่น, 2. เหล้าหมักจากผลไม้; vinejo ร้านไวน์; vinisto คนทำไวน์; mielvino {KUI} เหล้าน้ำผึ้ง; palmovino/palmvino {KUI} กระแช่, น้ำตาลเมา; pomvino {KUI} ไซเดอร์; ŝaŭmvino {KUI} ไวน์สปาร์กลิง; vinberarbo/vinberujo {BOT} ต้นองุ่น; vinberĝardeno {AGR} ไร่องุ่น @13-12-2026 13:29:55@
+vintro {UL} [4] {KAL} ฤดูหนาว; vintra เกี่ยวกับฤดูหนาว; travintri/vintri //(ntr)// อยู่ตลอดฤดูหนาว @13-12-2026 13:29:55@
+violo [7] {BOT} ต้นไวโอเล็ต; viola สีม่วง; violego {HOR} ดอกแพนซี; violkolora สีม่วง; violkoloro สีม่วง; transviola {FIZ} อัลตราไวโอเลต @13-12-2026 13:29:55@
+violono {UL} [9] 1. {MUZ} ไวโอลิน, 2. //(f)// ผู้เล่นไวโอลิน; violoni //(tr)// สีไวโอลิน; violonisto นักไวโอลิน; aldviolono {MUZ} วิโอลา @13-12-2026 13:29:55@
+vipo [9] 1. แส้, 2. //(f)// อำนาจกดขี่, 3. //(evitinde)// การหวดแส้; vipi [w] //(tr)// 1. เฆี่ยน, โบย, 2. //(f)// ตีแรง ๆ, ตีให้ฟู, 3. //(f)// วิจารณ์อย่างรุนแรง; rajdovipo/rajdvipo แส้ขี่ม้า @13-12-2026 13:29:55@
+virga [9] 1. บริสุทธิ์, ไม่เคยร่วมเพศ, 2. ยังไม่ถูกแตะต้อง, บริสุทธิ์ (ป่า ดิน); virgeco ความบริสุทธิ์, พรหมจรรย์; virgulo ชายพรหมจรรย์; virgulino หญิงพรหมจารี; Virgulino {AST} กลุ่มดาวหญิงสาว, ราศีกันย์; malvirgigi //(tr)// ทำลายพรหมจรรย์ @13-12-2026 13:29:55@
+viro {UL} [2] 1. เพศผู้, 2. ผู้ชาย; vira 1. ของผู้ชาย, a) แบบผู้ชาย, b) เป็นผู้ใหญ่, 2. {GRA} เพศชาย (ไวยากรณ์), 3. {POE} (สัมผัส) ลงท้ายด้วยพยางค์เน้นเสียง; vireco ความเป็นชาย; viriĝi //(ntr)// เป็นหนุ่ม, โตเป็นผู้ใหญ่; virilo //(malofte)// องคชาต; virina 1. ของผู้หญิง, 2. เป็นสาว, 3. {GRA} เพศหญิง (ไวยากรณ์); virino [w] 1. ผู้หญิง, 2. หญิงผู้ใหญ่; virineco ความเป็นหญิง; virinismo //(malofte)// สตรีนิยม; kromvirino ภรรยาน้อย, นางบำเรอ; kaproviro 1. แพะตัวผู้, 2. เทพครึ่งแพะ @13-12-2026 13:29:55@
+virto [8] 1. ศีลธรรม, คุณธรรม, 2. ความดี (แต่ละประการ); virta มีคุณธรรม; virtulo คนดี; malvirto 1. ความชั่ว, 2. นิสัยชั่ว, อบายมุข; malvirta ชั่วร้าย; malvirtigi ชักนำไปในทางชั่ว; malvirtulo คนชั่ว @13-12-2026 13:29:55@
+viruso [x] 1. {BAK} ไวรัส, 2. {KOMP} ไวรัสคอมพิวเตอร์; kontraŭvirusilo {KOMP} โปรแกรมป้องกันไวรัส; kronviruso/koronviruso {BAK} ไวรัสโคโรนา @13-12-2026 13:29:55@
+viŝi {UL} [6] //(tr)// เช็ด, ถู, a) เช็ดให้สะอาด, b) เช็ดออก; deviŝi //(tr)// เช็ดออก; elviŝi //(tr)// 1. เช็ดให้หมด, 2. ลบออก; forviŝi //(tr)// ลบ, เช็ดออกจนหมด; forviŝiĝi //(f)// ลบเลือน, ถูกลืม; neforviŝebla 1. ลบไม่ออก, 2. //(f)// ไม่อาจลืมได้; viŝilo 1. ผ้าเช็ดตัว, ผ้าเช็ดมือ, 2. เครื่องเช็ด (ผ้า ฟองน้ำ แปรง); glacoviŝilo {AUT} ที่ปัดน้ำฝน; polvoviŝilo ผ้าปัดฝุ่น, ไม้ขนไก่ @13-12-2026 13:29:55@
+vito [8] {BOT} ต้นองุ่น = vinberujo @13-12-2026 13:29:55@
+vitro {UL} [4] 1. แก้ว (วัตถุ), 2. สิ่งที่ทำจากแก้ว, กระจก; vitra 1. ทำด้วยแก้ว, 2. ที่ติดกระจก; vitri //(tr)// ติดกระจก; vitreca คล้ายแก้ว, ใสเหมือนแก้ว; vitrego หน้าต่างกระจกบานใหญ่, กระจกสี; vitrigi //(tr)// ทำให้เป็นแก้ว; grandiga vitro/pligrandiga vitro {FOT} แว่นขยาย; okulvitroj {FOT} แว่นตา @13-12-2026 13:29:55@
+vivi {UL} [2] //(ntr)// 1. มีชีวิต, a) มีชีวิตอยู่, b) ใช้ชีวิต, 2. หาเลี้ยงชีพ, 3. //(f)// ยังคงอยู่, ยังคงถูกจดจำ; vivo [w] 1. {REL} ชีวิต, 2. การดำเนินชีวิต, 3. วิถีชีวิต, 4. //(f)// ความมีชีวิตชีวา; viva 1. มีชีวิต, 2. //(f)// มีชีวิตชีวา, 3. //(evitinde)// {MUZ} {TEA} สด (การแสดง); vivaĵo สิ่งมีชีวิต; viveco ความมีชีวิตชีวา; vivema 1. มีสัญชาตญาณเอาตัวรอด, 2. รักการใช้ชีวิต; vivigi //(tr)// ทำให้มีชีวิต; vivuo/vivukrio การโห่ร้องอวยพร (ไชโย); vivulo 1. ผู้ที่ยังมีชีวิตอยู่, 2. {BIO} สิ่งมีชีวิต; deviva ที่เกิดขึ้นขณะยังมีชีวิต; dumviva ตลอดชีวิต; ĝisvivi //(tr)// มีชีวิตอยู่จนถึง; kunvivi อยู่ด้วยกัน; kunvivo/kunvivado การอยู่ร่วมกัน; kunvivanto คนที่อยู่ด้วยกัน, คู่ชีวิต; malviva ไม่มีชีวิต, a) ไร้ชีวิต, b) ตายแล้ว, c) //(f)// เฉื่อยชา, ไร้ผล; malvivulo คนตาย; malvivo ความไม่มีชีวิต; porvivaĵo/porvivo ปัจจัยในการดำรงชีวิต; postvivi //(tr)// 1. มีชีวิตอยู่ต่อ, a) มีชีวิตอยู่หลังการตายของผู้อื่น, b) ยังคงอยู่, 2. รอดชีวิต = transvivi; revivigi 1. ชุบชีวิต, 2. //(f)// ฟื้นฟู; reviviĝi ฟื้นคืนชีพ; reviviĝo การฟื้นคืนชีพ; senviva ไร้ชีวิต; senvivaĵo สิ่งไม่มีชีวิต; senviviĝi สิ้นชีวิต; supervivi //(tr)// 1. รอดผ่าน, 2. มีชีวิตอยู่ต่อ; travivi //(tr)// 1. ใช้ชีวิตผ่าน, 2. ประสบ, 3. ทนผ่าน (ความยากลำบาก), 4. //(evitinde)// = transvivi; travivo/travivaĵo ประสบการณ์; transvivi //(tr)// 1. รอดพ้น (เหตุการณ์ร้าย), 2. = postvivi; bonvivanto/gajvivanto คนที่ชอบใช้ชีวิตสำราญ; longviva อายุยืน @13-12-2026 13:29:55@
+vizaĝo {UL} [3] 1. {ANA} ใบหน้า, 2. สีหน้า, 3. //(f)// หน้าตา, เกียรติ (เสียหน้า รักษาหน้า), 4. //(malofte)// ด้านหน้า (ของวัตถุ); vizaĝi //(ntr)// หันหน้าไปทาง; kontraŭvizaĝe หันหน้าเข้าหา; duvizaĝa //(f)// สองหน้า, ไม่จริงใจ; vizaĝaltere คว่ำหน้า; vizaĝalvizaĝe ต่อหน้า, ประจันหน้า @13-12-2026 13:29:55@
+viziti [5] //(tr)// 1. มาหา, มาเยี่ยม, 2. เยี่ยมชม, 3. ไปเป็นประจำ, 4. {RET} เข้าชมเว็บไซต์; vizite เพื่อไปเยี่ยม; vizito {RET} การเยี่ยม, การเยือน; vizitadi //(tr)// 1. ไปเยี่ยมบ่อย ๆ, 2. ไปเรียนเป็นประจำ; vizitado การเที่ยวชม (พร้อมไกด์); vizitanto ผู้มาเยือน; vizitinda น่าไปเที่ยวชม; fantomviziti หลอกหลอน; interviziti ไปมาหาสู่กัน; kontrolviziti ไปตรวจ; laborvizito การเยือนเพื่องาน; multviziti/amasviziti/multeviziti ไปกันเป็นจำนวนมาก; petviziti ไปขอ; punviziti ไปลงโทษ; retviziti เยี่ยมชมทางอินเตอร์เน็ต; rondviziti เยี่ยมหลายแห่งตามลำดับ; ŝtatvizito การเยือนอย่างเป็นทางการ (ระดับรัฐ) @13-12-2026 13:29:55@
+voĉo {UL} [5] 1. เสียง (พูด ร้อง), 2. เสียงโหวต, ความเห็น, 3. {GRA} วาจก, 4. {MUZ} แนวเสียง, ช่วงเสียง; voĉa 1. เกี่ยวกับเสียง, 2. {FON} (พยัญชนะ) โฆษะ; voĉe ด้วยเสียง, ออกเสียง; voĉi 1. เปล่งเสียง, 2. //(ntr)// ลงคะแนนเสียง; brustvoĉo {MUZ} เสียงอก; duonvoĉe ด้วยเสียงเบา, กระซิบ; kapvoĉo {MUZ} เสียงหัว; mezvoĉo {MUZ} เสียงกลาง; plenvoĉe ด้วยเสียงดังเต็มที่; plurvoĉe {MUZ} หลายเสียงประสาน; senvoĉa 1. ไร้เสียง, 2. {FON} (พยัญชนะ) อโฆษะ; sinteza voĉo {TEK} เสียงสังเคราะห์; unuvoĉa/ĉiesvoĉa/ĉiuvoĉa เป็นเอกฉันท์; klarigi la voĉon กระแอม; voĉdono/voĉdonado {POL} การลงคะแนนเสียง @13-12-2026 13:29:55@
 vojaĝo [3] การท่องเที่ยว, การเดินทาง; vojaĝi [w] //(ntr)// ท่องเที่ยว, เดินทาง; vojaĝanto [w] นักท่องเที่ยว, นักเดินทาง; vojaĝemulo ผู้ที่ชอบเดินทาง; vojaĝisto นักเดินทาง; esplorvojaĝi {GEOG} เดินทางสำรวจ; kunvojaĝi เดินทางไปด้วย; marvojaĝo การเดินทางทางทะเล; rondvojaĝi เดินทางไปที่ต่าง ๆ ตามที่ตนเองต้องการ, เดินทางรอบ ๆ @05-01-2026 22:03:13@
-vojo {UL} [2] ถนน, ทางเดิน
-voki {UL} [4] //(tr)// เรียก (ให้มา); elvoki [w] เรียกร้อง, ทำให้เกิด
-voli {UL} [2] //(tr)// ต้องการ; bonvoli [w] ได้โปรด, กรุณา
-volonta [6] สมัครใจ; volonteco [w] จิตอาสา; volontulo [w] อาสาสมัคร
-volumeno [9] {MAT} ปริมาตร
-volumo [9] ฉบับ, ชุดหนังสือ
-volvi [6] //(tr)// พัน; disvolvi [w] ขยาย...ออก, //(f)// เผยแพร่, พัฒนา
-vomi [9] //(tr)// อาเจียน
-vorto {UL} [2] {LIN} คำศัพท์; vortaro [w] พจนานุกรม; tabelvortoj คำตาราง (กลุ่มคำชนิดหนึ่งของภาษาเอสเปรันโตซึ่งมักจะเห็นได้ในรูปแบบของตาราง); alivorte [w] อีกนัยหนึ่ง; pasvorto [w] รหัสผ่าน; pruntvorto [w] คำยืม
-vosto {UL} [6] {ZOO} หาง
-vualo [8] ผ้าคลุมหน้า
-vulkano [9] ภูเขาไฟ
-vulpo [8] {ZOO} สุนัขจิ้งจอก
-vulturo [9] {ZOO} อีแร้ง
-vundo {UL} [6] บาดแผล; vundi [w] //(tr)// ทำให้...เกิดบาดแผล
+vojo {UL} [2] 1. ทาง, a) {TRA} ถนน, ทางเดิน, b) วิถี, 2. //(f)// แนวทาง, วิธีปฏิบัติ, 3. //(f)// วิธีการ, 4. {MAT} a) วิถี (ในปริภูมิเชิงทอพอโลยี), b) วิถี (ในกราฟ); voji //(ntr)// ไปตามทาง; vojaro {TRA} โครงข่ายถนน; vojeto {TRA} ทางเล็ก, ทางแคบ; ĉirkaŭvojo {TRA} ทางอ้อม; devojigi //(tr)// ชักนำให้หลงทาง; devojiĝi //(ntr)// หลงทาง; disvojiĝo {TRA} ทางแยก; envojigi 1. ส่งให้ออกเดินทาง, 2. //(f)// ชี้ทางสู่ความสำเร็จ; pretervoje/intervoje ระหว่างทาง, ผ่านไป; survoji อยู่ระหว่างการเดินทาง; survojiĝi/envojiĝi //(ntr)// ออกเดินทาง; travoji เดินทางผ่าน; akvovojo {TRA} ทางน้ำ; aŭtovojo {TRA} ทางด่วน; biciklovojo {TRA} ทางจักรยาน; fervojo 1. ทางรถไฟ, 2. {FER} {TRA} ระบบรถไฟ; fervojoj/fervojkompanio {EKON} {TRA} บริษัทรถไฟ; fervoja เกี่ยวกับรถไฟ; fervojisto {FER} พนักงานรถไฟ; glitvojo ทางลื่น, สไลเดอร์; haŭlvojo {TRA} ทางลากเรือ; kablovojo {TRA} กระเช้าไฟฟ้า, รถราง (ลากด้วยสายเคเบิล); klinvojo ทางลาด; piedvojo {TRA} ทางเท้า; relvojo {FER} รางรถไฟ; ŝparvojo {TRA} ทางลัด; fermita vojo {MAT} วิถีปิด; Silka Vojo {GEOG} เส้นทางสายไหม @13-12-2026 13:29:55@
+voki {UL} [4] //(tr)// 1. เรียก, ตะโกนเรียก, 2. เรียก (ให้มา), เชิญ, 3. โทรเรียก, 4. //(f)// ก่อให้เกิด; voko การเรียก; alvoki //(tr)// 1. เรียกมาหาตน, 2. เรียกร้อง, 3. เรียกวิญญาณ, อัญเชิญ; alvokiĝo อาชีพที่ใจรัก, ความใฝ่ฝันในชีวิต; elvoki [w] //(tr)// 1. เรียกออกมา, 2. = alvoki, 3. //(f)// ทำให้เกิด, 4. //(f)// ระลึกถึง; kunvoki //(tr)// เรียกประชุม; revoki //(tr)// 1. เรียกกลับ, 2. เพิกถอน; telefonvoki โทรศัพท์หา; juĝeja vokisto เจ้าหน้าที่ศาล (ผู้เรียกพยาน) @13-12-2026 13:29:55@
+voli {UL} [2] //(tr)// 1. ต้องการ, 2. ตั้งใจ, 3. อยากไป (ยังที่ใด), 4. ยอมรับ, อยากได้; vola โดยเจตนา; volo 1. เจตจำนง, 2. ความต้องการ; volema 1. เด็ดเดี่ยว, เอาแต่ใจ, 2. ยอมทำตาม, 3. ที่ต้องการ; vole-nevole ไม่ว่าจะเต็มใจหรือไม่; volismo 1. {FIL} ลัทธิเจตจำนงนิยม, 2. {PSI} ลัทธิเจตจำนง (ทางจิตวิทยา), 3. {POL} การเมืองแบบเอาแต่ใจ; bonvoli [w] //(ntr)// 1. ได้โปรด, กรุณา, 2. ปรารถนาดี; bonvolo 1. ความปรารถนาดี, 2. ดุลยพินิจ; bonvolemo ความใจดี; ekvoli //(tr)// เริ่มอยาก; kiamvole เมื่อใดก็ได้ตามต้องการ; kontraŭvola/malgraŭvola ฝืนใจ, ถูกบังคับ; laŭvole ตามใจชอบ; libera volo {FIL} เจตจำนงเสรี; libervolismo {FIL} ลัทธิเจตจำนงเสรี; libervola/propravola โดยสมัครใจ; malvoli //(ntr)// ไม่ต้องการ, ปฏิเสธ; memvola 1. โดยสมัครใจ, 2. ดื้อรั้น; nevola ไม่ได้ตั้งใจ; plivole อย่างเต็มใจกว่า; pretervola โดยไม่ตั้งใจ, ไม่รู้ตัว; senvola 1. ไร้เจตจำนง, 2. ไม่ได้ตั้งใจ; volpovo พลังใจ @13-12-2026 13:29:55@
+volonte [6] อย่างเต็มใจ, ด้วยความยินดี; volonteco [w] ความเต็มใจ, จิตอาสา; volonti //(x)// เต็มใจ, อาสา; volontigi //(tr)// ทำให้เต็มใจ; volontuli ทำงานอาสาสมัคร; volontulo [w] อาสาสมัคร; malvolonte อย่างไม่เต็มใจ; volonta สมัครใจ @13-12-2026 13:29:55@
+volumeno [9] 1. {FIZ} ปริมาตร, 2. {MAT} ปริมาตร (ของทรงตัน), 3. {EKON} ปริมาณการซื้อขาย, 4. ความจุ, 5. มวล, ก้อน (รูปทรงไม่แน่ชัด); volumenaĵo 1. //(arkaismo)// {MAT} ทรงตัน, 2. {TEK} มวลรวม, วัสดุเสริม; samvolumena {MAT} ปริมาตรเท่ากัน @13-12-2026 13:29:55@
+volumo [9] 1. ฉบับ, เล่ม (หนังสือ), 2. {TIP} เล่ม (ในชุดหนังสือ); jarvolumo {TIP} ฉบับรวมเล่มประจำปี @13-12-2026 13:29:55@
+volvi [6] //(tr)// 1. พัน, ม้วน, 2. กลิ้ง, หมุน; volvaĵo สิ่งที่ม้วน, ขด; rulvolvaĵo ม้วน; ĉirkaŭvolvi //(tr)// พันรอบ; disvolviĝi 1. คลี่ออก, 2. //(f)// พัฒนา, คลี่คลาย; disvolvi [w] //(tr)// 1. คลี่ออก, ขยาย...ออก, 2. //(f)// เผยแพร่, พัฒนา; elvolvi //(tr)// 1. คลี่ออก, 2. อธิบายโดยละเอียด, 3. {MAT} กระจาย (เป็นอนุกรม); elvolvanto {MAT} อินโวลูต; elvolvato {MAT} อีโวลูต; envolvi/volvekovri //(tr)// 1. ห่อหุ้ม, 2. //(f)// ปกคลุม; envolvaĵo 1. สิ่งห่อหุ้ม, 2. {MAT} เส้นห่อหุ้ม (envelope); kunvolvi //(tr)// ม้วนรวมกัน; malvolvi //(tr)// 1. คลี่ออก, 2. //(malofte)// = elvolvi; revolvi ม้วนกลับ @13-12-2026 13:29:55@
+vomi [9] 1. //(x)// อาเจียน, 2. //(tr)// //(f)// พ่น (สิ่งเลวร้าย) ออกมา; vomaĵo อาเจียน, สิ่งที่อาเจียนออกมา @13-12-2026 13:29:55@
+vorto {UL} [2] 1. {LIN} คำ, คำศัพท์, a) คำ (ในแง่รูป), b) คำพูด, 2. คำสัญญา, 3. {KOMP} เวิร์ด (กลุ่มบิต); Vorto {KRI} พระวจนะ; vorta เกี่ยวกับคำ, ด้วยคำพูด; vorti //(x)// พูด, แสดงออกด้วยคำพูด; vortaro [w] {LIN} พจนานุกรม; vortaristo นักทำพจนานุกรม; vortero {GRA} หน่วยคำ; vortigi/envortigi //(tr)// แสดงออกเป็นคำพูด; nevortigebla สุดจะพรรณนา; vortumi //(tr)// เรียบเรียงถ้อยคำ; vortumo สำนวน, การเลือกใช้คำ; a-vorto {GRA} คำคุณศัพท์; alivorte [w] อีกนัยหนึ่ง; arvorto {GRA} คำนามรวม; bildvortaro {LIN} พจนานุกรมภาพ; difinvortaro {LIN} พจนานุกรมภาษาเดียว; dulingva vortaro/dudirekta vortaro {LIN} พจนานุกรมสองภาษา; e-vorto {GRA} คำกริยาวิเศษณ์; evitvorto คำสุภาพแทน (euphemism); fakvorto {LIN} ศัพท์เฉพาะ; fakvortaro พจนานุกรมศัพท์เฉพาะ; kapvorto {LIN} คำตั้ง; laŭvorte ตามตัวอักษร, คำต่อคำ; o-vorto {GRA} คำนาม; pasvorto [w] รหัสผ่าน; pruntvorto/pruntovorto [w] {LIN} คำยืม; senvorte โดยไม่พูดอะไร; unuvorte โดยสรุป, กล่าวสั้น ๆ; vortodivido {LIN} การตัดคำ (ท้ายบรรทัด); vortefiko {LIN} {GRA} การสร้างคำประสม; vortfarado {LIN} {GRA} การสร้างคำ; vortformo {LIN} รูปคำ; vortokunfando/kofrovorto/valizvorto {LIN} คำผสม (portmanteau); vortkunmeto {LIN} {GRA} การประสมคำ; vortoprovizo/vortprovizo {LIN} คลังคำศัพท์; tabelvortoj คำตาราง (กลุ่มคำชนิดหนึ่งของภาษาเอสเปรันโตซึ่งมักจะเห็นได้ในรูปแบบของตาราง) @13-12-2026 13:29:55@
+vosto {UL} [6] 1. {ZOO} หาง, 2. {ZOO} หาง (นก งู), 3. //(f)// ส่วนท้าย; harvosto ผมหางม้า; ruĝvostulo {ZOO} นกเรดสตาร์ต; senvostuloj {ZOO} อันดับกบ @13-12-2026 13:29:55@
+vualo [8] 1. {TEKS} ผ้าคลุมหน้า, ผ้าคลุม, 2. //(f)// ม่าน (สิ่งปิดบังความจริง); vuali //(tr)// 1. คลุมด้วยผ้า, 2. //(f)// ปิดบัง; senvuala เปิดเผย, ตรงไปตรงมา; senvualigi เปิดผ้าคลุม, เปิดเผย @13-12-2026 13:29:55@
+vulkano [9] {GEOG} {GEOL} ภูเขาไฟ @13-12-2026 13:29:55@
+vulpo [8] 1. {ZOO} สุนัขจิ้งจอก, 2. //(f)// คนเจ้าเล่ห์; Vulpo/Vulpino {AST} กลุ่มดาวหมาจิ้งจอก; vulpino สุนัขจิ้งจอกตัวเมีย @13-12-2026 13:29:55@
+vulturo [9] {ZOO} 1. อีแร้ง (โลกเก่า), 2. แร้งคอนดอร์ (สกุล Vultur) @13-12-2026 13:29:55@
+vundi {UL} [6] //(tr)// 1. ทำให้บาดเจ็บ, ทำให้...เกิดบาดแผล, 2. //(f)// ทำร้ายจิตใจ; vundo [w] 1. {MED} บาดแผล, 2. แผลใจ; vunda 1. เกี่ยวกับบาดแผล, 2. ที่ทำร้าย; vundebla เปราะบาง, อาจบาดเจ็บได้; vundiĝi //(ntr)// ได้รับบาดเจ็บ; brulvundi //(tr)// ทำให้ไหม้, ลวก; frostovundo/frostvundo {MED} แผลจากความเย็นจัด; gratvundi //(tr)// ข่วนเป็นแผล; skrapvundi //(tr)// ถลอก; skrapvundo แผลถลอก; tranĉvundi //(tr)// บาด, ฟัน; tranĉvundo แผลถูกบาด; vundloko/vundoloko บริเวณที่บาดเจ็บ; vunda loko 1. = vundloko, 2. จุดอ่อน @13-12-2026 13:29:55@
 <!-- Z -->
 zebro [x] {ZOO} ม้าลาย @13-06-2026 16:45:43@
 zeloto [x] ผู้คลั่งศาสนา, 1. ผู้คลั่งศาสนา, 2. {HIS} {REL} ขบวนการชาตินิยมยิวที่ต่อต้านจักรวรรดิโรมัน @13-06-2026 16:48:59@

@@ -51,23 +51,21 @@ vorto: 'z' appears 10 times. @20-06-2026 10:50:21@
 vorto: 'ĝ' appears 16 times. @27-06-2026 12:04:31@
 vorto: 'u' appears 16 times. @18-07-2026 12:05:45@
 vorto: 'j' appears 22 times. @30-07-2026 20:13:52@
-vorto: '<' appears 28 times.
 vorto: 'c' appears 38 times. @20-09-2026 10:48:04@
 vorto: 'ĉ' appears 39 times. @13-10-2026 12:20:28@ lasas la tabelvortojn ĉi-
-vorto: '-' appears 48 times.
 vorto: 'ŝ' appears 53 times. @13-12-2026 11:32:04@ ekuzi AI por aldoni la tradukojn.
 vorto: 'h' appears 56 times. @13-12-2026 11:58:47@
-vorto: 'o' appears 59 times.
-vorto: 'n' appears 60 times.
-vorto: 'g' appears 72 times.
-vorto: 'i' appears 87 times.
-vorto: 'e' appears 89 times.
-vorto: 'l' appears 94 times.
-vorto: 'v' appears 104 times.
-vorto: 'd' appears 105 times.
-vorto: 'r' appears 122 times.
-vorto: 'b' appears 126 times.
-vorto: 't' appears 148 times.
+vorto: 'o' appears 59 times. @13-12-2026 12:24:02@
+vorto: 'n' appears 60 times. @13-12-2026 12:31:44@
+vorto: 'g' appears 72 times. @13-12-2026 12:40:42@
+vorto: 'i' appears 87 times. @13-12-2026 12:54:20@
+vorto: 'e' appears 89 times. @13-12-2026 13:12:19@
+vorto: 'l' appears 94 times. @13-12-2026 13:23:21@
+vorto: 'v' appears 104 times. @13-12-2026 13:32:36@
+vorto: 'd' appears 105 times. @13-12-2026 13:42:01@
+vorto: 'r' appears 122 times. @13-12-2026 13:55:13@
+vorto: 'b' appears 126 times. @13-12-2026 14:16:14@
+vorto: 't' appears 148 times. @13-12-2026 14:50:58@
 vorto: 'm' appears 160 times.
 vorto: 'f' appears 161 times.
 vorto: 'a' appears 192 times.
