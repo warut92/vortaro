@@ -363,6 +363,19 @@ a {
   color: var(--ligilo)
 }
 
+/* ligiloj al aliaj vortoj post → kaj = (skripto.js: ligiReferencojn) */
+a.referenco {
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+a.referenco:hover {
+  border-bottom-width: 2px;
+}
+/* ne montri la kadron post musklako, nur per klavaro */
+a.referenco:focus:not(:focus-visible) {
+  outline: none;
+}
+
 b {
   color: var(--emfazo);
 }
@@ -451,6 +464,16 @@ svg:hover {
   fill: var(--akcento);
 }
 
+/* stelo por vortoj el la Fundamento (* post la kapvorto en eoth-vortaro.js) */
+fu {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  margin-right: 4px;
+  vertical-align: baseline;
+  background: url("ikono/stelo.svg") no-repeat center / contain;
+}
+
 o {
   vertical-align: super;
   font-size: 9px;
@@ -458,9 +481,13 @@ o {
   color: var(--noto);
 }
 
+/* width: auto คงสัดส่วนเดิมของรูปเมื่อกำหนดความสูง (fit-content ทำให้ Safari/มือถือยืดรูปตามความกว้างจริง)
+   max-width + object-fit: ไม่ให้รูปกว้างเกินจอและไม่บีบรูป */
 img {
   height: 100px;
-  width: fit-content;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 /* fak {

@@ -11,6 +11,14 @@ The user edits eoth-vortaro.js **by hand**. Never modify the file; show the draf
 `grep -n "<root>" eoth-vortaro.js` — note the existing line (codes like `{UL}`, level `[n]`, `[w]` marks, existing meanings, timestamps) and whether derivatives already exist as separate headwords elsewhere (mention duplicates/cross-refs like `>> ŝraŭbo`).
 
 ## 2. Fetch from ReVo
+**Preferred (fast, local XML):** `scripts/revox.py` reads a local clone of ReVo's XML sources (`~/.cache/revo-fonto`, override with env `REVO_FONTO`) — a whole block of ~150 words in under 1 s, compact output (one line per drv/sense: `* kap (tr) {FAK} //(f)// EO-definition | en: …`).
+```
+python -I .claude/skills/revo-vortaro/scripts/revox.py --lines <scratchpad>/revo/X/orig.txt > <scratchpad>/revo/X_x.txt
+python -I .claude/skills/revo-vortaro/scripts/revox.py <word> [<word>…]
+```
+`--lines` skips `<!-- -->` comments, already-timestamped lines and affix lines. Read the `!!` flags: several articles, ReVo headword differs (→ change headword), NOT IN REVO with did-you-mean (typos), verb-type mismatch, derivatives not in ReVo. Update the data with `git -C ~/.cache/revo-fonto pull` then `revox.py --reindex`. If the clone is missing: `git clone --depth 1 --filter=blob:none --sparse https://github.com/revuloj/revo-fonto ~/.cache/revo-fonto && git -C ~/.cache/revo-fonto sparse-checkout set revo cfg` and put the voko-grundo DTDs (vokosgn, vokourl, vokoxml, vokoenh, vokomll .dtd) in `~/.cache/revo-fonto/dtd/`. Examples are not printed; fall back to the online script below when examples matter.
+
+**Fallback (online, slow):**
 ```
 python -I .claude/skills/revo-vortaro/scripts/revo.py <word> <scratchpad>/revo [--brief]
 ```
@@ -28,7 +36,7 @@ headword {CODE} [n] //(tr)// 1. ความหมาย, ความหมา�
 - Verb type after the word: `//(tr)//` or `//(ntr)//`.
 - **Every parenthesised tag is wrapped in `// //`**: `//(f)//` (figure), `//(al iu)//`, `//(sonimito)//`, `//(frazaĵo)//`, `//(evitinde)//`. Thai explanatory parentheses, e.g. "(แบบแมว)", stay plain.
 - Synonyms/refs: `= domaĝi`; alternatives joined with `/`: `kirasŝranko/monŝranko/gardoŝranko`.
-- Keep existing `{UL}`, `[n]`, `[w]`.
+- Keep existing `{UL}`, `[n]`, `[w]`, and the `*` right after a headword (it marks a Fundamento word: `hundo* {UL} [4] …`).
 - Code placement (as the file does it): on a **headword** subject codes go **after** `[n]`, while `{UL}` stays before it (`hundo {UL} [4] {ZOO} …`, `heliko [x] {ZOO} …`). On a **derivative** they go before `[w]` (`flughaveno {AVI} [w]`) and before the verb type (`ŝraŭbigi {TEK} //(tr)//`). On a sense they go after the number (`1. {TEKS} ปั่น`).
 - Use ReVo's headword (the word marked in the h1 / first drv) as the line's headword, even if the file has another form (ofta → **ofte**, originalo → **originala**, operacii → **operacio**, honoro → **honori**, ŝvito → **ŝviti**, horizontalo → **horizontala**). Keep `{UL}`/`[n]` on the new headword; the old headword becomes a derivative and takes the `[w]` that the new headword had as a derivative, if any (e.g. `honoro [6] …; honori [w] …` → `honori [6] …; honoro [w] …`). Remind the user that this can change alphabetical order.
 - Skip affix/ending lines (headword starting with `-` or ending with `-`, e.g. `-o`, `-obl-`, `-os`); keep them verbatim.

@@ -9,6 +9,8 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/<!-- A -->/g, '--------------<br>
 // cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\{\U\L\}/g, '')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(\{.{3,4}\})/g, '<fak>$1</fak>')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(^[A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ-].+?)(\s)/gm, '<h>$1</h> ')
+//vortoj el la Fundamento: * post la kapvorto → stelo (<fu>) antaŭ <h>, ekster la kapvorto por ne ĝeni la serĉon
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/^<h>(.+?)\*<\/h>/gm, '<fu title="Fundamento"></fu><h>$1</h>')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(^[A-ZĈĜĤĴŜŬ])$/gm, '<h>$1</h> ')
 //aldoni etikedon
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\@(.*?)\@/g, '<o>$1</o>')

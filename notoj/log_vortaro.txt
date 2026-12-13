@@ -66,12 +66,12 @@ vorto: 'd' appears 105 times. @13-12-2026 13:42:01@
 vorto: 'r' appears 122 times. @13-12-2026 13:55:13@
 vorto: 'b' appears 126 times. @13-12-2026 14:16:14@
 vorto: 't' appears 148 times. @13-12-2026 14:50:58@
-vorto: 'm' appears 160 times.
-vorto: 'f' appears 161 times.
-vorto: 'a' appears 192 times.
-vorto: 's' appears 224 times.
-vorto: 'p' appears 275 times.
-vorto: 'k' appears 314 times.
+vorto: 'm' appears 160 times. @13-12-2026 16:17:55@
+vorto: 'f' appears 161 times. @13-12-2026 16:37:11@
+vorto: 'a' appears 192 times. @13-12-2026 16:46:20@
+vorto: 's' appears 224 times. @13-12-2026 16:57:40@
+vorto: 'p' appears 275 times. @13-12-2026 17:06:45@
+vorto: 'k' appears 314 times. @13-12-2026 17:19:19@
 listo de 2023: 286
 
 Mi esperas, ke mi povos eldoni la unuan version kiel paperan vortaron en la jaro 2028

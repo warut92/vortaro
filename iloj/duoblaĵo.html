@@ -24,7 +24,7 @@
     const duplicates = new Set();
 
     VORTARO_ARR.forEach(entry => {
-      const word = entry.split(" ")[0].trim();
+      const word = entry.split(" ")[0].trim().replace(/\*$/, "");
       if (seen.has(word)) {
         duplicates.add(word);
       } else {

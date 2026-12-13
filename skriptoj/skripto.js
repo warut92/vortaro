@@ -43,6 +43,8 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\{\U\L\}/g, '')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\>\>/g, '→')
 // cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(^[a-z-].*)(\[)/g, '<h1>$</h1>$2')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(^[A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ-].+?)(\s)/gm, '<h>$1</h> ')
+//vortoj el la Fundamento: * post la kapvorto → stelo (<fu>) antaŭ <h>, ekster la kapvorto por ne ĝeni la serĉon
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/^<h>(.+?)\*<\/h>/gm, '<fu title="Fundamento"></fu><h>$1</h>')
 // cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(^[A-ZĈĜĤĴŜŬ])$/gm, '<h>$1</h> ')
 //por sencoj
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(1)\. /gm, '① ')
@@ -93,7 +95,7 @@ const lauxafabelta_arangxo = (a, b) => eoKolacio.compare(ordigaSxlosilo(a), ordi
 //Prepari ĉiujn artikolojn UNUFOJE kaj ordigi ilin laŭ Esperanta ordo.
 //Tiel la serĉo nur filtras jam ordigitan liston — neniu ordigo dum tajpado.
 const ARTIKOLOJ = tuta_vortaro_senspaceto.map(linio => {
-  const kap = linio.match(/^<h>(.*?)<\/h>/)
+  const kap = linio.match(/^(?:<fu[^>]*><\/fu>)?<h>(.*?)<\/h>/)
   return {
     linio,
     teksto: forigiEtikedojn(linio),                       //por serĉi (sen HTML-etikedoj)
@@ -123,6 +125,21 @@ if (statistikoEl) {
 const eskapiRegex = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const eskapiHTML = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
+//ligiloj al aliaj vortoj post → (>>) aŭ =
+//ekz. "→ ĉapelo, hoketo, supersigno" → 3 ligiloj; "= armilo [w] อาวุธ" → ligilo nur al armilo
+//vorto aŭ esprimo el Esperantaj literoj; pluraj apartigitaj per , aŭ /
+const EO_VORTO = "[A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ][A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ'-]*"
+const EO_ESPRIMO = EO_VORTO + "(?: " + EO_VORTO + ")*"
+const RE_REFERENCO = new RegExp("(→|(?:^|[\\s(])=)(\\s*)(" + EO_ESPRIMO + "(?:\\s*[,/]\\s*" + EO_ESPRIMO + ")*)", "g")
+const RE_ESPRIMO = new RegExp(EO_ESPRIMO, "g")
+function ligiReferencojn(html) {
+  //nur en teksto, ne ene de HTML-etikedoj (ekz. title="..." aŭ href="...")
+  return html.split(/(<[^>]*>)/).map((parto, n) => n % 2 ? parto :
+    parto.replace(RE_REFERENCO, (m, signo, spaco, listo) => signo + spaco +
+      listo.replace(RE_ESPRIMO, v => '<a class="referenco" href="#' + encodeURIComponent(v) + '">' + v + '</a>'))
+  ).join('')
+}
+
 //HTML por montri unu artikolon (kreita unufoje, poste reuzata)
 function preparuHTML(artikolo) {
   if (artikolo.html === null) {
@@ -134,6 +151,8 @@ function preparuHTML(artikolo) {
     //pliaj informoj ĉe revo: 1. purigi la string, 2. ŝanĝi al ligilo
     h = h.replace(/(\[revo:)<[^>]+>(.*?)<\/[^>]+>(\])/g, "$1$2$3")
     h = h.replace(/\[revo:([^\]]+)\]/g, "<a href=\"https://www.reta-vortaro.de/revo/dlg/index-2l.html?q=$1\" target=\"_blank\">⇒ReVo</a>")
+    //ลิงก์ไปยังคำหลังเครื่องหมาย → (>>) หรือ =
+    h = ligiReferencojn(h)
     artikolo.html = h
   }
   return artikolo.html
@@ -259,3 +278,17 @@ if (location.hash && document.getElementById('enigo')) {
   document.getElementById('enigo').value = malkodita
   sercxi()
 }
+
+//คลิกลิงก์ #คำ (เช่น หลัง → หรือ =) แล้วค้นหาคำนั้น; ปุ่มย้อนกลับของเบราว์เซอร์ก็ใช้ได้
+//aktualigiHash() uzas replaceState, kiu ne lanĉas 'hashchange', do ne estas ciklo
+window.addEventListener('hashchange', () => {
+  const enigo = document.getElementById('enigo')
+  if (!enigo) return
+  let vorto = location.hash.slice(1)
+  try { vorto = decodeURIComponent(vorto) } catch (e) { }
+  if (!vorto || vorto === enigo.value) return
+  enigo.value = vorto
+  sercxi()
+  if (typeof PIVtujsercxi === 'function') PIVtujsercxi()
+  window.scrollTo(0, 0)
+})

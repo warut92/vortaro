@@ -119,6 +119,7 @@ Z [BRO],
 
     //aldoni etikedon h
     rezulto = rezulto.replace(/(^[A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ-].+?)(\s)/gm, '<h>$1</h> ')
+    rezulto = rezulto.replace(/^<h>(.+?)\*<\/h>/gm, '<fu title="Fundamento"></fu><h>$1</h>')
     rezulto = rezulto.replace(/(^[A-ZĈĜĤĴŜŬ])$/gm, '<h>$1</h> \n')
     console.log('REZULTO ', rezulto )
 
