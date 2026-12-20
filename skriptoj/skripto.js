@@ -75,6 +75,14 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/WIKI:\[(.*?)\]/g, ' <a href="$1" 
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/https:<i>upload/gm, 'https://upload')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/https:<\/i>upload/gm, 'https://upload')
 
+//niveloj [0]-[9], [x], [w] → insigno (la teksto restas "8"/"x"/"w", sen krampoj)
+const NIVELAJ_TITOLOJ = {
+  x: 'iOREL: คำศัพท์พบบ่อยเพิ่มเติม',
+  w: 'คำที่เพิ่มโดยผู้เรียบเรียง'
+}
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\[([0-9xw])\]/g, (m, n) =>
+  '<nv class="nv-' + (/\d/.test(n) ? 'n' : n) + '" title="' + (NIVELAJ_TITOLOJ[n] || 'Bazaj radikoj: ระดับ ' + n) + '">' + n + '</nv>')
+
 //konverti la fakideksojn kun speciala etikedo
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(\{.{3,4}\})/g, '<fak>$1</fak>')
 

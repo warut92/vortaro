@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../ikono/android/android-launchericon-48-48.png">
+    <title>คำ Oficialaj Aldonoj ที่ยังไม่มีในพจนานุกรม</title>
+    <link rel="stylesheet" href="../stilo.css">
+    <style>
+      #oa-listo p { margin: 4px 0 10px; line-height: 1.7; }
+      #oa-listo h4 { margin: 16px 0 2px; }
+      #oa-listo a { text-decoration: none; }
+      .oa-n { font-size: 10px; opacity: .6; margin-left: 1px; }
+      .oa-jam { color: green; text-decoration: line-through; }
+      .oa-filtriloj label { margin-right: 10px; white-space: nowrap; }
+      .oa-navo a { margin-right: 6px; }
+      #oa-sercxo { font-size: 16px; width: 100%; max-width: 360px; padding: 4px; }
+      #oa-tabelo { border-collapse: collapse; margin: 6px 0; }
+      #oa-tabelo td, #oa-tabelo th { border: 1px solid #8884; padding: 2px 8px; text-align: right; }
+    </style>
+  </head>
+  <body>
+    <h3>พจนานุกรมเอสเปรันโต-ไทย</h3>
+    <a href="../pri.html">🏠 หน้าหลัก</a> <a href="../index.html" target="_blank">🔎 ค้นหา</a> <a href="fundamento.html">📋 คำ Fundamento ที่ยังขาด</a>
+    <h3>คำ Oficialaj Aldonoj (OA) ที่ยังไม่มีในพจนานุกรม</h3>
+    <p>
+      รายการคำจาก <code>notoj/oficialaj_aldonoj.txt</code> (ดึงจาก Reta Vortaro ตามแท็ก <code>&lt;ofc&gt;</code> 1–9 ไม่รวมคำ Fundamento)
+      เทียบแบบ live กับ <code>eoth-vortaro.js</code> ทั้งคำหลักและคำรอง ·
+      ตัวเลขเล็กหลังคำ = ลำดับ OA · คลิกคำเพื่อเปิดบทความใน ReVo
+    </p>
+    <p id="oa-stato">กำลังโหลด…</p>
+    <table id="oa-tabelo"></table>
+    <p class="oa-filtriloj" id="oa-filtriloj"></p>
+    <p class="oa-filtriloj">
+      <label><input type="checkbox" id="oa-montri-jam"> แสดงคำที่มีแล้วด้วย (ขีดฆ่า)</label>
+    </p>
+    <input id="oa-sercxo" type="search" placeholder="กรองคำ เช่น abs" autocomplete="off">
+    <div id="oa-listo"></div>
+
+    <script src="../eoth-vortaro.js"></script>
+    <script>
+    (async function () {
+      const stato = document.getElementById('oa-stato')
+      const listo = document.getElementById('oa-listo')
+      const ALFABETO = 'abcĉdefgĝhĥijĵklmnoprsŝtuŭvz'
+      const EO = "A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ'"
+      const normo = v => v.trim().toLowerCase().replace(/^[-!]+|[-!*]+$/g, '').replace(/\(j\)$/, '')
+      const eskapi = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      const ordo = (a, b) => {
+        const k = s => normo(s).split('').map(c => { const i = ALFABETO.indexOf(c); return String.fromCharCode(200 + (i < 0 ? 99 : i)) }).join('')
+        return k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : 0
+      }
+
+      //[1] la listo de OA-vortoj: vorto <TAB> OA <TAB> artikolo <TAB> ĉefa kapvorto
+      let oa
+      try {
+        const r = await fetch('../notoj/oficialaj_aldonoj.txt', { cache: 'no-cache' })
+        if (!r.ok) throw new Error(r.status)
+        oa = (await r.text()).split(/\r?\n/)
+          .filter(s => s.trim() && !s.startsWith('#'))
+          .map(s => { const [vorto, n, art, cxefa] = s.split('\t'); return { vorto, n: +n, art, cxefa } })
+      } catch (e) {
+        stato.textContent = 'โหลด notoj/oficialaj_aldonoj.txt ไม่ได้ (' + e.message + ') · ถ้าเปิดไฟล์จากเครื่องโดยตรง (file://) ให้เปิดผ่านเว็บเซิร์ฟเวอร์แทน'
+        return
+      }
+
+      //[2] ĉiuj kapvortoj kaj derivaĵoj de la vortaro
+      const reVorto = new RegExp('^\\s*([-' + EO + '][-' + EO + '/ !()*]*?)(?=\\s*(?:\\d+\\.|[a-e]\\)|\\[|\\{|//|=|[^-' + EO + '/ !()*]|$))')
+      const enVortaro = new Set()
+      for (let linio of vortaro.split(/\r?\n/)) {
+        linio = linio.replace(/<!--.*?-->/g, '').trim()
+        if (!linio || linio === '`' || linio.startsWith('let ') || linio.startsWith('>')) continue
+        linio = linio.replace(/@[^@\n]*@/g, '').replace(/(IMG|WIKI):\[[^\]]*\]/g, '')
+        const partoj = linio.split(';')
+        partoj[0].split(' ')[0].split('/').forEach(v => enVortaro.add(normo(v)))
+        for (const parto of partoj) {
+          const m = parto.replace(/\{[^}]*\}|\[[^\]]*\]|\/\/\([^)]*\)\/\//g, ' ').match(reVorto)
+          if (m) m[1].split('/').forEach(v => { v = normo(v); if (v) enVortaro.add(v) })
+        }
+      }
+      const havas = v => enVortaro.has(normo(v))
+      oa.forEach(o => { o.jam = havas(o.vorto); o.radiko = havas(o.cxefa) })
+
+      //[3] statistiko laŭ OA
+      const N = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+      const nombri = f => N.map(n => oa.filter(o => o.n === n && f(o)).length)
+      const sumo = a => a.reduce((x, y) => x + y, 0)
+      const cxiuj = nombri(() => true), jam = nombri(o => o.jam)
+      const vico = (titolo, a) => '<tr><th>' + titolo + '</th>' + a.map(x => '<td>' + x + '</td>').join('') + '<td><b>' + sumo(a) + '</b></td></tr>'
+      document.getElementById('oa-tabelo').innerHTML =
+        '<tr><th>OA</th>' + N.map(n => '<th>' + n + '</th>').join('') + '<th>รวม</th></tr>' +
+        vico('ทั้งหมด', cxiuj) + vico('มีแล้ว', jam) + vico('ยังขาด', cxiuj.map((x, i) => x - jam[i]))
+      stato.textContent = 'คำ OA ทั้งหมด ' + oa.length.toLocaleString('en-US') + ' คำ · มีในพจนานุกรมแล้ว ' +
+        sumo(jam).toLocaleString('en-US') + ' · ยังขาด ' + (oa.length - sumo(jam)).toLocaleString('en-US')
+
+      //[4] filtriloj
+      const elektitaj = new Set(N)
+      document.getElementById('oa-filtriloj').innerHTML = 'OA: ' + N.map(n =>
+        '<label><input type="checkbox" class="oa-n-elekto" value="' + n + '" checked> ' + n + '</label>').join('')
+      const sercxo = document.getElementById('oa-sercxo')
+      const montriJam = document.getElementById('oa-montri-jam')
+      document.querySelectorAll('.oa-n-elekto').forEach(c => c.addEventListener('change', () => {
+        c.checked ? elektitaj.add(+c.value) : elektitaj.delete(+c.value); montri()
+      }))
+      montriJam.addEventListener('change', montri)
+      sercxo.addEventListener('input', montri)
+
+      //[5] montri: (1) ankoraŭ neniu vorto de la radiko; (2) la radiko jam estas, sed ne tiu vorto
+      const ligilo = o => '<a href="https://www.reta-vortaro.de/revo/art/' + o.art + '.html" target="_blank"' +
+        (o.jam ? ' class="oa-jam"' : '') + ' title="OA' + o.n + (o.cxefa !== o.vorto ? ' · ' + eskapi(o.cxefa) : '') + '">' +
+        eskapi(o.vorto) + '</a><span class="oa-n">' + o.n + '</span>'
+      const litero = k => { const c = normo(k)[0] || ''; return ALFABETO.includes(c) ? c : '#' }
+
+      function grupo (titolo, id, eroj) {
+        const g = {}
+        eroj.forEach(o => (g[litero(o.vorto)] = g[litero(o.vorto)] || []).push(o))
+        const lit = ALFABETO.split('').concat('#').filter(c => g[c])
+        return '<h3>' + titolo + ' (' + eroj.length + ' คำ)</h3>' +
+          '<p class="oa-navo">' + lit.map(c => '<a href="#' + id + '-' + c + '">' + c.toUpperCase() + '</a>').join('') + '</p>' +
+          lit.map(c => '<h4 id="' + id + '-' + c + '">' + c.toUpperCase() + ' <small>(' + g[c].length + ')</small></h4><p>' +
+            g[c].map(ligilo).join(', ') + '</p>').join('')
+      }
+
+      function montri () {
+        const f = normo(sercxo.value || '')
+        const eroj = oa.filter(o => elektitaj.has(o.n) && (montriJam.checked || !o.jam) &&
+          (!f || normo(o.vorto).startsWith(f))).sort((a, b) => ordo(a.vorto, b.vorto))
+        listo.innerHTML =
+          grupo('1. ยังไม่มีรากศัพท์นี้เลย', 'r', eroj.filter(o => !o.radiko)) +
+          grupo('2. มีรากศัพท์ (คำหลักของบทความ) แล้ว แต่ยังไม่มีคำนี้', 'v', eroj.filter(o => o.radiko))
+      }
+      montri()
+    })()
+    </script>
+  </body>
+</html>

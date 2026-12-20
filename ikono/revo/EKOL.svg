@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Created by MetaPost 2.000 on 2020.11.27:1806 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100.000000" height="100.000000" viewBox="0 0 100.000000 100.000000">
+<!-- Original BoundingBox: 0.000000 0.000000 100.000000 100.000000 -->
+  <path d="M69.459534 58.999863C69.459534 53.838638,67.408951 48.889435,63.759689 45.240173C60.110428 41.590927,55.161224 39.540329,50.000000 39.540329C44.838791 39.540329,39.889572 41.590927,36.240311 45.240173C32.591064 48.889435,30.540466 53.838638,30.540466 58.999863C30.540466 64.161087,32.591064 69.110291,36.240311 72.759552C39.889572 76.408798,44.838791 78.459396,50.000000 78.459396C55.161224 78.459396,60.110428 76.408798,63.759689 72.759552C67.408951 69.110291,69.459534 64.161087,69.459534 58.999863Z" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M50.000000 39.540329L50.000000 24.945679" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M38.561996 43.256699L29.983505 31.449310" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M31.493011 52.986465L17.612778 48.476410" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M31.493011 65.013260L17.612778 69.523315" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M38.561996 74.743027L29.983505 86.550415" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M50.000000 78.459396L50.000000 93.054047" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M61.438004 74.743027L70.016495 86.550415" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M68.506989 65.013260L82.387222 69.523315" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M68.506989 52.986465L82.387222 48.476410" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M61.438004 43.256699L70.016495 31.449310" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.891907;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+</svg>

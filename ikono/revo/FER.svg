@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!-- Created by MetaPost 2.000 on 2020.11.27:1806 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100.000000" height="100.000000" viewBox="0 0 100.000000 100.000000">
+<!-- Original BoundingBox: 0.000000 0.000000 100.000000 100.000000 -->
+  <path d="M0.499939 92.116486L0.499939 95.000000L3.383453 95.000000L99.500092 95.000000L99.500092 92.116486L96.616577 92.116486Z" style="fill: rgb(0.000000%,0.000000%,0.000000%);stroke: none;"></path>
+  <path d="M1.941696 82.985413L1.941696 86.830078L5.786362 86.830078L98.058334 86.830078L98.058334 82.985413L94.213669 82.985413Z" style="fill: rgb(0.000000%,0.000000%,0.000000%);stroke: none;"></path>
+  <path d="M25.009689 86.830078l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 11.533997;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M42.310684 86.830078l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 11.533997;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M57.689346 86.830078l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 11.533997;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M74.990341 86.830078l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 11.533997;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M3.864029 85.868912L4.825195 66.645584C5.983322 66.645584,20.365875 66.574661,21.165024 65.684418C21.709854 65.077499,23.087357 54.963028,23.087357 54.150421L76.912674 54.150421C76.586914 54.929352,78.274231 65.053253,78.835007 65.684418C79.684189 66.640244,94.219421 67.495255,95.174835 66.645584L96.136002 85.868912Z" style="fill: rgb(0.000000%,0.000000%,0.000000%);stroke: none;"></path>
+  <path d="M5.642181 68.567917C5.642181 66.243607,7.823212 57.496246,9.631027 56.072754C11.627838 54.500443,21.549942 55.111588,24.048523 55.111588L75.951508 55.111588C78.450821 55.111588,88.375244 54.494720,90.369003 56.072754C92.171127 57.499130,94.309784 66.246658,94.309784 68.567917" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 1.922333;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M40.388351 54.150421L25.970856 49.344589L40.388351 44.538757L54.805847 49.344589Z" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 1.922333;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+</svg>

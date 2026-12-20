@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<!-- Created by MetaPost 2.000 on 2020.11.27:1806 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100.000000" height="100.000000" viewBox="0 0 100.000000 100.000000">
+<!-- Original BoundingBox: 0.000000 0.000000 100.000000 100.000000 -->
+  <path d="M50.000000 54.500412L50.000000 16.293167" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584686;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M38.537720 23.934494L50.000000 31.575836L61.462296 23.934494" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584686;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <g transform="matrix(0.500000,-0.866026,0.866026,0.500000,0.000000,0.000000)">
+    <path d="M-22.198774 70.551466L-22.198800 32.344146" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(0.500000,-0.866026,0.866026,0.500000,0.000000,0.000000)">
+    <path d="M-33.661110 39.985502L-22.198783 47.626841L-10.736480 39.985472" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(-0.500000,-0.866026,0.866026,-0.500000,0.000000,0.000000)">
+    <path d="M-72.198734 16.051097L-72.198708 -22.156223" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(-0.500000,-0.866026,0.866026,-0.500000,0.000000,0.000000)">
+    <path d="M-83.661028 -14.514897L-72.198725 -6.873528L-60.736397 -14.514867" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(-1.000000,-0.000000,-0.000000,-1.000000,0.000000,0.000000)">
+    <path d="M-50.000000 -54.500412L-50.000000 -92.707657" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584686;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(-1.000000,-0.000000,-0.000000,-1.000000,0.000000,0.000000)">
+    <path d="M-61.462296 -85.066330L-50.000000 -77.424988L-38.537720 -85.066330" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584686;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(-0.500000,0.866026,-0.866026,-0.500000,0.000000,0.000000)">
+    <path d="M22.198774 -70.551466L22.198740 -108.758799" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(-0.500000,0.866026,-0.866026,-0.500000,0.000000,0.000000)">
+    <path d="M10.736429 -101.117443L22.198757 -93.476104L33.661068 -101.117460" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(0.500000,0.866026,-0.866026,0.500000,0.000000,0.000000)">
+    <path d="M72.198734 -16.051097L72.198767 -54.258431" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(0.500000,0.866026,-0.866026,0.500000,0.000000,0.000000)">
+    <path d="M60.736440 -46.617091L72.198751 -38.975735L83.661078 -46.617075" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 4.584690;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+</svg>

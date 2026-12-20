@@ -474,6 +474,27 @@ fu {
   background: url("ikono/stelo.svg") no-repeat center / contain;
 }
 
+/* ระดับคำ [0]-[9], [x], [w] */
+nv {
+  display: inline-block;
+  min-width: 1.4em;
+  padding: 0 0.35em;
+  margin: 0 2px;
+  border: 1px solid var(--rando);
+  border-radius: 999px;
+  font-size: 0.6em;
+  line-height: 1.4em;
+  text-align: center;
+  vertical-align: middle;
+  font-style: normal;
+  font-weight: bold;
+  cursor: help;
+  user-select: none;
+}
+nv.nv-n { background: var(--akcento); color: #000; border-color: transparent; }
+nv.nv-x { background: transparent; color: var(--fg); }
+nv.nv-w { background: transparent; color: var(--noto); border-color: var(--noto); border-style: dashed; }
+
 o {
   vertical-align: super;
   font-size: 9px;

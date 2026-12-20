@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../ikono/android/android-launchericon-48-48.png">
+  <title>พิมพ์พจนานุกรม (PDF) — Presi la vortaron</title>
+  <script src="../skriptoj/temo.js"></script>
+  <style id="pagxa-stilo">@page { size: 210mm 297mm; margin: 0 }</style>
+  <style>
+    /* ===== แผงตั้งค่า ===== */
+    body { margin: 0; background: #b9bcc2; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; color: #000; }
+    #panelo {
+      position: fixed; top: 0; left: 0; bottom: 0; width: 330px; overflow-y: auto;
+      background: #f4f4f6; border-right: 1px solid #999; padding: 10px 14px; box-sizing: border-box; font-size: 14px; z-index: 2;
+    }
+    #panelo h1 { font-size: 18px; margin: 4px 0 8px; }
+    #panelo fieldset { border: 1px solid #bbb; border-radius: 6px; margin: 0 0 10px; padding: 6px 10px 8px; }
+    #panelo legend { font-weight: bold; padding: 0 4px; }
+    #panelo label { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0; }
+    #panelo label.kesto { justify-content: flex-start; }
+    #panelo input[type=text] { width: 165px; }
+    #panelo input[type=number] { width: 60px; }
+    #panelo select { max-width: 165px; }
+    #panelo .stilo { display: flex; gap: 10px; margin: 0 0 6px 8px; font-size: 13px; }
+    #panelo .stilo label { margin: 0; }
+    #panelo .butonoj { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+    #panelo button { padding: 6px 10px; font-size: 14px; cursor: pointer; }
+    #panelo button.cxefa { background: #2e6b30; color: #fff; border: 1px solid #1d4a1f; border-radius: 4px; }
+    #panelo .noto { font-size: 12px; color: #444; line-height: 1.45; }
+    #stato { font-size: 13px; color: #a00; min-height: 1.2em; margin: 4px 0; }
+    #specimeno { background: #fff; border: 1px solid #bbb; padding: 6px 8px; margin: 4px 0 0; }
+    #libro { margin-left: 330px; padding: 20px 0; }
+    #zomilo {
+      position: fixed; top: 10px; right: 16px; z-index: 3; display: flex; gap: 2px;
+      background: #f4f4f6; border: 1px solid #999; border-radius: 6px; padding: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.3);
+    }
+    #zomilo button { min-width: 34px; padding: 4px 6px; font-size: 14px; cursor: pointer; }
+    #zomo-nivelo { min-width: 56px !important; }
+
+    /* ===== หน้ากระดาษ ===== */
+    .pagxo {
+      width: var(--pl); height: var(--ph); box-sizing: border-box; overflow: hidden; position: relative;
+      padding: var(--supra) var(--ekstera) var(--malsupra) var(--interna);
+      background: #fff; margin: 0 auto 8mm; box-shadow: 0 2px 8px rgba(0,0,0,.35);
+      display: flex; flex-direction: column;
+    }
+    .pagxo.para { padding-left: var(--ekstera); padding-right: var(--interna); }
+    .kapo {
+      flex: none; display: flex; justify-content: space-between; align-items: baseline; gap: 4mm;
+      height: calc(var(--kap-pt) * 1.6); border-bottom: .6pt solid #000; margin-bottom: 2.5mm; white-space: nowrap; overflow: hidden;
+    }
+    .kapo .kap { font-size: var(--kap-pt); }
+    .piedo { flex: none; text-align: center; font-size: calc(var(--korpo-pt) * .95); height: 1.4em; margin-top: 2mm; }
+    .korpo { flex: 1; min-height: 0; display: flex; gap: calc(var(--interspaco) / 2); }
+    .kol { flex: 1; min-width: 0; overflow: hidden; position: relative; }
+    .kol + .kol { border-left: .3pt solid #888; padding-left: calc(var(--interspaco) / 2); }
+
+    /* ===== เนื้อหา ===== */
+    .libro-teksto { font-family: var(--f-lat), var(--f-taja), serif; font-size: var(--korpo-pt); line-height: var(--linio); color: #000; }
+    .libro-teksto .th { font-family: var(--f-taja), var(--f-lat), sans-serif; font-size: var(--taja-skalo); }
+    .libro-teksto .kap { font-family: var(--f-kap), var(--f-taja), serif; font-size: var(--kap-pt); font-weight: var(--kap-pezo); font-style: var(--kap-stilo); }
+    .libro-teksto .sub { font-family: var(--f-sub), var(--f-taja), serif; font-size: var(--sub-pt); font-weight: var(--sub-pezo); font-style: var(--sub-stilo); }
+    .libro-teksto p.art { margin: 0 0 var(--interartikolo); text-indent: calc(-1 * var(--pendo)); padding-left: var(--pendo); text-align: var(--vicigo); }
+    .libro-teksto p.art.dauxr { text-indent: 0; }
+    .libro-teksto i.gr { font-style: italic; }
+    .libro-teksto .sn { font-weight: bold; }
+    .libro-teksto i.sn { font-weight: normal; font-style: italic; }
+    .libro-teksto .fak { font-size: .85em; }
+    .libro-teksto img.fak-revo { width: 1em; height: 1em; vertical-align: -.12em; }
+    .libro-teksto .fak-k { font-variant: small-caps; font-style: italic; }
+    .libro-teksto .nv { display: inline-block; border: .4pt solid #000; border-radius: 1em; font-size: .7em; line-height: 1.2; padding: 0 .35em; text-indent: 0; }
+    .libro-teksto img.fu { width: .85em; height: .85em; vertical-align: -.05em; margin-left: .12em; }
+    .libro-teksto sup, .libro-teksto sub { font-size: .7em; line-height: 0; }
+    .libro-teksto img.bildo { display: block; max-width: 70%; max-height: 28mm; margin: 1mm auto; }
+    .litero {
+      font-family: var(--f-kap), var(--f-taja), serif; font-weight: bold; font-size: calc(var(--korpo-pt) * 2.6);
+      line-height: 1.2; text-align: center; border-top: .8pt solid #000; border-bottom: .8pt solid #000;
+      margin: .2em 0 .35em; padding: .05em 0;
+    }
+    .kol > .litero:first-child { margin-top: 0; }
+    .legendo-titolo { font-family: var(--f-kap), var(--f-taja), serif; font-weight: bold; font-size: calc(var(--korpo-pt) * 1.5); margin: 0 0 .4em; }
+    .legendo-ero { margin: 0 0 .15em; }
+    .titolo-pagxo { justify-content: center; text-align: center; }
+    /* ขนาดตามความกว้างหน้า: A4 ≈ 30pt/20pt/11pt, A6 ≈ ครึ่งหนึ่ง */
+    .titolo-pagxo .t1 { font-family: var(--f-taja), var(--f-lat), serif; font-size: calc(var(--pl) * .05); font-weight: bold; line-height: 1.4; }
+    .titolo-pagxo .t2 { font-family: var(--f-kap), var(--f-taja), serif; font-size: calc(var(--pl) * .034); font-style: italic; margin-top: calc(var(--ph) * .013); }
+    .titolo-pagxo .t3 { font-size: max(7pt, calc(var(--pl) * .0185)); margin-top: calc(var(--ph) * .1); line-height: 1.8; }
+
+    /* ===== เล่มเย็บกลาง: กระดาษ A4 ด้านละ 4 หน้า ===== */
+    .folio-titolo { width: 210mm; margin: 0 auto 2mm; font: 13px system-ui, sans-serif; color: #333; }
+    .folio {
+      width: 210mm; height: 297mm; position: relative; overflow: hidden;
+      background: #fff; margin: 0 auto 8mm; box-shadow: 0 2px 8px rgba(0,0,0,.35);
+    }
+    .duono { display: flex; width: 210mm; height: 148.5mm; }
+    .folio .pagxo { margin: 0; box-shadow: none; flex: none; }
+    .folio .marko { position: absolute; background: #555; }
+    .folio .folio-marko {
+      position: absolute; left: 105mm; transform: translateX(-50%); white-space: nowrap;
+      font: 5pt system-ui, sans-serif; color: #777;
+    }
+
+    @media print {
+      body { background: none; }
+      #panelo, #zomilo { display: none !important; }
+      #libro { zoom: 1 !important; }
+      #libro { margin: 0; padding: 0; }
+      .pagxo { margin: 0; box-shadow: none; break-after: page; }
+      .folio-titolo { display: none !important; }
+      .folio { margin: 0; box-shadow: none; break-after: page; }
+      .folio .pagxo { break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+<div id="panelo">
+  <h1>🖨️ พิมพ์พจนานุกรม (PDF)</h1>
+  <a href="../pri.html">🏠 หน้าหลัก</a>
+
+  <fieldset>
+    <legend>ฟอนต์</legend>
+    <label>คำหลัก <select data-agordo="kapvorto" class="tiparoj" data-grupoj="latina taja"></select></label>
+    <div class="stilo">
+      <label><input type="number" data-agordo="kapvorto_pt" min="5" max="30" step="0.5"> pt</label>
+      <label><input type="checkbox" data-agordo="kap_grasa"> หนา</label>
+      <label><input type="checkbox" data-agordo="kap_kursiva"> เอียง</label>
+    </div>
+    <label>คำรอง <select data-agordo="subvorto" class="tiparoj" data-grupoj="latina taja"></select></label>
+    <div class="stilo">
+      <label><input type="number" data-agordo="subvorto_pt" min="5" max="30" step="0.5"> pt</label>
+      <label><input type="checkbox" data-agordo="sub_grasa"> หนา</label>
+      <label><input type="checkbox" data-agordo="sub_kursiva"> เอียง</label>
+    </div>
+    <label>ตัวละติน <select data-agordo="latina" class="tiparoj" data-grupoj="latina"></select></label>
+    <div class="stilo">
+      <label><input type="number" data-agordo="korpo_pt" min="5" max="20" step="0.5"> pt (ขนาดตัวอักษรเนื้อความ)</label>
+    </div>
+    <label>ตัวภาษาไทย <select data-agordo="taja" class="tiparoj" data-grupoj="taja"></select></label>
+    <div class="stilo">
+      <label><input type="number" data-agordo="taja_skalo" min="60" max="160" step="5"> % ของตัวละติน</label>
+    </div>
+    <div class="noto">รายการฟอนต์เดียวกับหน้าตั้งค่าธีม · คำหลัก/คำรอง "ค่าเริ่มต้น" = ใช้ฟอนต์ตัวละติน</div>
+    <div id="specimeno" class="libro-teksto"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>หน้ากระดาษ</legend>
+    <label>ขนาด
+      <select data-agordo="pagxo">
+        <option value="A4">A4 (210×297 มม.)</option>
+        <option value="A5">A5 (148×210 มม.)</option>
+        <option value="B5">B5 (176×250 มม.)</option>
+        <option value="Letter">Letter (216×279 มม.)</option>
+      </select>
+    </label>
+    <label>จำนวนคอลัมน์ <input type="number" data-agordo="kolumnoj" min="1" max="4"></label>
+    <label>ระยะห่างคอลัมน์ (มม.) <input type="number" data-agordo="interspaco" min="0" max="30" step="0.5"></label>
+    <label>ขอบบน (มม.) <input type="number" data-agordo="supra" min="0" max="50"></label>
+    <label>ขอบล่าง (มม.) <input type="number" data-agordo="malsupra" min="0" max="50"></label>
+    <label>ขอบด้านใน/สัน (มม.) <input type="number" data-agordo="interna" min="0" max="50"></label>
+    <label>ขอบด้านนอก (มม.) <input type="number" data-agordo="ekstera" min="0" max="50"></label>
+    <label>ระยะบรรทัด <input type="number" data-agordo="linio" min="1" max="2.5" step="0.05"></label>
+    <label>ระยะย่อหน้าแขวน (em) <input type="number" data-agordo="pendo" min="0" max="4" step="0.25"></label>
+    <label>ระยะระหว่างคำหลัก (em) <input type="number" data-agordo="interartikolo" min="0" max="2" step="0.05"></label>
+    <label class="kesto"><input type="checkbox" data-agordo="gxisrandigi"> จัดชิดขอบทั้งสองข้าง</label>
+    <label class="kesto"><input type="checkbox" data-agordo="gvidvortoj"> หัวกระดาษ (คำนำทาง) และเลขหน้า</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>เนื้อหา</legend>
+    <label>ตั้งแต่อักษร <select data-agordo="de" class="literoj"></select></label>
+    <label>ถึงอักษร <select data-agordo="gxis" class="literoj"></select></label>
+    <label>หมวดคำ {ZOO}
+      <select data-agordo="fakoj">
+        <option value="revo">ไอคอน ReVo</option>
+        <option value="emoji">อีโมจิ 🦁</option>
+        <option value="kodo">ตัวย่อ (zoo)</option>
+        <option value="kasxi">ไม่แสดง</option>
+      </select>
+    </label>
+    <label class="kesto"><input type="checkbox" data-agordo="subvortoj_linio"> คำรองขึ้นบรรทัดใหม่</label>
+    <label class="kesto"><input type="checkbox" data-agordo="fundamento"> แสดง ★ คำจาก Fundamento</label>
+    <label class="kesto"><input type="checkbox" data-agordo="niveloj"> แสดงระดับคำ [0]–[9] [x] [w]</label>
+    <label class="kesto"><input type="checkbox" data-agordo="bildoj"> แสดงรูปภาพ (ช้า ต้องต่อเน็ต)</label>
+    <label class="kesto"><input type="checkbox" data-agordo="antauxparto"> หน้าปกและหน้าคำอธิบายสัญลักษณ์</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>📖 เล่มเย็บกลาง (A4 ตัดครึ่ง)</legend>
+    <div class="noto">หน้าเล่มขนาด A6 · กระดาษ A4 ด้านละ 4 หน้า หน้า-หลัง 8 หน้า · ตัดครึ่งแนวนอน แล้วพับและเย็บกลาง</div>
+    <label>จำนวนคอลัมน์ <input type="number" data-agordo="l_kolumnoj" min="1" max="3"></label>
+    <label>ขนาดเนื้อความ (pt) <input type="number" data-agordo="l_korpo_pt" min="4" max="14" step="0.5"></label>
+    <label>ขนาดคำหลัก (pt) <input type="number" data-agordo="l_kapvorto_pt" min="4" max="16" step="0.5"></label>
+    <label>ขนาดคำรอง (pt) <input type="number" data-agordo="l_subvorto_pt" min="4" max="16" step="0.5"></label>
+    <label>ระยะบรรทัด <input type="number" data-agordo="l_linio" min="1" max="2" step="0.05"></label>
+    <label>ขอบบน / ล่าง (มม.) <span><input type="number" data-agordo="l_supra" min="3" max="30"> <input type="number" data-agordo="l_malsupra" min="3" max="30"></span></label>
+    <label>ขอบด้านสัน / นอก (มม.) <span><input type="number" data-agordo="l_interna" min="3" max="30"> <input type="number" data-agordo="l_ekstera" min="3" max="30"></span></label>
+    <label>ระยะห่างคอลัมน์ (มม.) <input type="number" data-agordo="l_interspaco" min="0" max="15" step="0.5"></label>
+    <label>แผ่นพับต่อยก (0 = เล่มเดียว) <input type="number" data-agordo="l_yk" min="0" max="40" step="2"></label>
+    <label class="kesto"><input type="checkbox" data-agordo="l_markoj"> เส้นตัด/เส้นพับ และเลขแผ่น</label>
+    <button id="krei-libreton" class="cxefa">📖 สร้างเล่มเย็บกลาง</button>
+    <div class="noto">
+      พิมพ์: A4 แนวตั้ง · <b>พิมพ์สองหน้า พลิกด้านยาว</b> · ขนาดจริง 100% (ไม่ย่อให้พอดี)<br>
+      เข้าเล่ม: ① ตัดกระดาษทั้งปึกของแต่ละยกครึ่งแนวนอนตามเส้นตัด
+      ② วางกอง<b>ครึ่งบน</b>ไว้บนกอง<b>ครึ่งล่าง</b> (เลขแผ่นเรียง 1, 2, 3… จากบนลงล่าง ด้านที่มีหน้าปกหันขึ้น)
+      ③ พับครึ่งทั้งปึกให้แผ่นที่ 1 อยู่ด้านนอก ④ เย็บลวดตรงรอยพับ<br>
+      เย็บกลางได้ดีไม่เกินราว 10–12 แผ่นพับต่อยก เล่มหนาจึงแบ่งเป็นหลายยก
+    </div>
+  </fieldset>
+
+  <div class="butonoj">
+    <button id="krei" class="cxefa">① สร้างหน้า</button>
+    <button id="presi" class="cxefa" disabled>② พิมพ์ / บันทึก PDF</button>
+    <button id="restarigi">ค่าเริ่มต้น</button>
+  </div>
+  <div id="stato"></div>
+  <div class="noto">
+    วิธีบันทึกเป็น PDF (Chrome/Edge): กด ② แล้วเลือก<br>
+    • ปลายทาง: <b>บันทึกเป็น PDF</b><br>
+    • ขอบกระดาษ: <b>ไม่มี</b> หรือค่าเริ่มต้น<br>
+    • ปิด <b>ส่วนหัวและส่วนท้าย</b><br>
+    • เปิด <b>กราฟิกพื้นหลัง</b> (ถ้าใช้ไอคอนสี)<br>
+    เปลี่ยนการตั้งค่าแล้วต้องกด ① ใหม่ทุกครั้ง
+  </div>
+</div>
+
+<div id="zomilo" title="ซูม (Ctrl + ล้อเมาส์)">
+  <button data-zomo="-">−</button>
+  <button data-zomo="100" id="zomo-nivelo">100%</button>
+  <button data-zomo="+">+</button>
+  <button data-zomo="lar" title="พอดีความกว้าง">↔</button>
+  <button data-zomo="pag" title="พอดีทั้งหน้า">⤢</button>
+</div>
+
+<div id="libro" class="libro-teksto"></div>
+
+<script src="../eoth-vortaro.js"></script>
+<script src="../skriptoj/vinjetoj.js"></script>
+<script src="./presi.js"></script>
+</body>
+</html>

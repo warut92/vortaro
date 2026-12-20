@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!-- Created by MetaPost 2.000 on 2020.11.27:1806 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100.000000" height="100.000000" viewBox="0 0 100.000000 100.000000">
+<!-- Original BoundingBox: 0.000000 0.000000 100.000000 100.000000 -->
+  <g transform="matrix(0.197238,-0.165505,0.827541,0.986209,0.000000,0.000000)">
+    <path d="M-143.596812 44.061654L-51.307395 44.061665" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 7.383008;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <g transform="matrix(0.197238,-0.165505,0.827541,0.986209,0.000000,0.000000)">
+    <path d="M-42.078342 44.061683L71.745036 44.061642" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 9.228760;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  </g>
+  <path d="M14.207779 89.851456L31.633621 54.207687" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 2.376251;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M37.970291 93.811874L31.633621 54.207687" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 2.376251;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M49.851547 85.891037L31.633621 54.207687" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 2.376251;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M77.574478 22.524338l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.168335;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M69.653641 14.603500l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.168335;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M57.772385 30.445175l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.168335;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M53.811966 18.563919l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.168335;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M93.416153 26.484756l0 0" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.168335;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+</svg>

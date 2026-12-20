@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Created by MetaPost 2.000 on 2020.11.27:1806 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100.000000" height="100.000000" viewBox="0 0 100.000000 100.000000">
+<!-- Original BoundingBox: 0.000000 0.000000 100.000000 100.000000 -->
+  <path d="M7.142639 81.499695L24.285583 30.070862L75.714417 30.070862L92.857361 81.499695" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.428589;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M41.428528 81.499695L24.285583 30.070862" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.428589;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M75.714417 30.070862L58.571472 81.499695" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 3.428589;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M50.000000 12.927917L50.000000 30.070862" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 5.142883;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M24.285583 30.070862L75.714417 30.070862" style="stroke:rgb(0.000000%,0.000000%,0.000000%); stroke-width: 5.142883;stroke-linecap: round;stroke-linejoin: round;stroke-miterlimit: 10.000000;fill: none;"></path>
+  <path d="M4.999771 81.499695C4.999771 85.080475,7.032059 88.513519,10.648727 91.045486C14.265411 93.576874,19.170441 95.000000,24.285583 95.000000C29.400726 95.000000,34.305756 93.576874,37.922440 91.045486C41.539108 88.513519,43.571396 85.080475,43.571396 81.499695Z" style="fill: rgb(0.000000%,0.000000%,0.000000%);stroke: none;"></path>
+  <path d="M56.428604 81.499695C56.428604 85.080475,58.460892 88.513519,62.077560 91.045486C65.694244 93.576874,70.599274 95.000000,75.714417 95.000000C80.829559 95.000000,85.734589 93.576874,89.351273 91.045486C92.967941 88.513519,95.000229 85.080475,95.000229 81.499695Z" style="fill: rgb(0.000000%,0.000000%,0.000000%);stroke: none;"></path>
+</svg>
