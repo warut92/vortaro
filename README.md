@@ -22,11 +22,11 @@ Oni povas kontribui tradukojn, novajn vortojn en la dosiero `eoth-vortaro.js`
 9. legi nur baza vortlisto laŭ  Bazaj radikoj Esperanto-Esperanto de Wouter F. Pilger kaj Ilustrita Oficiala Radikaro Esperanta por Lernanto (iOREL), kun mia aldono. _(prilaboranta)_
 10. legi la lastajn redaktitajn vortojn ordigitajn laŭ la tago, kun redakto-kvanto.
 
-## Funkcioj (por redaktanto)
-- _(aldonontaj)_
 
 ## Historieto
-- _(aldonontaj)_
+Laŭ mia memoro mi komencis kompili la malgrandan vortaron, kiel vortlisto ĉirkaŭ 800 vortoj en la jaro 2015, tiam mi estis studento kaj poste mi iom pligrandigis ĝin laŭ vortlisto de Zagreba metode kaj Kontakto. Intertempe mi trovis informojn pri Esperanto-Taja vortaro (ETV) [https://legacy.esperanto.org.uk/eldonoj/etv/](https://web.archive.org/web/20231204123124/https://legacy.esperanto.org.uk/eldonoj/etv/Taja%20vortaro21-edited%20for%20Web.htm) *(tio ĉi estas la plej lasta versio)*, kiu estis kompilata de brita esperantisto. Mi kontaktis lin kaj unue helpis pri nur literumado kaj poste mi sendis la opiniojn de la taja traduko al la kompilanto. La kontakto daŭris dum kelkaj jaroj, kiu finiĝis en la jaro 2017, kiam mi komencis labori, por fokusi unu vorton profunde bezonas multe da energio. Ĝis la jaro 2022 mi komencis kompili vortaron, kiu surbaziĝas de  Bazaj radikoj Esperanto-Esperanto de Wouter F. Pilger kaj Ilustrita Oficiala Radikaro Esperanta por Lernanto (iOREL). Poste la kompilado ne povas ĉesi, mi prenis la kompilaĵon de ETV kaj pligrandigas ĝin post la tempo al la tempo. Tio estis por nur la persona uzo/lernado. Kaj mi volas, ke mi povas tuj konsulti la vortojn, tiel mi kreis la retejon por tio.
+
+> Grava laboro al la tajlanda Esperanto-komunomo, <a href="https://esperanto.org.uk/news/charity/geoffrey-sutton-1947%E2%80%932026-r332/">Greffrey Sutton</a>, kiu estis la unua persono sukcese kompilis ne vortliston, sed la veran unuan vortaron Esperanto-Taja.
 
 ## Vortarumado
 
@@ -60,8 +60,12 @@ Temas pri poluritaj vortoj venas de kontroli difinojn el ReVo unue, se iaokaze d
 Aranĝo de la vortoj ĉe eoth-vortaro.js :
 
 1. BRE [0] - [9] + privata aldono de iOREL
-2. ETV A - Z de [https://legacy.esperanto.org.uk/eldonoj/etv/](https://legacy.esperanto.org.uk/eldonoj/etv/) **Nun pulorata**
-3. novaj artikoloj
+2. ETV A - Z de [https://legacy.esperanto.org.uk/eldonoj/etv/](https://web.archive.org/web/20231204123124/https://legacy.esperanto.org.uk/eldonoj/etv/Taja%20vortaro21-edited%20for%20Web.htm) 
+3. Fundamentaj Vortaroj
+4. Oficialaj Aldonoj *Nun*
+5. Ĉiuj vortoj de ReVo.
+6. Fine, mi ŝatus aldoni tajajn tradukojn al ReVo
+> De Novembro 2026 mi komencis uzi artefaritajn intelekton por aldoni kaj kontroli vortojn.
 
 ### Datoĝisdatigo
 

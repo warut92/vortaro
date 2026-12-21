@@ -351,6 +351,15 @@ body {
   padding-bottom: 50px;
   padding-left: 20px;
   padding-right: 20px;
+  /* เปิดหน้าใหม่: ค่อย ๆ เผยเนื้อหาจากบนลงล่าง */
+  animation: pagxo-eniro .7s ease-out;
+}
+@keyframes pagxo-eniro {
+  from { clip-path: inset(0 0 100% 0); opacity: .4; }
+  to   { clip-path: inset(0 0 0 0);    opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; }
 }
 
 #titolo {

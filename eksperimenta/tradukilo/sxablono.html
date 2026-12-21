@@ -22,6 +22,7 @@
     #nombro { font-size: 13px; color: var(--sub); }
     .vortspeco { font-size: 15px; color: var(--sub); }
     .necerta { font-size: 13px; color: var(--noto); cursor: help; }
+    #tuto-butono[aria-pressed="true"] { outline: 2px solid var(--akcento); }
   </style>
 </head>
 <body>
@@ -45,12 +46,14 @@
     <option value="อ.">อ. อุทาน</option>
     <option value="ลักษณ.">ลักษณ. ลักษณนาม</option>
   </select>
+  <button id="tuto-butono" aria-pressed="false" title="แสดงคำทั้งหมดเรียงตามพยัญชนะ (เลื่อนลงเพื่อโหลดต่อ)">📖 Tralegi la tuton · อ่านทั้งหมด</button>
 </div>
 
 <div id="sercxvico">
   <input class="enigo" id="enigo" autocomplete="off" autofocus placeholder="คำไทย / Esperanto (cx, gx, ux …)">
   <button id="forigi" onclick="forigi()">⌫</button>
 </div>
+<span id="aliaj-fontoj"></span>
 <span id="nombro"></span>
 <div id="eligo"></div>
 
@@ -101,7 +104,12 @@ function rango(v, q) {
 }
 
 const PAGXO = 100
-let rezulto = [], montritaj = 0, lastaQ = ''
+let rezulto = [], montritaj = 0, lastaQ = '', tutoModo = false
+
+//โหลดชุดถัดไปอัตโนมัติเมื่อเลื่อนลงมาถึงปุ่ม "แสดงเพิ่ม" (ใช้ตอนอ่านทั้งหมด)
+const observanto = 'IntersectionObserver' in window
+  ? new IntersectionObserver(eroj => { if (eroj.some(e => e.isIntersecting)) montriPliajn() }, { rootMargin: '600px' })
+  : null
 
 function artikolo(v) {
   return '<h>' + emfazi(v.th, v.th, lastaQ) + '</h> <span class="vortspeco">[' + sxirmi(v.speco) + ']</span><br>&nbsp;' +
@@ -112,12 +120,15 @@ function artikolo(v) {
 function montriPliajn() {
   const eligo = document.getElementById('eligo')
   const butono = document.getElementById('montri-pliajn')
-  if (butono) butono.remove()
+  if (butono) { if (observanto) observanto.unobserve(butono); butono.remove() }
   const peco = rezulto.slice(montritaj, montritaj + PAGXO)
   eligo.insertAdjacentHTML('beforeend', (montritaj === 0 ? '<hr>' : '<br><hr>') + peco.map(artikolo).join('<br><hr>'))
   montritaj += peco.length
   const restas = rezulto.length - montritaj
-  if (restas > 0) eligo.insertAdjacentHTML('beforeend', '<br><hr><button id="montri-pliajn" onclick="montriPliajn()">montri pliajn · แสดงเพิ่ม (เหลืออีก ' + restas.toLocaleString('en-US') + ')</button>')
+  if (restas > 0) {
+    eligo.insertAdjacentHTML('beforeend', '<br><hr><button id="montri-pliajn" onclick="montriPliajn()">montri pliajn · แสดงเพิ่ม (เหลืออีก ' + restas.toLocaleString('en-US') + ')</button>')
+    if (tutoModo && observanto) observanto.observe(document.getElementById('montri-pliajn'))
+  }
 }
 
 function sercxi() {
@@ -126,8 +137,11 @@ function sercxi() {
   const speco = document.getElementById('vortspeco').value
   const nurNecertaj = document.getElementById('necertaj').checked
   lastaQ = q
-  //หน้าว่างเมื่อยังไม่ได้พิมพ์คำและไม่ได้เลือกตัวกรอง
-  if (!q && !speco && !nurNecertaj) {
+  //พิมพ์คำค้นแล้วออกจากโหมดอ่านทั้งหมด
+  if (q && tutoModo) agordiTuton(false)
+  viduFontojn()
+  //หน้าว่างเมื่อยังไม่ได้พิมพ์คำ ไม่ได้เลือกตัวกรอง และไม่ได้กดอ่านทั้งหมด
+  if (!q && !speco && !nurNecertaj && !tutoModo) {
     rezulto = []
     document.getElementById('nombro').textContent = ''
     document.getElementById('eligo').innerHTML = ''
@@ -149,9 +163,40 @@ function sercxi() {
   try { history.replaceState(null, '', q ? '#' + encodeURIComponent(document.getElementById('enigo').value.trim()) : location.pathname) } catch (e) {}
 }
 
+function agordiTuton(sxaltita) {
+  tutoModo = sxaltita
+  document.getElementById('tuto-butono').setAttribute('aria-pressed', sxaltita)
+}
+//อ่านทั้งหมด: ล้างคำค้น แล้วแสดงทุกคำตามลำดับพจนานุกรม (ยังใช้ตัวกรองชนิดคำ/คำไม่แน่นอนได้)
+document.getElementById('tuto-butono').addEventListener('click', () => {
+  if (tutoModo) { agordiTuton(false); sercxi(); return }
+  document.getElementById('enigo').value = ''
+  agordiTuton(true)
+  sercxi()
+})
+
+//aliaj fontoj: ลิงก์ค้นคำที่เลือก (หรือคำที่พิมพ์) ในแหล่งอื่น
+function viduFontojn() {
+  let vorto = (window.getSelection ? window.getSelection().toString() : '').trim()
+  if (!vorto) vorto = document.getElementById('enigo').value.trim()
+  vorto = normaligi(vorto)
+  const ujo = document.getElementById('aliaj-fontoj')
+  if (!vorto) { ujo.innerHTML = ''; return }
+  const k = encodeURIComponent(vorto)
+  const ligilo = (url, nomo) => '<a class="blanko" href="' + url + '" target="_blank" rel="noopener">' + nomo + '</a>'
+  ujo.innerHTML = 'vidu: <i>“' + sxirmi(vorto) + '”</i> en ' + [
+    ligilo('https://retavortaro.de/revo/dlg/index-2m.html?q=' + k, 'ReVo'),
+    ligilo('https://dict.longdo.com/mobile.php?search=' + k, 'LongdoDict'),
+    ligilo('https://vortaro.warut.net/#' + k, 'vortaro.warut.net'),
+  ].join(', ')
+}
+let fontoTempo
+document.addEventListener('selectionchange', () => { clearTimeout(fontoTempo); fontoTempo = setTimeout(viduFontojn, 150) })
+
 function forigi() {
   const enigo = document.getElementById('enigo')
   enigo.value = ''
+  agordiTuton(false)
   sercxi()
   enigo.focus()
 }
