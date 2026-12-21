@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../ikono/android/android-launchericon-48-48.png">
+  <title>Taja-Esperanta vortaro (eksperimenta)/พจนานุกรมไทย-เอสเปรันโต (หน้าทดลอง)</title>
+  <!-- ใช้ CSS และธีมเดียวกับหน้าหลัก (ตั้งธีม/ฟอนต์ได้ที่ pri.html) -->
+  <link rel="stylesheet" href="../stilo.css">
+  <script src="../skriptoj/temo.js"></script>
+  <script src="../skriptoj/eotajpu.js"></script>
+  <style>
+    /* ส่วนเสริมเฉพาะหน้านี้ ใช้ตัวแปรสีจาก stilo.css */
+    #elektoj { font-size: 15px; margin-bottom: 4px; }
+    #elektoj select {
+      font-size: 15px;
+      color: var(--enigo-fg);
+      background: var(--enigo-bg);
+      border: 2px solid var(--akcento);
+      border-radius: 4px;
+    }
+    #nombro { font-size: 13px; color: var(--sub); }
+    .vortspeco { font-size: 15px; color: var(--sub); }
+    .necerta { font-size: 13px; color: var(--noto); cursor: help; }
+  </style>
+</head>
+<body>
+
+<div id="titolo"> Taja-Esperanta vortaro (eksperimenta)/พจนานุกรมไทย-เอสเปรันโต (หน้าทดลอง)</div>
+<a href="../index.html"><pre id="statistiko"></pre></a>
+
+<div id="elektoj">
+  <input type="radio" name="modo" id="m-enhavas" value="enhavas" checked><label for="m-enhavas">มีคำนี้อยู่</label>
+  <input type="radio" name="modo" id="m-komenco" value="komenco"><label for="m-komenco">ขึ้นต้นด้วย</label>
+  <input type="radio" name="modo" id="m-ekzakta" value="ekzakta"><label for="m-ekzakta">ตรงทั้งคำ</label>
+  <input type="checkbox" id="necertaj"><label for="necertaj">เฉพาะคำที่ไม่แน่นอน (?)</label>
+  <select id="vortspeco">
+    <option value="">ทุกชนิดคำ</option>
+    <option value="น.">น. นาม</option>
+    <option value="ก.">ก. กริยา</option>
+    <option value="ว.">ว. วิเศษณ์</option>
+    <option value="สรรพ.">สรรพ. สรรพนาม</option>
+    <option value="สัน.">สัน. สันธาน</option>
+    <option value="บ.">บ. บุพบท</option>
+    <option value="อ.">อ. อุทาน</option>
+    <option value="ลักษณ.">ลักษณ. ลักษณนาม</option>
+  </select>
+</div>
+
+<div id="sercxvico">
+  <input class="enigo" id="enigo" autocomplete="off" autofocus placeholder="คำไทย / Esperanto (cx, gx, ux …)">
+  <button id="forigi" onclick="forigi()">⌫</button>
+</div>
+<span id="nombro"></span>
+<div id="eligo"></div>
+
+<script id="datumoj" type="text/tab-separated-values">
+__DATA__
+</script>
+<script>
+//normaligo: minuskloj + x-sistemo (cx → ĉ ...)
+function normaligi(s) {
+  return s.toLowerCase()
+    .replace(/cx/g,'ĉ').replace(/gx/g,'ĝ').replace(/hx/g,'ĥ')
+    .replace(/jx/g,'ĵ').replace(/sx/g,'ŝ').replace(/ux/g,'ŭ')
+}
+function sxirmi(s) { return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])) }
+
+const VORTOJ = document.getElementById('datumoj').textContent.split('\n')
+  .filter(l => l.trim() && !l.startsWith('#'))
+  .map(l => {
+    const [th, speco, eo0] = l.split('\t')
+    const eo = eo0.replace(/^\?\s*/, '')
+    return { th, speco, eo, eoN: normaligi(eo), necerta: eo0.trim().startsWith('?') }
+  })
+
+document.getElementById('statistiko').textContent =
+  VORTOJ.length.toLocaleString('en-US') + ' คำ · ' + VORTOJ.filter(v => v.necerta).length + ' ไม่แน่นอน 🏠'
+
+//hilight — eoN havas saman longon kiel eo, do la pozicioj validas por ambaŭ
+function emfazi(teksto, norma, q) {
+  if (!q) return sxirmi(teksto)
+  let i = 0, j, el = ''
+  while ((j = norma.indexOf(q, i)) !== -1) {
+    el += sxirmi(teksto.slice(i, j)) + '<b>' + sxirmi(teksto.slice(j, j + q.length)) + '</b>'
+    i = j + q.length
+  }
+  return el + sxirmi(teksto.slice(i))
+}
+
+function partoj(kampo) { return kampo.split(/[;,]\s*/).map(p => p.replace(/\s*\(.*?\)\s*/g, ' ').trim()) }
+function kongruas(kampo, q, modo) {
+  if (modo === 'ekzakta') return kampo === q || partoj(kampo).includes(q)
+  if (modo === 'komenco') return kampo.startsWith(q) || partoj(kampo).some(p => p.startsWith(q))
+  return kampo.includes(q)
+}
+function rango(v, q) {
+  if (v.th === q || partoj(v.eoN).includes(q)) return 0
+  if (v.th.startsWith(q) || v.eoN.startsWith(q)) return 1
+  return 2
+}
+
+const PAGXO = 100
+let rezulto = [], montritaj = 0, lastaQ = ''
+
+function artikolo(v) {
+  return '<h>' + emfazi(v.th, v.th, lastaQ) + '</h> <span class="vortspeco">[' + sxirmi(v.speco) + ']</span><br>&nbsp;' +
+    emfazi(v.eo, v.eoN, lastaQ) +
+    (v.necerta ? ' <span class="necerta" title="คำแปลไม่แน่นอน ควรตรวจสอบ">(?)</span>' : '')
+}
+
+function montriPliajn() {
+  const eligo = document.getElementById('eligo')
+  const butono = document.getElementById('montri-pliajn')
+  if (butono) butono.remove()
+  const peco = rezulto.slice(montritaj, montritaj + PAGXO)
+  eligo.insertAdjacentHTML('beforeend', (montritaj === 0 ? '<hr>' : '<br><hr>') + peco.map(artikolo).join('<br><hr>'))
+  montritaj += peco.length
+  const restas = rezulto.length - montritaj
+  if (restas > 0) eligo.insertAdjacentHTML('beforeend', '<br><hr><button id="montri-pliajn" onclick="montriPliajn()">montri pliajn · แสดงเพิ่ม (เหลืออีก ' + restas.toLocaleString('en-US') + ')</button>')
+}
+
+function sercxi() {
+  const q = normaligi(document.getElementById('enigo').value.trim())
+  const modo = document.querySelector('input[name=modo]:checked').value
+  const speco = document.getElementById('vortspeco').value
+  const nurNecertaj = document.getElementById('necertaj').checked
+  lastaQ = q
+  //หน้าว่างเมื่อยังไม่ได้พิมพ์คำและไม่ได้เลือกตัวกรอง
+  if (!q && !speco && !nurNecertaj) {
+    rezulto = []
+    document.getElementById('nombro').textContent = ''
+    document.getElementById('eligo').innerHTML = ''
+    try { history.replaceState(null, '', location.pathname) } catch (e) {}
+    return
+  }
+  rezulto = VORTOJ.filter(v =>
+    (!speco || v.speco.split(/;\s*/).includes(speco)) &&
+    (!nurNecertaj || v.necerta) &&
+    (!q || kongruas(v.th, q, modo) || kongruas(v.eoN, q, modo)))
+  //ตรงทั้งคำขึ้นก่อน แล้วตามด้วยคำที่ขึ้นต้นด้วยคำค้น
+  if (q) rezulto.sort((a, b) => rango(a, q) - rango(b, q))
+  document.getElementById('nombro').textContent = 'พบ ' + rezulto.length.toLocaleString('en-US') + ' คำ'
+  const eligo = document.getElementById('eligo')
+  montritaj = 0
+  if (!rezulto.length) { eligo.innerHTML = '<hr>ไม่พบคำค้นหา'; return }
+  eligo.innerHTML = ''
+  montriPliajn()
+  try { history.replaceState(null, '', q ? '#' + encodeURIComponent(document.getElementById('enigo').value.trim()) : location.pathname) } catch (e) {}
+}
+
+function forigi() {
+  const enigo = document.getElementById('enigo')
+  enigo.value = ''
+  sercxi()
+  enigo.focus()
+}
+
+let tempo
+const enigo = document.getElementById('enigo')
+enigo.addEventListener('keyup', function (event) {
+  if (typeof eotajpu !== 'function') return
+  const antaux = this.value
+  eotajpu(this, event)
+  if (this.value !== antaux) { clearTimeout(tempo); tempo = setTimeout(sercxi, 80) }
+}, true)
+enigo.addEventListener('input', () => { clearTimeout(tempo); tempo = setTimeout(sercxi, 80) })
+document.querySelectorAll('#elektoj input, #elektoj select').forEach(el => el.addEventListener('change', sercxi))
+if (location.hash) enigo.value = decodeURIComponent(location.hash.slice(1))
+sercxi()
+</script>
+</body>
+</html>
