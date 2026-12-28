@@ -81,12 +81,11 @@ subsencoj por ellasitaj vortoj 20261221
 
 Oficialaj Aldonoj OA1-10 @28-12-2026 12:58:59@
 
-ยังขาดอีกประมาณ 6,270 คำหลักครับ ตอนนี้พจนานุกรมนี้มีคำหลักของ ReVo แล้วราว 52%
+Ankoraŭ mankas proksimume 6 270 kapvortoj. Nuntempe ĉi tiu vortaro enhavas ĉirkaŭ 52 % de la kapvortoj de ReVo.
 
-
-ลำดับ	กลุ่ม	จำนวนโดยประมาณ	ตัวอย่าง
-1	คำทั่วไปที่ใช้ใน 5 บทความขึ้นไป	770	strikta, parametro, baroko, perpleksa @28-12-2026 15:55:10@
-2	ใช้ใน 3–4 บทความ	940	ยังไม่ได้ดูรายคำ @28-12-2026 18:11:28@
-3	ใช้ใน 2 บทความ	1,190	ยังไม่ได้ดูรายคำ @28-12-2026 18:19:37@
-4	ชื่อเฉพาะ	1,200	ภูมิศาสตร์ 492, ชื่อคน 225, บุคคล 106, เทพปกรณัม 72
-5	คำที่แทบไม่ถูกใช้ และคำหายาก	1,800	พืช สัตว์ และศัพท์เฉพาะจำนวนมาก
+N-ro	Grupo	Proksimuma nombro	Ekzemploj
+1	Ĝeneralaj vortoj uzataj en 5 aŭ pli da artikoloj	770	strikta, parametro, baroko, perpleksa @28-12-2026 15:55:10@
+2	Uzataj en 3–4 artikoloj	940	la unuopaj vortoj ankoraŭ ne trarigarditaj @28-12-2026 18:11:28@
+3	Uzataj en 2 artikoloj	1 190	la unuopaj vortoj ankoraŭ ne trarigarditaj @28-12-2026 18:19:37@
+4	Propraj nomoj	1 200	geografiaj nomoj 492, personaj nomoj 225, konataj personoj 106, mitologiaj nomoj 72 @28-12-2026 19:51:00@
+5	Apenaŭ uzataj kaj maloftaj vortoj	1 800	multaj nomoj de plantoj kaj bestoj, kaj multaj fakvortoj @28-12-2026 20:54:28@
