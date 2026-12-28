@@ -115,6 +115,13 @@ const forigiEtikedojn = s => s.replace(/<[^>]*>/g, '')
 const ordigaSxlosilo = s => forigiEtikedojn(s).replace(/-/g, '').toLowerCase()
 const lauxafabelta_arangxo = (a, b) => eoKolacio.compare(ordigaSxlosilo(a), ordigaSxlosilo(b))
 
+//ĉiuj formoj de la kapvorto: "motociklo/motorciklo", "monarĥo* /monarko" → ['motociklo', 'motorciklo']
+const RE_KAPVORTOJ = /^[^\s\/;]+(?:\s*\/\s*[^\s\/;]+)*/
+const kapvortaFormoj = linio => {
+  const m = forigiEtikedojn(linio.replace(/<nv.*?<\/nv>/g, '')).trim().match(RE_KAPVORTOJ)
+  return m ? m[0].toLowerCase().split('/').map(v => v.replace(/\*/g, '').trim()) : []
+}
+
 //Prepari ĉiujn artikolojn UNUFOJE kaj ordigi ilin laŭ Esperanta ordo.
 //Tiel la serĉo nur filtras jam ordigitan liston — neniu ordigo dum tajpado.
 const ARTIKOLOJ = tuta_vortaro_senspaceto.map(linio => {
@@ -123,6 +130,7 @@ const ARTIKOLOJ = tuta_vortaro_senspaceto.map(linio => {
     linio,
     teksto: forigiEtikedojn(linio),                       //por serĉi (sen HTML-etikedoj)
     kap: kap ? forigiEtikedojn(kap[1]).toLowerCase() : '', //kapvorto
+    kapoj: kapvortaFormoj(linio),                         //ĉiuj formoj de "a/b"
     sxlosilo: ordigaSxlosilo(linio),                       //por ordigi
     html: null                                             //HTML por montri, kreita nur kiam bezonata
   }
@@ -299,7 +307,7 @@ function sercxi() {
     if (titoloEl) titoloEl.innerHTML = "  Reta Esperanto-Taja Vortaro (beta)"
     if (preciza) {
       const re = new RegExp("^" + eskapiRegex(str_sxablono), "i")
-      filtrilo = a => re.test(a.kap)
+      filtrilo = a => re.test(a.kap) || a.kapoj.some(k => re.test(k))
     }
   }
 
@@ -318,7 +326,7 @@ function sercxi() {
   const sercxata = str_sxablono.toLowerCase()
   const gxustaj = [], aliaj = []
   for (const a of ARTIKOLOJ) {
-    if (filtrilo(a)) (a.kap === sercxata ? gxustaj : aliaj).push(a)
+    if (filtrilo(a)) (a.kap === sercxata || a.kapoj.includes(sercxata) ? gxustaj : aliaj).push(a)
   }
   lastaRezulto = gxustaj.concat(aliaj)
   lastaEmfazo = new RegExp(eskapiRegex(str_sxablono), "gi")
