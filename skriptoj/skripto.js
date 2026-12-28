@@ -33,6 +33,8 @@ vortaro = vortaro.concat(E_alfabeto)
 let cxiuj_vortoj_HTML = vortaro;
 //ŝanĝi  /// al tag <i> kaj aliaj
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\/\/\((.*?)\)\/\//g, '<i>($1)</i>')
+//ekzemploj: //la angla (lingvo) ภาษาอังกฤษ// → <ekz> (stilo en stilo.css); ne tuŝi https://
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/https?:\/\/\S*|\/\/ *(.+?) *\/\//g, (m, ekz) => ekz ? '<ekz>' + ekz + '</ekz>' : m)
 //forigi la etikedon HTML kommento
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/<!--.*?-->/g, '---')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/---/g, '')
@@ -205,27 +207,7 @@ const MALLONGIGOJ = {
   emfaze: 'ใช้เน้นความ (emfaze)',
   PIV: 'คำจากพจนานุกรม PIV (Plena Ilustrita Vortaro)',
   ReVo: 'คำจากพจนานุกรม ReVo (Reta Vortaro)',
-  Viki: 'คำจากวิกิพีเดีย (Vikipedio)',
-  //lingvoj: laŭ kiu lingvo estas transskribita la taja formo de persona nomo
-  angl: 'อ่านแบบภาษาอังกฤษ (laŭ la angla lingvo)',
-  franc: 'อ่านแบบภาษาฝรั่งเศส (laŭ la franca lingvo)',
-  germ: 'อ่านแบบภาษาเยอรมัน (laŭ la germana lingvo)',
-  hisp: 'อ่านแบบภาษาสเปน (laŭ la hispana lingvo)',
-  ital: 'อ่านแบบภาษาอิตาลี (laŭ la itala lingvo)',
-  lat: 'อ่านแบบภาษาละติน (laŭ la latina lingvo)',
-  grek: 'อ่านแบบภาษากรีก (laŭ la greka lingvo)',
-  rus: 'อ่านแบบภาษารัสเซีย (laŭ la rusa lingvo)',
-  pol: 'อ่านแบบภาษาโปแลนด์ (laŭ la pola lingvo)',
-  'ĉeĥ': 'อ่านแบบภาษาเช็ก (laŭ la ĉeĥa lingvo)',
-  hungar: 'อ่านแบบภาษาฮังการี (laŭ la hungara lingvo)',
-  kroat: 'อ่านแบบภาษาโครเอเชีย (laŭ la kroata lingvo)',
-  sved: 'อ่านแบบภาษาสวีเดน (laŭ la sveda lingvo)',
-  norveg: 'อ่านแบบภาษานอร์เวย์ (laŭ la norvega lingvo)',
-  arab: 'อ่านแบบภาษาอาหรับ (laŭ la araba lingvo)',
-  pers: 'อ่านแบบภาษาเปอร์เซีย (laŭ la persa lingvo)',
-  turk: 'อ่านแบบภาษาตุรกีและกลุ่มเตอร์กิก (laŭ la turka aŭ tjurkaj lingvoj)',
-  mongol: 'อ่านแบบภาษามองโกเลีย (laŭ la mongola lingvo)',
-  bibl: 'ตามพระคัมภีร์ไบเบิลฉบับภาษาไทย (laŭ la tajlingva Biblio)'
+  Viki: 'คำจากวิกิพีเดีย (Vikipedio)'
 }
 const klarigiMallongigojn = html => html.replace(/<i>\(([A-Za-zĉĝĥĵŝŭ ]+)\)<\/i>/g, (m, k) =>
   Object.hasOwn(MALLONGIGOJ, k) ? '<i><abbr title="' + MALLONGIGOJ[k] + '">(' + k + ')</abbr></i>' : m)

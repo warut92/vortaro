@@ -564,6 +564,23 @@ img.vinjeto {
   filter: var(--vinjeto-filtro, none);
 }
 
+/* ตัวอย่างการใช้: //…// ในข้อมูล → <ekz> */
+ekz {
+  font-style: italic;
+  color: var(--sub);
+  /* พื้นสีเทาโปร่ง ใช้ได้ทั้งธีมสว่างและธีมมืด */
+  background-color: rgba(127, 127, 127, 0.15);
+  border-radius: 4px;
+  padding: 1px 5px;
+  margin: 0 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+ekz .subvorto {
+  font: inherit;
+  color: inherit;
+}
+
 /* por vinjetoj */
 abbr[title] {
   position: relative;
