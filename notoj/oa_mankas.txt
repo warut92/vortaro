@@ -1,0 +1,20 @@
+# คำ Oficialaj Aldonoj (OA1-9) ที่ยังไม่มีใน eksperimenta/datumoj/eoth-vortaro-oa.js
+# 28-12-2026 · รวม 0 คำ · เทียบกับ notoj/oficialaj_aldonoj.txt
+
+== OA1 (0 คำ) ==
+
+== OA2 (0 คำ) ==
+
+== OA3 (0 คำ) ==
+
+== OA4 (0 คำ) ==
+
+== OA5 (0 คำ) ==
+
+== OA6 (0 คำ) ==
+
+== OA7 (0 คำ) ==
+
+== OA8 (0 คำ) ==
+
+== OA9 (0 คำ) ==

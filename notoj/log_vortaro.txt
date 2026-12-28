@@ -41,7 +41,7 @@ listo de landnomoj: 102 finiĝis ĉ. 250712
 //
 1-a faco estis kontroli ĉiujn vortojn (kiujn mi prenis de Greffrey) [jam faris!]
 2-a faco estas kontroli vortojn lau ReVo. [finfaris 260607!]
-3-a faco estos kontroli la vortoliston de bazaj vortoj al pli detala.
+3-a faco estos kontroli la vortoliston de bazaj vortoj al pli detala. [finfaris 13-12-2026]
 
 ปูมการตรวจคำครั้งที่ 3 ตรวจความถูกต้องแต่เพิ่มคำศัพท์ในรายการคำศัพท์ BRO เพิ่มความหยาม 1 2 3 ตาม Reta Vortaro
 vorto: 'ŭ' appears 2 times. @10-06-2026 18:20:30@
@@ -75,3 +75,31 @@ vorto: 'k' appears 314 times. @13-12-2026 17:19:19@
 listo de 2023: 286
 
 Mi esperas, ke mi povos eldoni la unuan version kiel paperan vortaron en la jaro 2028
+
+Fundamento 20261220
+subsencoj por ellasitaj vortoj 20261221
+
+Oficialaj Aldonoj OA1-10 @28-12-2026 12:58:59@
+
+ยังขาดอีกประมาณ 6,270 คำหลักครับ ตอนนี้พจนานุกรมนี้มีคำหลักของ ReVo แล้วราว 52%
+
+เทียบกับ ReVo (ข้อมูลวันที่ 28-12-2026)	จำนวน
+คำหลักทั้งหมดใน ReVo	13,180
+มีในพจนานุกรมนี้แล้ว	6,911
+ยังไม่มี	6,269
+ที่มีแล้ว 6,911 คำ แบ่งเป็น:
+
+เป็นคำหลักตรงกัน: 6,746
+มีเป็นคำรองของคำอื่น: 84
+ต่างกันแค่ตัวพิมพ์ใหญ่–เล็ก หรือคำลงท้าย: 81 กลุ่มนี้อาจมีบางคำที่ความหมายไม่ตรงกัน
+คำที่ยังขาดเป็นคำแบบไหน
+คำทั่วไป 5,020 คำ: จำนวนมากเป็นศัพท์เฉพาะทาง เช่น kotangento, diafizo, fotosintezo แต่มีคำที่พบได้บ่อยด้วย เช่น amplitudo, terminalo, mopedo
+ชื่อเฉพาะ 1,205 คำ: เช่น Robinsono, Manhejmo
+หน่วยคำเติม 44 รายการ: เช่น -uk
+ข้อควรรู้
+ReVo นับคำพ้องรูปแยกกัน ถ้านับคำที่สะกดต่างกัน คำที่ขาดจะเหลือ 6,227 คำ
+ตัวเลขมาจากการจับคู่รูปคำ ไม่ได้เทียบความหมาย จึงคลาดเคลื่อนได้เล็กน้อย
+ในทางกลับกัน มีคำหลักราว 190 รูปในพจนานุกรมนี้ที่ไม่ตรงกับคำหลักของ ReVo
+ถ้าจะเติม แนะนำให้เริ่มจาก 138 คำที่มีเขียนอยู่ในไฟล์แล้วแต่ไม่มีรายการของตัวเอง หลายคำอยู่หลัง = เช่น badmintono, akordiono, bereto, dermatologo ตอนนี้กดลิงก์แล้วไม่เจอรายการของคำนั้น
+
+อยากให้ผมทำรายการ 6,227 คำนี้เป็นไฟล์ไว้ใน notoj/ หรือเริ่มแปลกลุ่ม 138 คำก่อนครับ?

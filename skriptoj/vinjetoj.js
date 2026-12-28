@@ -83,10 +83,18 @@ const fakindeksoj_ARR = fakindeksoj.split("\n").map(line => line.split('-').map(
 const fakindeksoj_ARR_2 = fakindeksoj_ARR.map(item => [item[0], item[1], item[2]]);
 // console.log(fakindeksoj_ARR_2);
 
-// Anstataŭigi ĉiujn fakindeksojn ({ZOO} ktp.) per emoĝioj per UNU regex
+// Vinjetoj de Reta Vortaro (ikono/revo/*.svg, GPL-2.0, vidu ikono/revo/README.md)
+// la vojo estas kalkulata de ĉi tiu dosiero, do ĝi funkcias ankaŭ el etc/ kaj iloj/
+const VINJETA_VOJO = new URL('../ikono/revo/', document.currentScript.src).href;
+// {THA} ne ekzistas en ReVo → resti ĉe la emoĝio
+const SEN_VINJETO = new Set(['{THA}']);
+const vinjetoHTML = (name, emoji) => SEN_VINJETO.has(name) ? emoji :
+  "<img class=\"vinjeto\" src=\"" + VINJETA_VOJO + name.replace(/[{}]/g, '') + ".svg\" alt=\"" + name + "\">";
+
+// Anstataŭigi ĉiujn fakindeksojn ({ZOO} ktp.) per vinjetoj per UNU regex
 // (anstataŭ krei ~84 regex-ojn por ĉiu serĉo)
 const fakindeksoj_MAPO = new Map(
-  fakindeksoj_ARR_2.map(([name, emoji, signifo]) => [name, "<abbr title=\"" + signifo + "\">" + emoji + "</abbr>"])
+  fakindeksoj_ARR_2.map(([name, emoji, signifo]) => [name, "<abbr title=\"" + signifo + "\">" + vinjetoHTML(name, emoji) + "</abbr>"])
 );
 function anstatauxigiFakindeksojn(teksto) {
   return teksto.replace(/\{[^{}\s]{1,10}\}/g, m => fakindeksoj_MAPO.get(m) || m);

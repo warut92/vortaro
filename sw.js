@@ -1,5 +1,5 @@
 // เปลี่ยนเวอร์ชันเมื่อแก้รายการ ASSETS หรือ logic ของ service worker
-const CACHE_NAME = 'vortaro-v6';
+const CACHE_NAME = 'vortaro-v7';
 
 // ไฟล์ทั้งหมดที่หน้า index.html และ pri.html ต้องใช้ในการทำงานแบบออฟไลน์
 const ASSETS = [
@@ -22,7 +22,11 @@ const ASSETS = [
   './ikono/android/android-launchericon-48-48.png',
   './ikono/android/android-launchericon-192-192.png',
   './ikono/android/android-launchericon-512-512.png',
-  './ikono/ios/180.png'
+  './ikono/ios/180.png',
+  './ikono/stelo.svg',
+  // ไอคอนหมวดคำจาก ReVo
+  ...('AGR ANA ARKE ARKI AST AUT AVI BAK BELA BELE BIB BIO BOT BUD EKOL EKON ELE ELET ESP FER FIL FIZ FIZL FON FOT GEN GEOD GEOG GEOL GRA HER HIN HIS HOR ISL JUR KAL KAT KEM KIN KIR KOMP KON KRI KUI LIN MAH MAR MAS MAT MED MET MIL MIN MIT MUZ NOM PAL PED PERS POE POL POSX PRA PSI RAD REL RET SCI SHI SPO TEA TEK TEKS TEL TIP TRA ZOO')
+    .split(' ').map(kodo => './ikono/revo/' + kodo + '.svg')
 ];
 
 // ส่งข้อความถึงทุกหน้าของเว็บ (รวมหน้าที่ยังไม่อยู่ใต้การควบคุมของ SW ตอนติดตั้งครั้งแรก)

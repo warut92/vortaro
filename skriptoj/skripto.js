@@ -37,6 +37,21 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\/\/\((.*?)\)\/\//g, '<i>($1)</i>
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/<!--.*?-->/g, '---')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/---/g, '')
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\>\./g, '')
+//Oficialaj Aldonoj: {OA1}-{OA10} → insigno (la teksto restas "OA1" por serĉi)
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\{OA(\d+)\}/g, '<oa title="Oficiala Aldono $1">OA$1</oa>')
+//spaceto antaŭ la stelo: "monarĥo */monarko" → "monarĥo*/monarko"
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/([A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ]) +\*(?=[\s\/])/g, '$1*')
+//steloj de Fundamento ĉe subvortoj: "; ĥemiisto* /kemiisto" aŭ "; a/b*" → stelo antaŭ la koncerna vorto
+const STEL_VORTO = "[A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ'\\-]+(?: [A-Za-zĈĉĜĝĤĥĴĵŜŝŬŭ'\\-]+)*\\*?"
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(new RegExp('(; *)(' + STEL_VORTO + '(?: ?/ ?' + STEL_VORTO + ')*)', 'g'),
+  (m, komenco, grupo) => !grupo.includes('*') ? m : komenco + grupo.split(/ ?\/ ?/).map(v => v.endsWith('*')
+    ? '<fu title="Fundamento"></fu><span class="subvorto">' + v.slice(0, -1) + '</span>'
+    : '<span class="subvorto">' + v + '</span>').join('/'))
+//kapvorto "a*/b" → "a* /b", por ke la stelo de "a" estu rekonata sube
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/^([^\s*\/]+\*)\//gm, '$1 /')
+//kapvorto "a/b*" → a/★b (<fu> sen atributoj, ĉar la kapvorto finiĝas ĉe la unua spaceto)
+cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/^[^\s;]+(?: (?:\[[0-9xw]\])?\/[^\s;]+)?/gm, kapo =>
+  kapo.replace(/\/([^\s*\/]+)\*/g, '/<fu></fu>$1'))
 //forigi la markon por vortoj de la unua libro
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\{\U\L\}/g, '')
 //ŝanĝi >> al la signo →
@@ -77,11 +92,11 @@ cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/https:<\/i>upload/gm, 'https://up
 
 //niveloj [0]-[9], [x], [w] → insigno (la teksto restas "8"/"x"/"w", sen krampoj)
 const NIVELAJ_TITOLOJ = {
-  x: 'iOREL: คำศัพท์พบบ่อยเพิ่มเติม',
+  x: 'คำศัพท์ที่พบบ่อยเพิ่มเติม (iOREL)',
   w: 'คำที่เพิ่มโดยผู้เรียบเรียง'
 }
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/\[([0-9xw])\]/g, (m, n) =>
-  '<nv class="nv-' + (/\d/.test(n) ? 'n' : n) + '" title="' + (NIVELAJ_TITOLOJ[n] || 'Bazaj radikoj: ระดับ ' + n) + '">' + n + '</nv>')
+  '<nv class="nv-' + (/\d/.test(n) ? 'n' : n) + '" title="' + (NIVELAJ_TITOLOJ[n] || 'คำศัพท์ที่พบบ่อย กลุ่ม ' + n + ' (Bazaj radikoj Esperanto-Esperanto)') + '">' + n + '</nv>')
 
 //konverti la fakideksojn kun speciala etikedo
 cxiuj_vortoj_HTML = cxiuj_vortoj_HTML.replace(/(\{.{3,4}\})/g, '<fak>$1</fak>')
@@ -133,6 +148,63 @@ if (statistikoEl) {
 const eskapiRegex = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const eskapiHTML = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
+//klarigoj de la mallongigoj kaj signoj (samaj kiel la listo en pri.html)
+const MALLONGIGOJ = {
+  fin: 'ตัวลงท้าย (finaĵo)',
+  pre: 'อุปสรรค (prefikso)',
+  pref: 'อุปสรรค (prefikso)',
+  suf: 'ปัจจัย (sufikso)',
+  adj: 'คำคุณศัพท์ (adjektivo)',
+  adv: 'กริยาวิเศษณ์ (adverbo)',
+  pro: 'สรรพนาม (pronomo)',
+  pron: 'สรรพนาม (pronomo)',
+  prep: 'บุพบท (prepozicio)',
+  kon: 'สันธาน (konjunkcio)',
+  ekkrio: 'อุทาน (ekkrio)',
+  tr: 'สกรรมกริยา (transitiva verbo)',
+  ntr: 'อกรรมกริยา (netransitiva verbo)',
+  x: 'สกรรมกริยาและอกรรมกริยา (transitiva kaj netransitiva verbo)',
+  ril: 'คำเชื่อมความ (rilata vorto)',
+  f: 'อุปมา, เชิงเปรียบเทียบ (figurasence)',
+  //pliaj mallongigoj (la ĉefaj estas ankaŭ en pri.html)
+  figure: 'อุปมา, เชิงเปรียบเทียบ (figurasence)',
+  evitinde: 'ควรหลีกเลี่ยง (evitinde)',
+  malofte: 'ไม่ค่อยใช้, พบน้อย (malofte)',
+  komune: 'ภาษาทั่วไป, ความหมายทั่วไป (komune)',
+  arkaismo: 'คำโบราณ, เลิกใช้แล้ว (arkaismo)',
+  neologismo: 'คำใหม่, คำสร้างใหม่ (neologismo)',
+  neologisme: 'คำใหม่, คำสร้างใหม่ (neologismo)',
+  'frazaĵo': 'วลี, สำนวน (frazaĵo)',
+  'prepoziciaĵo': 'วลีที่ทำหน้าที่บุพบท (prepoziciaĵo)',
+  prefikso: 'อุปสรรค (prefikso)',
+  pronomo: 'สรรพนาม (pronomo)',
+  adverbo: 'กริยาวิเศษณ์ (adverbo)',
+  konj: 'สันธาน (konjunkcio)',
+  konjunkcio: 'สันธาน (konjunkcio)',
+  'dependiga konjunkcio': 'สันธานเชื่อมอนุประโยค (dependiga konjunkcio)',
+  interjekcio: 'อุทาน (interjekcio)',
+  interjekcie: 'ใช้เป็นคำอุทาน (interjekcie)',
+  sonimito: 'คำเลียนเสียง (sonimito)',
+  plurale: 'ใช้ในรูปพหูพจน์ (plurale)',
+  metonimie: 'นามนัย, เรียกสิ่งหนึ่งแทนอีกสิ่งที่เกี่ยวข้อง (metonimie)',
+  poezie: 'ใช้ในบทกวี (poezie)',
+  vulgare: 'คำหยาบ (vulgare)',
+  familiare: 'ภาษากันเอง (familiare)',
+  'malŝate': 'เชิงดูถูก (malŝate)',
+  ironie: 'เชิงประชดประชัน (ironie)',
+  'ofte ironie': 'มักใช้เชิงประชดประชัน (ofte ironie)',
+  respekte: 'เชิงแสดงความเคารพ (respekte)',
+  emfaze: 'ใช้เน้นความ (emfaze)',
+  PIV: 'คำจากพจนานุกรม PIV (Plena Ilustrita Vortaro)',
+  ReVo: 'คำจากพจนานุกรม ReVo (Reta Vortaro)',
+  Viki: 'คำจากวิกิพีเดีย (Vikipedio)'
+}
+const klarigiMallongigojn = html => html.replace(/<i>\(([A-Za-zĉĝĥĵŝŭ ]+)\)<\/i>/g, (m, k) =>
+  Object.hasOwn(MALLONGIGOJ, k) ? '<i><abbr title="' + MALLONGIGOJ[k] + '">(' + k + ')</abbr></i>' : m)
+const klarigiSignon = signo => signo
+  .replace('=', '<abbr class="signo" title="มีความหมายเหมือนกับ (estas egala al)">=</abbr>')
+  .replace('→', '<abbr class="signo" title="โปรดดู (bonvolu vidi)">→</abbr>')
+
 //ligiloj al aliaj vortoj post → (>>) aŭ =
 //ekz. "→ ĉapelo, hoketo, supersigno" → 3 ligiloj; "= armilo [w] อาวุธ" → ligilo nur al armilo
 //vorto aŭ esprimo el Esperantaj literoj; pluraj apartigitaj per , aŭ /
@@ -143,7 +215,7 @@ const RE_ESPRIMO = new RegExp(EO_ESPRIMO, "g")
 function ligiReferencojn(html) {
   //nur en teksto, ne ene de HTML-etikedoj (ekz. title="..." aŭ href="...")
   return html.split(/(<[^>]*>)/).map((parto, n) => n % 2 ? parto :
-    parto.replace(RE_REFERENCO, (m, signo, spaco, listo) => signo + spaco +
+    parto.replace(RE_REFERENCO, (m, signo, spaco, listo) => klarigiSignon(signo) + spaco +
       listo.replace(RE_ESPRIMO, v => '<a class="referenco" href="#' + encodeURIComponent(v) + '">' + v + '</a>'))
   ).join('')
 }
@@ -161,6 +233,8 @@ function preparuHTML(artikolo) {
     h = h.replace(/\[revo:([^\]]+)\]/g, "<a href=\"https://www.reta-vortaro.de/revo/dlg/index-2l.html?q=$1\" target=\"_blank\">⇒ReVo</a>")
     //ลิงก์ไปยังคำหลังเครื่องหมาย → (>>) หรือ =
     h = ligiReferencojn(h)
+    //คำอธิบายของ (tr), (ntr), (f) ฯลฯ
+    h = klarigiMallongigojn(h)
     artikolo.html = h
   }
   return artikolo.html

@@ -188,6 +188,7 @@ function tokenigi(linio, ag) {
     .replace(/WIKI:\[.*?\]/g, '')
     .replace(/\[revo:[^\]]*\]/g, '')
     .replace(/\{UL\}/g, '')
+    .replace(/ ?\{OA\d+\}/g, '')
     .replace(/<br\s*\/?>/gi, ' ')
     .replace(/\/\/\((.*?)\)\/\//g, (m, t) => '\u0001' + t.replace(/\s+/g, '\u00A0') + '\u0002')
     //ตัวอย่างประโยค //Mi estas…// → ตัวเอียง (ทีละคำ เพื่อให้ยังตัดบรรทัดได้)

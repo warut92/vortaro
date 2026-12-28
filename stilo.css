@@ -32,6 +32,7 @@
 :root[data-temo="malhela"] {
   --bg: #1e2a3d;
   --fg: #ffffff;
+  --vinjeto-filtro: invert(1);
   --rando: #ffffff;
   --ligilo: #ffffff;
   --emfazo: #89E682;
@@ -47,6 +48,7 @@
   :root:not([data-temo]), :root[data-temo="auto"] {
     --bg: #1e2a3d;
     --fg: #ffffff;
+    --vinjeto-filtro: invert(1);
     --rando: #ffffff;
     --ligilo: #ffffff;
     --emfazo: #89E682;
@@ -86,6 +88,7 @@
   --bg: #07070f;
   --bg-bildo: repeating-linear-gradient(0deg, rgba(0,240,255,0.04) 0 1px, transparent 1px 3px);
   --fg: #c8fff4;
+  --vinjeto-filtro: invert(1);
   --rando: #ff2bd6;
   --rando-radiuso: 0;
   --ombro: 0 0 12px rgba(255,43,214,0.5);
@@ -163,6 +166,7 @@
     radial-gradient(ellipse at 75% 10%, rgba(108,92,231,0.35), transparent 60%),
     radial-gradient(ellipse at 10% 100%, rgba(0,150,255,0.25), transparent 60%);
   --fg: #e0e6ff;
+  --vinjeto-filtro: invert(1);
   --rando: #6c5ce7;
   --rando-radiuso: 12px;
   --ombro: 0 0 20px rgba(108,92,231,0.4);
@@ -200,6 +204,7 @@
 :root[data-temo="plainmalhela"] {
   --bg: #000000;
   --fg: #e6e6e6;
+  --vinjeto-filtro: invert(1);
   --rando: transparent;
   --rando-radiuso: 0;
   --ligilo: #8ab4f8;
@@ -300,6 +305,7 @@
 :root[data-temo="bruna"] {
   --bg: #2b1d14;
   --fg: #f1e3d3;
+  --vinjeto-filtro: invert(1);
   --rando: #a47551;
   --rando-radiuso: 6px;
   --ligilo: #e8c39e;
@@ -375,7 +381,7 @@ a {
 /* ligiloj al aliaj vortoj post → kaj = (skripto.js: ligiReferencojn) */
 a.referenco {
   text-decoration: none;
-  border-bottom: 1px solid currentColor;
+  border-bottom: 1px dashed currentColor;
 }
 a.referenco:hover {
   border-bottom-width: 2px;
@@ -483,6 +489,13 @@ fu {
   background: url("ikono/stelo.svg") no-repeat center / contain;
 }
 
+/* ป้าย Oficiala Aldono: insigno de Oficiala Aldono (OA1-OA10) */
+oa {
+  display: inline-block; padding: 0 0.4em; margin: 0 2px;
+  border: 1px solid var(--akcento); border-radius: 4px;
+  font-size: 0.6em; line-height: 1.5em; vertical-align: middle;
+}
+
 /* ระดับคำ [0]-[9], [x], [w] */
 nv {
   display: inline-block;
@@ -542,14 +555,34 @@ img {
   margin-bottom: 4px;
 }
 
+/* ไอคอนหมวดคำจาก ReVo */
+img.vinjeto {
+  height: 1.2em;
+  width: auto;
+  vertical-align: -0.2em;
+  /* ไอคอนเป็นสีดำ: ธีมพื้นเข้มกำหนด invert(1) ให้เป็นสีขาว */
+  filter: var(--vinjeto-filtro, none);
+}
+
 /* por vinjetoj */
 abbr[title] {
   position: relative;
 
   /* ensure consistent styling across browsers */
-  text-decoration: underline dotted;
+  text-decoration: underline dashed;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+/* เครื่องหมาย = และ → ไม่ต้องขีดเส้นใต้ */
+abbr.signo[title] {
+  text-decoration: none;
+  cursor: help;
+}
+nv[title] {
+  position: relative;
 }
 
+nv[title]:hover::after,
 abbr[title]:hover::after,
 abbr[title]:focus::after {
   content: attr(title);
@@ -558,10 +591,15 @@ abbr[title]:focus::after {
   position: absolute;
   left: 0;
   bottom: 30px;
-  width: auto;
-  white-space: nowrap;
+  width: max-content;
+  max-width: 60vw;
+  z-index: 10;
 
   /* style tooltip */
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1.4;
+  text-align: left;
   background-color: #1e1e1e;
   color: #fff;
   border-radius: 3px;
